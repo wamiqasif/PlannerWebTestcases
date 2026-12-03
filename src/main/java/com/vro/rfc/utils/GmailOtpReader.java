@@ -42,6 +42,9 @@ public class GmailOtpReader {
     // 6-digit OTP. 4-digit ho to \\d{4} kar do.
     private static final Pattern OTP_PATTERN = Pattern.compile("\\b(\\d{6})\\b");
 
+    private static final int FALLBACK_GRACE_SEC = 25;
+    private static final long OTP_VALIDITY_MS = 9 * 60 * 1000L;
+
     private final Gmail service;
 
     public GmailOtpReader() throws Exception {
@@ -78,10 +81,19 @@ public class GmailOtpReader {
      */
     public String waitForOtp(String fromEmail, long afterMillis, int timeoutSec) throws Exception {
         
-        String query = "from:" + fromEmail + " subject:\"One Time Password\" after:" + (afterMillis / 1000 - 60);
-        long end = System.currentTimeMillis() + timeoutSec * 1000L;
+        long queryFrom = Math.min(afterMillis, System.currentTimeMillis() - OTP_VALIDITY_MS);
+        String query = "from:" + fromEmail + " subject:\"One Time Password\" after:" + (queryFrom / 1000 - 60);
+        long begin = System.currentTimeMillis();
+        long end = begin + timeoutSec * 1000L;
 
         while (System.currentTimeMillis() < end) {
+            // The app re-issues the SAME OTP (and sends no new mail) when asked again within its 10 min validity.
+            // If no mail newer than afterMillis shows up within the grace period, fall back to the newest OTP mail
+            // that is still inside the validity window (9 min, a safety margin).
+            boolean fallback = System.currentTimeMillis() - begin >= FALLBACK_GRACE_SEC * 1000L;
+            long minAccepted = fallback
+                    ? Math.min(afterMillis - 5000, System.currentTimeMillis() - OTP_VALIDITY_MS)
+                    : afterMillis - 5000;
             ListMessagesResponse res = service.users().messages().list(USER)
                     .setQ(query).setMaxResults(5L).execute();
 
@@ -91,7 +103,7 @@ public class GmailOtpReader {
                             .setFormat("full").execute();
 
                     // purane OTP mails skip (5 sec buffer for clock difference)
-                    if (full.getInternalDate() < afterMillis - 5000) continue;
+                    if (full.getInternalDate() < minAccepted) continue;
 
                     String otp = extractOtp(full.getSnippet());
                     if (otp == null) otp = extractOtp(getBody(full.getPayload()));

@@ -675,6 +675,62 @@ public class InvestorHangoutTest extends BaseTest {
         logStep("TC-IH-305 passed: navigated to " + newUrl);
     }
 
+    /** TC-IH-306 | "Load more" is shown below the first batch of episodes. */
+    @Test(description = "TC-IH-306 | Load more: button present with the first batch of 9 episodes")
+    public void tc306_loadMoreButtonPresent() {
+        navigateTo(HANGOUT_URL);
+        hangoutPage.waitUntilLoaded();
+        int first = hangoutPage.waitForLibraryCards();
+        Verify.assertEquals(first, 9, "Initial batch should be 9 episodes");
+        Verify.assertTrue(hangoutPage.isLoadMoreButtonPresent(), "Load more button is not present");
+        Verify.assertTrue(hangoutPage.isLoadMoreEnabled(), "Load more button is present but not enabled");
+        logStep("TC-IH-306 passed");
+    }
+
+    /** TC-IH-307 | One click on "Load more" adds exactly 9 episodes. */
+    @Test(description = "TC-IH-307 | Load more: each click loads 9 more episodes")
+    public void tc307_loadMoreAddsNine() {
+        navigateTo(HANGOUT_URL);
+        hangoutPage.waitUntilLoaded();
+        int before = hangoutPage.waitForLibraryCards();
+        for (int click = 1; click <= 3; click++) {
+            int after = hangoutPage.clickLoadMoreAndWaitForMoreCards(before);
+            Verify.assertEquals(after - before, 9, "Click " + click + " should add 9 episodes (" + before + " -> " + after + ")");
+            before = after;
+        }
+        logStep("TC-IH-307 passed: now " + before + " episodes");
+    }
+
+    /**
+     * TC-IH-308 | Keep clicking until episodes stop arriving: every click adds 9 (the last may add fewer),
+     * then Load more must no longer be usable. OBSERVED on dev5: the button is removed from the DOM
+     * (not rendered disabled); the check accepts either, and logs which one.
+     */
+    @Test(description = "TC-IH-308 | Load more: button unavailable once all episodes are loaded",
+            timeOut = 600000)
+    public void tc308_loadMoreUnavailableAtEnd() {
+        navigateTo(HANGOUT_URL);
+        hangoutPage.waitUntilLoaded();
+        int count = hangoutPage.waitForLibraryCards();
+        int clicks = 0;
+        Verify.assertTrue(hangoutPage.isLoadMoreButtonPresent(), "Load more button never appeared");
+        while (hangoutPage.isLoadMoreEnabled() && clicks < 100) {
+            int next = hangoutPage.clickLoadMoreAndWaitForMoreCards(count);
+            clicks++;
+            Verify.assertTrue(next > count, "Click " + clicks + " did not load any episode (stuck at " + count + ")");
+            int added = next - count;
+            Verify.assertTrue(added <= 9, "Click " + clicks + " added " + added + " (> 9)");
+            if (hangoutPage.isLoadMoreEnabled()) {
+                Verify.assertEquals(added, 9, "Click " + clicks + " added " + added + " but more episodes remain");
+            }
+            count = next;
+        }
+        Verify.assertTrue(clicks > 0, "Load more was never clicked, so the end state was not exercised");
+        Verify.assertFalse(hangoutPage.isLoadMoreEnabled(), "Load more is still enabled after " + clicks + " clicks");
+        logStep("TC-IH-308 passed: " + count + " episodes after " + clicks + " clicks; button present="
+                + hangoutPage.isLoadMoreButtonPresent() + " (absent = removed, present = disabled)");
+    }
+
     // =========================================================================
     // A.4 · Search — PLACEHOLDERS
     // =========================================================================

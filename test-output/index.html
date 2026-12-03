@@ -103,7 +103,7 @@
                     <div class="method-list-content passed suite-Default_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="com.vro.rfc.tests.rfc.InvestorHangoutTest" class="method navigator-link" hash-for-method="tc206_emailSubmissionShowsOtpModal">tc206_emailSubmissionShowsOtpModal</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="com.vro.rfc.tests.rfc.InvestorHangoutTest" class="method navigator-link" hash-for-method="tc209_wrongOtpShowsError">tc209_wrongOtpShowsError</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Default_suite -->
@@ -126,11 +126,11 @@
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="tc206_emailSubmissionShowsOtpModal">
-                  </a> <!-- tc206_emailSubmissionShowsOtpModal -->
-                  <span class="method-name">tc206_emailSubmissionShowsOtpModal</span>
+                  <a name="tc209_wrongOtpShowsError">
+                  </a> <!-- tc209_wrongOtpShowsError -->
+                  <span class="method-name">tc209_wrongOtpShowsError</span>
                   <em>
-(TC-IH-206 | Register Widget: entering email shows OTP modal, and the emailed OTP verifies)                  </em>
+(TC-IH-209 | Register Widget: wrong OTP is rejected with an error)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -138,7 +138,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">/tmp/testng-eclipse--64551253/testng-customsuite.xml</span>
+            <span class="header-content">/tmp/testng-eclipse--1269406973/testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -149,7 +149,7 @@
     &lt;classes&gt;
       &lt;class name=&quot;com.vro.rfc.tests.rfc.InvestorHangoutTest&quot;&gt;
         &lt;methods&gt;
-          &lt;include name=&quot;tc206_emailSubmissionShowsOtpModal&quot;/&gt;
+          &lt;include name=&quot;tc209_wrongOtpShowsError&quot;/&gt;
         &lt;/methods&gt;
       &lt;/class&gt; &lt;!-- com.vro.rfc.tests.rfc.InvestorHangoutTest --&gt;
     &lt;/classes&gt;
@@ -193,14 +193,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'tc206_emailSubmissionShowsOtpModal')
+data.setCell(0, 1, 'tc209_wrongOtpShowsError')
 data.setCell(0, 2, 'com.vro.rfc.tests.rfc.InvestorHangoutTest')
-data.setCell(0, 3, 22998);
+data.setCell(0, 3, 8060);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 22 seconds</span>
+              <span class="suite-total-time">Total running time: 8 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -215,117 +215,123 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">53 ignored methods</span>
+            <span class="header-content">56 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
               <span class="ignored-class-name">com.vro.rfc.tests.rfc.InvestorHangoutTest</span>
               <div class="ignored-methods-div">
-                <span class="ignored-method-name">tc204_googleOneTapContainerPresent</span>
+                <span class="ignored-method-name">tc207_otpModalHasDigitInputs</span>
+                <br/>
+                <span class="ignored-method-name">tc205_emailInputPresent</span>
+                <br/>
+                <span class="ignored-method-name">tc210_emptyOtpShowsValidation</span>
+                <br/>
+                <span class="ignored-method-name">tc206_emailSubmissionShowsOtpModal</span>
+                <br/>
+                <span class="ignored-method-name">tc101_heroHeadingVisible</span>
+                <br/>
+                <span class="ignored-method-name">tc408_searchSpecialCharacters</span>
+                <br/>
+                <span class="ignored-method-name">tc102_heroSubtitleVisible</span>
+                <br/>
+                <span class="ignored-method-name">tc201_liveThisFridayBadgeVisible</span>
                 <br/>
                 <span class="ignored-method-name">tc302_libraryHasAtLeastOneCard</span>
+                <br/>
+                <span class="ignored-method-name">tc406_searchPlaceholder</span>
+                <br/>
+                <span class="ignored-method-name">tc104_sponsorBadgeVisible</span>
                 <br/>
                 <span class="ignored-method-name">tc409_searchNarrowsToSubset</span>
                 <br/>
                 <span class="ignored-method-name">tc701_testimonialsSectionPresent</span>
                 <br/>
-                <span class="ignored-method-name">tcB04_sponsorBadgeVisibleAtMobileWidth</span>
-                <br/>
-                <span class="ignored-method-name">tc408_searchSpecialCharacters</span>
-                <br/>
-                <span class="ignored-method-name">tc901_reserveSpotRouteReachable</span>
-                <br/>
-                <span class="ignored-method-name">tc207_otpModalHasDigitInputs</span>
-                <br/>
-                <span class="ignored-method-name">tc210_emptyOtpShowsValidation</span>
-                <br/>
-                <span class="ignored-method-name">tc205_emailInputPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc805_clickExpandedFaqItemCollapsesAnswer</span>
-                <br/>
-                <span class="ignored-method-name">tc401_searchBoxPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc305_clickingWatchNowOpensEpisode</span>
-                <br/>
-                <span class="ignored-method-name">tc101_heroHeadingVisible</span>
-                <br/>
-                <span class="ignored-method-name">tc404_clearSearchRestoresLibrary</span>
-                <br/>
-                <span class="ignored-method-name">tc211_resendOtpDeliversWorkingCode</span>
-                <br/>
-                <span class="ignored-method-name">tc109_latestEpisodeCardCtaLinkValid</span>
-                <br/>
-                <span class="ignored-method-name">tc001_pageLoadsAtCorrectUrl</span>
-                <br/>
-                <span class="ignored-method-name">tc803_faqHasAtLeastThreeItems</span>
-                <br/>
                 <span class="ignored-method-name">tc103_credibilityMetaLinePresent</span>
-                <br/>
-                <span class="ignored-method-name">tcB02_metaDescriptionNonEmpty</span>
-                <br/>
-                <span class="ignored-method-name">tc902_legacyUrlRedirects</span>
-                <br/>
-                <span class="ignored-method-name">tcC03_googleOneTapTrackingElementPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc002_sessionPersistsAfterVisit</span>
-                <br/>
-                <span class="ignored-method-name">tc802_allThreePrdFaqQuestionsPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc106_latestEpisodeCardPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc108_latestEpisodeCardHasPublishDate</span>
-                <br/>
-                <span class="ignored-method-name">tc203_hostNameDhirendraKumarShown</span>
-                <br/>
-                <span class="ignored-method-name">tc405_searchCaseInsensitive</span>
-                <br/>
-                <span class="ignored-method-name">tcB01_titleTagContainsHangout</span>
-                <br/>
-                <span class="ignored-method-name">tcC01_watchNowTrackingElementPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc407_searchByTitleWord</span>
-                <br/>
-                <span class="ignored-method-name">tc202_upcomingEpisodeTitleDisplayed</span>
-                <br/>
-                <span class="ignored-method-name">tc208_socialProofLineDisplayed</span>
-                <br/>
-                <span class="ignored-method-name">tcB03_canonicalUrlTagCorrect</span>
-                <br/>
-                <span class="ignored-method-name">tcB06_gracefulDegradationWithoutYoutubeData</span>
-                <br/>
-                <span class="ignored-method-name">tc402_searchFiltersLibrary</span>
-                <br/>
-                <span class="ignored-method-name">tcB05_faqAccordionHasAriaExpanded</span>
-                <br/>
-                <span class="ignored-method-name">tc703_allTestimonialsHaveAttributions</span>
-                <br/>
-                <span class="ignored-method-name">tc403_searchEmptyStateShown</span>
-                <br/>
-                <span class="ignored-method-name">tcC02_reserveSpotButtonPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc406_searchPlaceholder</span>
-                <br/>
-                <span class="ignored-method-name">tc201_liveThisFridayBadgeVisible</span>
-                <br/>
-                <span class="ignored-method-name">tc107_latestEpisodeCardTitleNotEmpty</span>
-                <br/>
-                <span class="ignored-method-name">tc105_adityaBirlaLogoRendered</span>
-                <br/>
-                <span class="ignored-method-name">tc102_heroSubtitleVisible</span>
-                <br/>
-                <span class="ignored-method-name">tc209_wrongOtpShowsError</span>
                 <br/>
                 <span class="ignored-method-name">tc301_videoLibrarySectionPresent</span>
                 <br/>
+                <span class="ignored-method-name">tcB06_gracefulDegradationWithoutYoutubeData</span>
+                <br/>
+                <span class="ignored-method-name">tc202_upcomingEpisodeTitleDisplayed</span>
+                <br/>
                 <span class="ignored-method-name">tc801_faqSectionPresent</span>
                 <br/>
-                <span class="ignored-method-name">tc702_atLeastOneTestimonialDisplayed</span>
+                <span class="ignored-method-name">tcB01_titleTagContainsHangout</span>
                 <br/>
-                <span class="ignored-method-name">tc104_sponsorBadgeVisible</span>
+                <span class="ignored-method-name">tcB04_sponsorBadgeVisibleAtMobileWidth</span>
+                <br/>
+                <span class="ignored-method-name">tc307_loadMoreAddsNine</span>
+                <br/>
+                <span class="ignored-method-name">tc001_pageLoadsAtCorrectUrl</span>
+                <br/>
+                <span class="ignored-method-name">tc107_latestEpisodeCardTitleNotEmpty</span>
+                <br/>
+                <span class="ignored-method-name">tc002_sessionPersistsAfterVisit</span>
+                <br/>
+                <span class="ignored-method-name">tc401_searchBoxPresent</span>
+                <br/>
+                <span class="ignored-method-name">tc203_hostNameDhirendraKumarShown</span>
+                <br/>
+                <span class="ignored-method-name">tc802_allThreePrdFaqQuestionsPresent</span>
+                <br/>
+                <span class="ignored-method-name">tcB05_faqAccordionHasAriaExpanded</span>
+                <br/>
+                <span class="ignored-method-name">tc106_latestEpisodeCardPresent</span>
+                <br/>
+                <span class="ignored-method-name">tc703_allTestimonialsHaveAttributions</span>
+                <br/>
+                <span class="ignored-method-name">tc402_searchFiltersLibrary</span>
+                <br/>
+                <span class="ignored-method-name">tc805_clickExpandedFaqItemCollapsesAnswer</span>
                 <br/>
                 <span class="ignored-method-name">tc804_clickFaqItemExpandsAnswer</span>
                 <br/>
+                <span class="ignored-method-name">tc211_resendOtpDeliversWorkingCode</span>
+                <br/>
+                <span class="ignored-method-name">tc407_searchByTitleWord</span>
+                <br/>
+                <span class="ignored-method-name">tc109_latestEpisodeCardCtaLinkValid</span>
+                <br/>
+                <span class="ignored-method-name">tc702_atLeastOneTestimonialDisplayed</span>
+                <br/>
+                <span class="ignored-method-name">tcB03_canonicalUrlTagCorrect</span>
+                <br/>
+                <span class="ignored-method-name">tc404_clearSearchRestoresLibrary</span>
+                <br/>
+                <span class="ignored-method-name">tc405_searchCaseInsensitive</span>
+                <br/>
+                <span class="ignored-method-name">tc105_adityaBirlaLogoRendered</span>
+                <br/>
+                <span class="ignored-method-name">tc306_loadMoreButtonPresent</span>
+                <br/>
+                <span class="ignored-method-name">tc403_searchEmptyStateShown</span>
+                <br/>
+                <span class="ignored-method-name">tcB02_metaDescriptionNonEmpty</span>
+                <br/>
+                <span class="ignored-method-name">tc803_faqHasAtLeastThreeItems</span>
+                <br/>
+                <span class="ignored-method-name">tcC03_googleOneTapTrackingElementPresent</span>
+                <br/>
                 <span class="ignored-method-name">tc303_firstCardHasAllRequiredFields</span>
+                <br/>
+                <span class="ignored-method-name">tc305_clickingWatchNowOpensEpisode</span>
+                <br/>
+                <span class="ignored-method-name">tc208_socialProofLineDisplayed</span>
+                <br/>
+                <span class="ignored-method-name">tc901_reserveSpotRouteReachable</span>
+                <br/>
+                <span class="ignored-method-name">tc108_latestEpisodeCardHasPublishDate</span>
+                <br/>
+                <span class="ignored-method-name">tc902_legacyUrlRedirects</span>
+                <br/>
+                <span class="ignored-method-name">tc308_loadMoreUnavailableAtEnd</span>
+                <br/>
+                <span class="ignored-method-name">tcC02_reserveSpotButtonPresent</span>
+                <br/>
+                <span class="ignored-method-name">tc204_googleOneTapContainerPresent</span>
+                <br/>
+                <span class="ignored-method-name">tcC01_watchNowTrackingElementPresent</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
@@ -344,27 +350,27 @@ return data;
               </div> <!-- configuration-suite before -->
               <div class="configuration-class before">
                 <span class="method-name">initPage</span>
-                <span class="method-start">9442 ms</span>
+                <span class="method-start">11356 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-method before">
                 <span class="method-name">recoverToDashboard</span>
-                <span class="method-start">9579 ms</span>
+                <span class="method-start">11465 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">tc206_emailSubmissionShowsOtpModal</span>
-                <span class="method-start">13379 ms</span>
+                <span class="method-name">tc209_wrongOtpShowsError</span>
+                <span class="method-start">15392 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">returnToBaseUrl</span>
-                <span class="method-start">36378 ms</span>
+                <span class="method-start">23454 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-class after">
                 <span class="method-name">restoreViewport</span>
-                <span class="method-start">41105 ms</span>
+                <span class="method-start">29222 ms</span>
               </div> <!-- configuration-class after -->
               <div class="configuration-suite after">
                 <span class="method-name">suiteTearDown</span>
-                <span class="method-start">41146 ms</span>
+                <span class="method-start">29276 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

@@ -9,16 +9,12 @@
       <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
         <methods>
           <include name="initPage"/>
-          <include name="tc209_wrongOtpShowsError"/>
-          <include name="tc211_resendOtpDeliversWorkingCode"/>
-          <include name="suiteTearDown"/>
           <include name="tc207_otpModalHasDigitInputs"/>
+          <include name="suiteTearDown"/>
           <include name="returnToBaseUrl"/>
           <include name="restoreViewport"/>
           <include name="suiteSetup"/>
           <include name="recoverToDashboard"/>
-          <include name="tc210_emptyOtpShowsValidation"/>
-          <include name="tc206_emailSubmissionShowsOtpModal"/>
         </methods>
       </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->
     </classes>

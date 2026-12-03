@@ -487,6 +487,58 @@ public class InvestorHangoutPage extends BasePage {
 
     public int getVideoCardCount() { return read("video card count", driver.findElements(LIB_CARDS).size()); }
 
+    /** True when a "Load more" button exists AND is enabled (clickable). Observed: at the end it is removed from the DOM. */
+    public boolean isLoadMoreEnabled() {
+        for (int attempt = 0; attempt < 3; attempt++) {
+            try {
+                List<WebElement> b = driver.findElements(LOAD_MORE);
+                return !b.isEmpty() && b.get(0).isEnabled();
+            } catch (org.openqa.selenium.StaleElementReferenceException e) {
+                // the button is re-rendered after each load; look it up again
+            }
+        }
+        return false;
+    }
+
+    /** Waits until the Load more request is done (button idle or gone) and the card count is stable across two polls. */
+    private int waitForLoadSettled() {
+        final int[] last = {-1};
+        try {
+            return new WebDriverWait(driver, Duration.ofSeconds(15)).until(d -> {
+                boolean idle;
+                try {
+                    List<WebElement> b = driver.findElements(LOAD_MORE);
+                    idle = b.isEmpty() || !"true".equals(b.get(0).getAttribute("aria-busy"));
+                } catch (org.openqa.selenium.StaleElementReferenceException e) {
+                    return null; // re-rendering; poll again
+                }
+                int n = getVideoCardCount();
+                boolean stable = n == last[0];
+                last[0] = n;
+                return idle && stable ? n : null;
+            });
+        } catch (org.openqa.selenium.TimeoutException e) {
+            return getVideoCardCount();
+        }
+    }
+
+    /** Clicks "Load more" and returns the card count once it grows beyond {@code before}; -1 if it never did (10s). */
+    public int clickLoadMoreAndWaitForMoreCards(int before) {
+        step("Clicking Load more (cards before: " + before + ")");
+        WebElement btn = wait.waitForClickable(LOAD_MORE);
+        // Centre it first: at the page bottom a sticky bar/overlay can intercept a plain click.
+        ((org.openqa.selenium.JavascriptExecutor) driver)
+                .executeScript("arguments[0].scrollIntoView({block:'center'});", btn);
+        try {
+            btn.click();
+        } catch (org.openqa.selenium.ElementClickInterceptedException e) {
+            step("Click intercepted by an overlay; retrying with a JS click");
+            ((org.openqa.selenium.JavascriptExecutor) driver).executeScript("arguments[0].click();", btn);
+        }
+        int grown = waitForCardCount(c -> c > before);
+        return grown < 0 ? grown : waitForLoadSettled();
+    }
+
     public boolean isLoadMoreButtonPresent() { return check("load more button present", wait.isPresentWithin(LOAD_MORE, 5)); }
 
     public boolean isWatchNowLinkPresent() { return check("watch now link present", wait.isPresentWithin(LIB_WATCH_NOW, 5)); }

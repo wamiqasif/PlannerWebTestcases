@@ -52,6 +52,9 @@ public class TestListener implements ITestListener, IInvokedMethodListener {
         String reportPath = dir.getPath() + File.separator + "RFC_Execution_Report_" + timestamp + ".html";
 
         ExtentSparkReporter spark = new ExtentSparkReporter(reportPath);
+        // Bundle CSS/JS next to the report instead of loading them from cdn.jsdelivr.net / stackpath: when the CDN is
+        // blocked or unreachable (VPN, office proxy, offline) the page renders without its script and test logs never show.
+        spark.config().setOfflineMode(true);
         extent = new ExtentReports();
         extent.attachReporter(spark);
         StepLogger.setSink(TestListener::logStep);
