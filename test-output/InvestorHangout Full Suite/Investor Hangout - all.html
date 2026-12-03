@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Investor Hangout - all</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>53/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>51/6/0</td>
 </tr><tr>
-<td>Started on:</td><td>Thu Dec 03 10:23:21 IST 2026</td>
+<td>Started on:</td><td>Thu Dec 03 15:16:27 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>781 seconds (781995 ms)</td>
+<tr><td>Total time:</td><td>928 seconds (928454 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,12 +76,18 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs()'><b>tc207_otpModalHasDigitInputs</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-207 | Register Widget: OTP step has one OTP input + Submit, and the emailed OTP verifies</td>
-<td><div><pre>java.lang.RuntimeException: OTP mail not received from websitehelp@valueresearchonline.com within 90s
-	at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:103)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.readAndSubmitOtp(InvestorHangoutTest.java:127)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs(InvestorHangoutTest.java:502)
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc103_credibilityMetaLinePresent()'><b>tc103_credibilityMetaLinePresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-103 | Hero: credibility meta line '450+ episodes' is present</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //main//span[not(*) and contains(normalize-space(),&apos;episodes&apos;)] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:37)
+	at com.vro.rfc.pages.InvestorHangoutPage.getCredibilityMetaLineText(InvestorHangoutPage.java:323)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc103_credibilityMetaLinePresent(InvestorHangoutTest.java:277)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -110,12 +116,18 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace258721628", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace258721628'><pre>java.lang.RuntimeException: OTP mail not received from websitehelp@valueresearchonline.com within 90s
-	at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:103)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.readAndSubmitOtp(InvestorHangoutTest.java:127)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs(InvestorHangoutTest.java:502)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1835471543", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1835471543'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //main//span[not(*) and contains(normalize-space(),&apos;episodes&apos;)] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:37)
+	at com.vro.rfc.pages.InvestorHangoutPage.getCredibilityMetaLineText(InvestorHangoutPage.java:323)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc103_credibilityMetaLinePresent(InvestorHangoutTest.java:277)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -145,8 +157,428 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>95</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>16</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs()'><b>tc207_otpModalHasDigitInputs</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-207 | Register Widget: OTP step has one OTP input + Submit, and the emailed OTP verifies</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()=&apos;Or register with your email&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForClickable(WaitUtils.java:45)
+	at com.vro.rfc.pages.InvestorHangoutPage.revealEmailForm(InvestorHangoutPage.java:368)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndClickGetOtp(InvestorHangoutPage.java:384)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndSubmit(InvestorHangoutPage.java:756)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.requestOtp(InvestorHangoutTest.java:113)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs(InvestorHangoutTest.java:495)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2053115425", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2053115425'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()=&apos;Or register with your email&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForClickable(WaitUtils.java:45)
+	at com.vro.rfc.pages.InvestorHangoutPage.revealEmailForm(InvestorHangoutPage.java:368)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndClickGetOtp(InvestorHangoutPage.java:384)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndSubmit(InvestorHangoutPage.java:756)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.requestOtp(InvestorHangoutTest.java:113)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs(InvestorHangoutTest.java:495)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>26</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc404_clearSearchRestoresLibrary()'><b>tc404_clearSearchRestoresLibrary</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-404 | Search: clearing the search restores the full library</td>
+<td><div><pre>java.lang.AssertionError: Library has no cards expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc404_clearSearchRestoresLibrary(InvestorHangoutTest.java:805)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace527556644", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace527556644'><pre>java.lang.AssertionError: Library has no cards expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc404_clearSearchRestoresLibrary(InvestorHangoutTest.java:805)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>10</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc209_wrongOtpShowsError()'><b>tc209_wrongOtpShowsError</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-209 | Register Widget: wrong OTP is rejected with an error</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()=&apos;Or register with your email&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForClickable(WaitUtils.java:45)
+	at com.vro.rfc.pages.InvestorHangoutPage.revealEmailForm(InvestorHangoutPage.java:368)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndClickGetOtp(InvestorHangoutPage.java:384)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndSubmit(InvestorHangoutPage.java:756)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.requestOtp(InvestorHangoutTest.java:113)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc209_wrongOtpShowsError(InvestorHangoutTest.java:516)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1850109919", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1850109919'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()=&apos;Or register with your email&apos;] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForClickable(WaitUtils.java:45)
+	at com.vro.rfc.pages.InvestorHangoutPage.revealEmailForm(InvestorHangoutPage.java:368)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndClickGetOtp(InvestorHangoutPage.java:384)
+	at com.vro.rfc.pages.InvestorHangoutPage.enterEmailAndSubmit(InvestorHangoutPage.java:756)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.requestOtp(InvestorHangoutTest.java:113)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc209_wrongOtpShowsError(InvestorHangoutTest.java:516)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>17</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc208_socialProofLineDisplayed()'><b>tc208_socialProofLineDisplayed</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-208 | Register Widget: social proof '45,000+ investors' line is displayed</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //aside//span[starts-with(normalize-space(),&apos;Join &apos;) and contains(normalize-space(),&apos;investors&apos;)] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:37)
+	at com.vro.rfc.pages.InvestorHangoutPage.getSocialProofText(InvestorHangoutPage.java:351)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc208_socialProofLineDisplayed(InvestorHangoutTest.java:596)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2004020264", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2004020264'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //aside//span[starts-with(normalize-space(),&apos;Join &apos;) and contains(normalize-space(),&apos;investors&apos;)] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-42-generic&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.79, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43611}, goog:processID: 2489397, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43611/devtoo..., se:cdpVersion: 156.0.8078.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f418c85cf1df99627e5664258e440454
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:37)
+	at com.vro.rfc.pages.InvestorHangoutPage.getSocialProofText(InvestorHangoutPage.java:351)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc208_socialProofLineDisplayed(InvestorHangoutTest.java:596)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>16</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc402_searchFiltersLibrary()'><b>tc402_searchFiltersLibrary</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-402 | Search: entering a keyword filters the library</td>
+<td><div><pre>java.lang.AssertionError: Library has no cards to search expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc402_searchFiltersLibrary(InvestorHangoutTest.java:764)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1848778141", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1848778141'><pre>java.lang.AssertionError: Library has no cards to search expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc402_searchFiltersLibrary(InvestorHangoutTest.java:764)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>14</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -157,270 +589,260 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc102_heroSubtitleVisible()'><b>tc102_heroSubtitleVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-102 | Hero: value-proposition subtitle is visible</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcC02_reserveSpotButtonPresent()'><b>tcC02_reserveSpotButtonPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-C02 | Tracking: 'Reserve Spot' button is present for GTM lead event</td>
-<td></td>
-<td>2</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc701_testimonialsSectionPresent()'><b>tc701_testimonialsSectionPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-701 | Testimonials: section is present</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc104_sponsorBadgeVisible()'><b>tc104_sponsorBadgeVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-104 | Hero: 'Sponsored by Aditya Birla Capital' badge is visible</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc403_searchEmptyStateShown()'><b>tc403_searchEmptyStateShown</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-403 | Search: empty-state message shown for a no-results query</td>
-<td></td>
-<td>2</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc106_latestEpisodeCardPresent()'><b>tc106_latestEpisodeCardPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-106 | Hero: latest-episode feature card is present</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc206_emailSubmissionShowsOtpModal()'><b>tc206_emailSubmissionShowsOtpModal</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-206 | Register Widget: entering email shows OTP modal, and the emailed OTP verifies</td>
-<td></td>
-<td>46</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB06_gracefulDegradationWithoutYoutubeData()'><b>tcB06_gracefulDegradationWithoutYoutubeData</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B06 | Resilience: library grid stays intact when episode media cannot load (CDP-blocked)</td>
-<td></td>
-<td>2</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc105_adityaBirlaLogoRendered()'><b>tc105_adityaBirlaLogoRendered</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-105 | Hero: Aditya Birla Capital logo image is rendered</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc404_clearSearchRestoresLibrary()'><b>tc404_clearSearchRestoresLibrary</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-404 | Search: clearing the search restores the full library</td>
-<td></td>
-<td>2</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB02_metaDescriptionNonEmpty()'><b>tcB02_metaDescriptionNonEmpty</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B02 | SEO: <meta name='description'> is non-empty</td>
-<td></td>
-<td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc406_searchPlaceholder()'><b>tc406_searchPlaceholder</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-406 | Search: placeholder hints at example keywords</td>
-<td></td>
-<td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc901_reserveSpotRouteReachable()'><b>tc901_reserveSpotRouteReachable</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-901 | URLs: /reserve-spot/ route is reachable</td>
-<td></td>
-<td>6</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc101_heroHeadingVisible()'><b>tc101_heroHeadingVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-101 | Hero: H1 heading 'Investors' Hangout' is visible</td>
-<td></td>
-<td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc804_clickFaqItemExpandsAnswer()'><b>tc804_clickFaqItemExpandsAnswer</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-804 | FAQ: clicking a question expands its answer</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB01_titleTagContainsHangout()'><b>tcB01_titleTagContainsHangout</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B01 | SEO: browser <title> tag contains 'Investors' Hangout'</td>
-<td></td>
-<td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc103_credibilityMetaLinePresent()'><b>tc103_credibilityMetaLinePresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-103 | Hero: credibility meta line '450+ episodes' is present</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc107_latestEpisodeCardTitleNotEmpty()'><b>tc107_latestEpisodeCardTitleNotEmpty</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-107 | Hero: latest-episode card has a non-empty title</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc805_clickExpandedFaqItemCollapsesAnswer()'><b>tc805_clickExpandedFaqItemCollapsesAnswer</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-805 | FAQ: clicking an expanded question collapses it</td>
-<td></td>
-<td>4</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc109_latestEpisodeCardCtaLinkValid()'><b>tc109_latestEpisodeCardCtaLinkValid</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-109 | Hero: latest-episode card CTA link has a valid href</td>
-<td></td>
-<td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc407_searchByTitleWord()'><b>tc407_searchByTitleWord</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-407 | Search: a word from a visible episode title returns that episode</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc202_upcomingEpisodeTitleDisplayed()'><b>tc202_upcomingEpisodeTitleDisplayed</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-202 | Register Widget: upcoming episode title is displayed</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc802_allThreePrdFaqQuestionsPresent()'><b>tc802_allThreePrdFaqQuestionsPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-802 | FAQ: all three PRD-specified questions are present</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcC02_reserveSpotButtonPresent()'><b>tcC02_reserveSpotButtonPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-C02 | Tracking: 'Reserve Spot' button is present for GTM lead event</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc306_loadMoreButtonPresent()'><b>tc306_loadMoreButtonPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-306 | Load more: button present with the first batch of 9 episodes</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcC03_googleOneTapTrackingElementPresent()'><b>tcC03_googleOneTapTrackingElementPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-C03 | Tracking: Google One-Tap container is present for GTM sign-up event</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB03_canonicalUrlTagCorrect()'><b>tcB03_canonicalUrlTagCorrect</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B03 | SEO: canonical URL tag is present and points to the production URL</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc801_faqSectionPresent()'><b>tc801_faqSectionPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-801 | FAQ: section is present</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc408_searchSpecialCharacters()'><b>tc408_searchSpecialCharacters</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-408 | Search: special characters are handled gracefully</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc402_searchFiltersLibrary()'><b>tc402_searchFiltersLibrary</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-402 | Search: entering a keyword filters the library</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB05_faqAccordionHasAriaExpanded()'><b>tcB05_faqAccordionHasAriaExpanded</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B05 | Accessibility: FAQ accordion triggers have aria-expanded attribute</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc203_hostNameDhirendraKumarShown()'><b>tc203_hostNameDhirendraKumarShown</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-203 | Register Widget: host name 'Dhirendra Kumar' is shown</td>
-<td></td>
-<td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc204_googleOneTapContainerPresent()'><b>tc204_googleOneTapContainerPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-204 | Register Widget: Google One-Tap container is present</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc211_resendOtpDeliversWorkingCode()'><b>tc211_resendOtpDeliversWorkingCode</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-211 | Register Widget: Resend code re-issues the same OTP, which still works</td>
 <td></td>
-<td>76</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>73</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcC01_watchNowTrackingElementPresent()'><b>tcC01_watchNowTrackingElementPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-C01 | Tracking: 'Watch Now' clickable element is present for GTM</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc406_searchPlaceholder()'><b>tc406_searchPlaceholder</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-406 | Search: placeholder hints at example keywords</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc208_socialProofLineDisplayed()'><b>tc208_socialProofLineDisplayed</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-208 | Register Widget: social proof '45,000+ investors' line is displayed</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc105_adityaBirlaLogoRendered()'><b>tc105_adityaBirlaLogoRendered</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-105 | Hero: Aditya Birla Capital logo image is rendered</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc703_allTestimonialsHaveAttributions()'><b>tc703_allTestimonialsHaveAttributions</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-703 | Testimonials: every testimonial has an attribution</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc109_latestEpisodeCardCtaLinkValid()'><b>tc109_latestEpisodeCardCtaLinkValid</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-109 | Hero: latest-episode card CTA link has a valid href</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB06_gracefulDegradationWithoutYoutubeData()'><b>tcB06_gracefulDegradationWithoutYoutubeData</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B06 | Resilience: library grid stays intact when episode media cannot load (CDP-blocked)</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc205_emailInputPresent()'><b>tc205_emailInputPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-205 | Register Widget: email input field is present</td>
 <td></td>
 <td>2</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc102_heroSubtitleVisible()'><b>tc102_heroSubtitleVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-102 | Hero: value-proposition subtitle is visible</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc801_faqSectionPresent()'><b>tc801_faqSectionPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-801 | FAQ: section is present</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc702_atLeastOneTestimonialDisplayed()'><b>tc702_atLeastOneTestimonialDisplayed</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-702 | Testimonials: at least one testimonial is displayed</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc902_legacyUrlRedirects()'><b>tc902_legacyUrlRedirects</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-902 | URLs: legacy /1000/ URL redirects away</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc001_pageLoadsAtCorrectUrl()'><b>tc001_pageLoadsAtCorrectUrl</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-001 | Page loads at the correct URL and is not a 404</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc210_emptyOtpShowsValidation()'><b>tc210_emptyOtpShowsValidation</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-210 | Register Widget: empty OTP shows 'Enter all 6 digits.'</td>
 <td></td>
 <td>4</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc401_searchBoxPresent()'><b>tc401_searchBoxPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-401 | Search: keyword search box is present</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc703_allTestimonialsHaveAttributions()'><b>tc703_allTestimonialsHaveAttributions</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-703 | Testimonials: every testimonial has an attribution</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc305_clickingWatchNowOpensEpisode()'><b>tc305_clickingWatchNowOpensEpisode</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-305 | Video Library: clicking 'Watch Now' opens the episode</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc307_loadMoreAddsNine()'><b>tc307_loadMoreAddsNine</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-307 | Load more: each click loads 9 more episodes</td>
 <td></td>
-<td>8</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>11</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc002_sessionPersistsAfterVisit()'><b>tc002_sessionPersistsAfterVisit</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-002 | Authenticated session persists after visiting the page</td>
-<td></td>
-<td>4</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc201_liveThisFridayBadgeVisible()'><b>tc201_liveThisFridayBadgeVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-201 | Register Widget: 'Live this Friday' badge is visible</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc802_allThreePrdFaqQuestionsPresent()'><b>tc802_allThreePrdFaqQuestionsPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-802 | FAQ: all three PRD-specified questions are present</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc409_searchNarrowsToSubset()'><b>tc409_searchNarrowsToSubset</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-409 | Search: 'Diwali' narrows the library to a subset</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc303_firstCardHasAllRequiredFields()'><b>tc303_firstCardHasAllRequiredFields</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-303 | Video Library: first card has all required fields (thumbnail, title, date, duration, views, Watch Now)</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB02_metaDescriptionNonEmpty()'><b>tcB02_metaDescriptionNonEmpty</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B02 | SEO: <meta name='description'> is non-empty</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc108_latestEpisodeCardHasPublishDate()'><b>tc108_latestEpisodeCardHasPublishDate</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-108 | Hero: latest-episode card has a publish date</td>
-<td></td>
-<td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc702_atLeastOneTestimonialDisplayed()'><b>tc702_atLeastOneTestimonialDisplayed</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-702 | Testimonials: at least one testimonial is displayed</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB01_titleTagContainsHangout()'><b>tcB01_titleTagContainsHangout</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B01 | SEO: browser <title> tag contains 'Investors' Hangout'</td>
 <td></td>
 <td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB04_sponsorBadgeVisibleAtMobileWidth()'><b>tcB04_sponsorBadgeVisibleAtMobileWidth</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B04 | Responsive/Legal: sponsor badge is visible at 375px mobile width</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc201_liveThisFridayBadgeVisible()'><b>tc201_liveThisFridayBadgeVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-201 | Register Widget: 'Live this Friday' badge is visible</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc206_emailSubmissionShowsOtpModal()'><b>tc206_emailSubmissionShowsOtpModal</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-206 | Register Widget: entering email shows OTP modal, and the emailed OTP verifies</td>
+<td></td>
+<td>30</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc407_searchByTitleWord()'><b>tc407_searchByTitleWord</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-407 | Search: a word from a visible episode title returns that episode</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc001_pageLoadsAtCorrectUrl()'><b>tc001_pageLoadsAtCorrectUrl</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-001 | Page loads at the correct URL and is not a 404</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc107_latestEpisodeCardTitleNotEmpty()'><b>tc107_latestEpisodeCardTitleNotEmpty</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-107 | Hero: latest-episode card has a non-empty title</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc301_videoLibrarySectionPresent()'><b>tc301_videoLibrarySectionPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-301 | Video Library: library section is present</td>
 <td></td>
 <td>0</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc302_libraryHasAtLeastOneCard()'><b>tc302_libraryHasAtLeastOneCard</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-302 | Video Library: at least one episode card is rendered</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc308_loadMoreUnavailableAtEnd()'><b>tc308_loadMoreUnavailableAtEnd</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-308 | Load more: button unavailable once all episodes are loaded</td>
+<td></td>
+<td>131</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc002_sessionPersistsAfterVisit()'><b>tc002_sessionPersistsAfterVisit</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-002 | Authenticated session persists after visiting the page</td>
+<td></td>
+<td>5</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB04_sponsorBadgeVisibleAtMobileWidth()'><b>tcB04_sponsorBadgeVisibleAtMobileWidth</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B04 | Responsive/Legal: sponsor badge is visible at 375px mobile width</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB05_faqAccordionHasAriaExpanded()'><b>tcB05_faqAccordionHasAriaExpanded</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B05 | Accessibility: FAQ accordion triggers have aria-expanded attribute</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcC01_watchNowTrackingElementPresent()'><b>tcC01_watchNowTrackingElementPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-C01 | Tracking: 'Watch Now' clickable element is present for GTM</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc101_heroHeadingVisible()'><b>tc101_heroHeadingVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-101 | Hero: H1 heading 'Investors' Hangout' is visible</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB03_canonicalUrlTagCorrect()'><b>tcB03_canonicalUrlTagCorrect</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-B03 | SEO: canonical URL tag is present and points to the production URL</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc901_reserveSpotRouteReachable()'><b>tc901_reserveSpotRouteReachable</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-901 | URLs: /reserve-spot/ route is reachable</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc405_searchCaseInsensitive()'><b>tc405_searchCaseInsensitive</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-405 | Search: query is case-insensitive</td>
 <td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc209_wrongOtpShowsError()'><b>tc209_wrongOtpShowsError</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-209 | Register Widget: wrong OTP is rejected with an error</td>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc104_sponsorBadgeVisible()'><b>tc104_sponsorBadgeVisible</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-104 | Hero: 'Sponsored by Aditya Birla Capital' badge is visible</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc204_googleOneTapContainerPresent()'><b>tc204_googleOneTapContainerPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-204 | Register Widget: Google One-Tap container is present</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tcC03_googleOneTapTrackingElementPresent()'><b>tcC03_googleOneTapTrackingElementPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-C03 | Tracking: Google One-Tap container is present for GTM sign-up event</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc408_searchSpecialCharacters()'><b>tc408_searchSpecialCharacters</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-408 | Search: special characters are handled gracefully</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc401_searchBoxPresent()'><b>tc401_searchBoxPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-401 | Search: keyword search box is present</td>
 <td></td>
 <td>5</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc108_latestEpisodeCardHasPublishDate()'><b>tc108_latestEpisodeCardHasPublishDate</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-108 | Hero: latest-episode card has a publish date</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc305_clickingWatchNowOpensEpisode()'><b>tc305_clickingWatchNowOpensEpisode</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-305 | Video Library: clicking 'Watch Now' opens the episode</td>
+<td></td>
+<td>10</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc403_searchEmptyStateShown()'><b>tc403_searchEmptyStateShown</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-403 | Search: empty-state message shown for a no-results query</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc803_faqHasAtLeastThreeItems()'><b>tc803_faqHasAtLeastThreeItems</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-803 | FAQ: at least 3 accordion items are present</td>
 <td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc203_hostNameDhirendraKumarShown()'><b>tc203_hostNameDhirendraKumarShown</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-203 | Register Widget: host name 'Dhirendra Kumar' is shown</td>
+<td></td>
 <td>1</td>
-<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@7dc19a70</td></tr>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc106_latestEpisodeCardPresent()'><b>tc106_latestEpisodeCardPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-106 | Hero: latest-episode feature card is present</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc701_testimonialsSectionPresent()'><b>tc701_testimonialsSectionPresent</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-701 | Testimonials: section is present</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc302_libraryHasAtLeastOneCard()'><b>tc302_libraryHasAtLeastOneCard</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-302 | Video Library: at least one episode card is rendered</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc303_firstCardHasAllRequiredFields()'><b>tc303_firstCardHasAllRequiredFields</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-303 | Video Library: first card has all required fields (thumbnail, title, date, duration, views, Watch Now)</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.InvestorHangoutTest.tc805_clickExpandedFaqItemCollapsesAnswer()'><b>tc805_clickExpandedFaqItemCollapsesAnswer</b><br>Test class: com.vro.rfc.tests.rfc.InvestorHangoutTest<br>Test method: TC-IH-805 | FAQ: clicking an expanded question collapses it</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.InvestorHangoutTest@37313c65</td></tr>
 </table><p>
 </body>
 </html>

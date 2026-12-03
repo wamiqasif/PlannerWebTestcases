@@ -8,12 +8,17 @@
     <classes>
       <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
         <methods>
+          <include name="tc103_credibilityMetaLinePresent"/>
           <include name="initPage"/>
+          <include name="tc208_socialProofLineDisplayed"/>
+          <include name="tc209_wrongOtpShowsError"/>
           <include name="tc207_otpModalHasDigitInputs"/>
           <include name="suiteTearDown"/>
           <include name="returnToBaseUrl"/>
+          <include name="tc402_searchFiltersLibrary"/>
           <include name="restoreViewport"/>
           <include name="suiteSetup"/>
+          <include name="tc404_clearSearchRestoresLibrary"/>
           <include name="recoverToDashboard"/>
         </methods>
       </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->

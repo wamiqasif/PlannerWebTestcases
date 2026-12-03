@@ -8,11 +8,101 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">17,887</td><td></td><td></td></tr>
+<tr><th colspan="8">Failed suite [Default suite]</th></tr>
+<tr><td><a href="#t0">Default test(failed)</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">13</td><td class="num">167,976</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.vro.rfc.tests.rfc.InvestorHangoutTest</td><td><a href="#m0">tc209_wrongOtpShowsError</a></td><td rowspan="1">1796277136454</td><td rowspan="1">8060</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Failed suite [Default suite]</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test(failed) &#8212; failed</th></tr><tr class="failedeven"><td rowspan="13">com.vro.rfc.tests.rfc.REITSInvitsTest</td><td><a href="#m0">tc009_motilalIndexShowsReitTable</a></td><td rowspan="1">1796297774377</td><td rowspan="1">1</td></tr><tr class="failedeven"><td><a href="#m1">tc010_mahindraFofShowsReitTable</a></td><td rowspan="1">1796297761496</td><td rowspan="1">8914</td></tr><tr class="failedeven"><td><a href="#m2">tc011_thresholdRule</a></td><td rowspan="1">1796297750526</td><td rowspan="1">7400</td></tr><tr class="failedeven"><td><a href="#m3">tc030_seeDebtInvestmentsHasNoReit</a></td><td rowspan="1">1796297613742</td><td rowspan="1">8746</td></tr><tr class="failedeven"><td><a href="#m4">tc036_hybridEquityConcentrationSameAsEquityPages</a></td><td rowspan="9">1796297647332</td><td rowspan="9">9910</td></tr><tr class="failedeven"><td><a href="#m5">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m6">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m7">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m8">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m9">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m10">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m11">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr><tr class="failedeven"><td><a href="#m12">tc036_hybridEquityConcentrationSameAsEquityPages</a></td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">com.vro.rfc.tests.rfc.InvestorHangoutTest#tc209_wrongOtpShowsError</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Default test(failed)</h2><h3 id="m0">com.vro.rfc.tests.rfc.REITSInvitsTest#tc009_motilalIndexShowsReitTable</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Motilal index (REIT 60.15 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable(REITSInvitsTest.java:273)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.vro.rfc.tests.rfc.REITSInvitsTest#tc010_mahindraFofShowsReitTable</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Mahindra FoF (REIT 99.46 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable(REITSInvitsTest.java:280)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.vro.rfc.tests.rfc.REITSInvitsTest#tc011_thresholdRule</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>46321</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Fund 46321 REIT exposure 60.15 % layout(equity/hybrid=true) -&gt; REIT table expected=true, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule(REITSInvitsTest.java:304)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.vro.rfc.tests.rfc.REITSInvitsTest#tc030_seeDebtInvestmentsHasNoReit</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: &apos;See Debt Investments&apos; lists a REIT/InvIT instrument: [Knowledge Realty Trust, Real Estate Investment Trusts, AAA, 704, 0.34] expected [false] but found [true]
+	at com.vro.rfc.base.Verify.lambda$assertFalse$2(Verify.java:31)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertFalse(Verify.java:31)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit(REITSInvitsTest.java:509)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>2668</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 2668 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>17136</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 17136 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>686</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 686 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>16055</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 16055 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>31784</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 31784 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>2882</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 2882 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>17359</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 17359 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>16453</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 16453 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.vro.rfc.tests.rfc.REITSInvitsTest#tc036_hybridEquityConcentrationSameAsEquityPages</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>3906</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Hybrid fund 3906 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

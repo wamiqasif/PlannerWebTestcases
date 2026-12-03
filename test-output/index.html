@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 13 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -38,8 +38,8 @@
       <div class="suite">
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
-            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
-              <span class="suite-name border-passed">Default suite</span>
+            <a href="#" panel-name="suite-Failed_suite__Default_suite_" class="navigator-link">
+              <span class="suite-name border-failed">Failed suite [Default suite]</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -49,37 +49,37 @@
             <div class="suite-section-content">
               <ul>
                 <li>
-                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>testng-customsuite.xml</span>
+                  <a href="#" panel-name="test-xml-Failed_suite__Default_suite_" class="navigator-link ">
+                    <span>testng-failed.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                  <a href="#" panel-name="testlist-Failed_suite__Default_suite_" class="navigator-link ">
                     <span class="test-stats">1 test</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                  <a href="#" panel-name="group-Failed_suite__Default_suite_" class="navigator-link ">
                     <span>0 groups</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                  <a href="#" panel-name="times-Failed_suite__Default_suite_" class="navigator-link ">
                     <span>Times</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                  <a href="#" panel-name="reporter-Failed_suite__Default_suite_" class="navigator-link ">
                     <span>Reporter output</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                  <a href="#" panel-name="ignored-methods-Failed_suite__Default_suite_" class="navigator-link ">
                     <span>Ignored methods</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                  <a href="#" panel-name="chronological-Failed_suite__Default_suite_" class="navigator-link ">
                     <span>Chronological view</span>
                   </a> <!-- navigator-link  -->
                 </li>
@@ -92,21 +92,81 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">13 methods, 13 failed,   </span>
                   </li>
                   <li>
-                    <span class="method-list-title passed">Passed methods</span>
-                    <span class="show-or-hide-methods passed">
-                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
-                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Failed_suite__Default_suite_" class="hide-methods failed suite-Failed_suite__Default_suite_"> (hide)</a> <!-- hide-methods failed suite-Failed_suite__Default_suite_ -->
+                      <a href="#" panel-name="suite-Failed_suite__Default_suite_" class="show-methods failed suite-Failed_suite__Default_suite_"> (show)</a> <!-- show-methods failed suite-Failed_suite__Default_suite_ -->
                     </span>
-                    <div class="method-list-content passed suite-Default_suite">
+                    <div class="method-list-content failed suite-Failed_suite__Default_suite_">
                       <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="com.vro.rfc.tests.rfc.InvestorHangoutTest" class="method navigator-link" hash-for-method="tc209_wrongOtpShowsError">tc209_wrongOtpShowsError</a> <!-- method navigator-link -->
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc009_motilalIndexShowsReitTable">tc009_motilalIndexShowsReitTable</a> <!-- method navigator-link -->
                       </span>
                       <br/>
-                    </div> <!-- method-list-content passed suite-Default_suite -->
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc010_mahindraFofShowsReitTable">tc010_mahindraFofShowsReitTable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc011_thresholdRule(46321)">tc011_thresholdRule(46321)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc030_seeDebtInvestmentsHasNoReit">tc030_seeDebtInvestmentsHasNoReit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(2668)">tc036_hybridEquityConcentrationSameAsEquityPages(2668)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(17136)">tc036_hybridEquityConcentrationSameAsEquityPages(17136)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(686)">tc036_hybridEquityConcentrationSameAsEquityPages(686)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(16055)">tc036_hybridEquityConcentrationSameAsEquityPages(16055)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(31784)">tc036_hybridEquityConcentrationSameAsEquityPages(31784)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(2882)">tc036_hybridEquityConcentrationSameAsEquityPages(2882)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(17359)">tc036_hybridEquityConcentrationSameAsEquityPages(17359)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(16453)">tc036_hybridEquityConcentrationSameAsEquityPages(16453)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Failed_suite__Default_suite_" title="com.vro.rfc.tests.rfc.REITSInvitsTest" class="method navigator-link" hash-for-method="tc036_hybridEquityConcentrationSameAsEquityPages(3906)">tc036_hybridEquityConcentrationSameAsEquityPages(3906)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Failed_suite__Default_suite_ -->
                   </li>
                 </ul>
               </div> <!-- suite-section-content -->
@@ -117,260 +177,621 @@
     </div> <!-- navigator-root -->
     <div class="wrapper">
       <div class="main-panel-root">
-        <div panel-name="suite-Default_suite" class="panel Default_suite">
-          <div class="suite-Default_suite-class-passed">
+        <div panel-name="suite-Failed_suite__Default_suite_" class="panel Failed_suite__Default_suite_">
+          <div class="suite-Failed_suite__Default_suite_-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">com.vro.rfc.tests.rfc.InvestorHangoutTest</span>
+              <img src="failed.png"/>
+              <span class="class-name">com.vro.rfc.tests.rfc.REITSInvitsTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="tc209_wrongOtpShowsError">
-                  </a> <!-- tc209_wrongOtpShowsError -->
-                  <span class="method-name">tc209_wrongOtpShowsError</span>
+                  <a name="tc009_motilalIndexShowsReitTable">
+                  </a> <!-- tc009_motilalIndexShowsReitTable -->
+                  <span class="method-name">tc009_motilalIndexShowsReitTable</span>
+                  <div class="stack-trace">java.lang.AssertionError: Motilal index (REIT 60.15 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable(REITSInvitsTest.java:273)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
                   <em>
-(TC-IH-209 | Register Widget: wrong OTP is rejected with an error)                  </em>
+(TC-REIT-009 | R3 | PRODUCT FINDING: Motilal Oswal Nifty REITs & Realty Index has 60 % REIT but no 'Top REITs & InvITs Holdings' table)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc010_mahindraFofShowsReitTable">
+                  </a> <!-- tc010_mahindraFofShowsReitTable -->
+                  <span class="method-name">tc010_mahindraFofShowsReitTable</span>
+                  <div class="stack-trace">java.lang.AssertionError: Mahindra FoF (REIT 99.46 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable(REITSInvitsTest.java:280)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-010 | R3 | PRODUCT FINDING: Mahindra Manulife Asia Pacific REITs FoF has 99 % REIT but no 'Top REITs & InvITs Holdings' table)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc011_thresholdRule(46321)">
+                  </a> <!-- tc011_thresholdRule(46321) -->
+                  <span class="method-name">tc011_thresholdRule</span>
+                  <span class="parameters">(46321)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Fund 46321 REIT exposure 60.15 % layout(equity/hybrid=true) -&gt; REIT table expected=true, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule(REITSInvitsTest.java:304)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc030_seeDebtInvestmentsHasNoReit">
+                  </a> <!-- tc030_seeDebtInvestmentsHasNoReit -->
+                  <span class="method-name">tc030_seeDebtInvestmentsHasNoReit</span>
+                  <div class="stack-trace">java.lang.AssertionError: &apos;See Debt Investments&apos; lists a REIT/InvIT instrument: [Knowledge Realty Trust, Real Estate Investment Trusts, AAA, 704, 0.34] expected [false] but found [true]
+	at com.vro.rfc.base.Verify.lambda$assertFalse$2(Verify.java:31)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertFalse(Verify.java:31)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit(REITSInvitsTest.java:509)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-030 | R12 | PRODUCT FINDING: 'See Debt Investments' list must not include REIT/InvIT instruments)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(2668)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(2668) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(2668)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 2668 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(17136)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(17136) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(17136)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 17136 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(686)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(686) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(686)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 686 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(16055)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(16055) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(16055)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 16055 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(31784)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(31784) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(31784)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 31784 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(2882)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(2882) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(2882)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 2882 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(17359)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(17359) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(17359)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 17359 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(16453)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(16453) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(16453)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 16453 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc036_hybridEquityConcentrationSameAsEquityPages(3906)">
+                  </a> <!-- tc036_hybridEquityConcentrationSameAsEquityPages(3906) -->
+                  <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages</span>
+                  <span class="parameters">(3906)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Hybrid fund 3906 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings'))                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Default_suite-class-passed -->
-        </div> <!-- panel Default_suite -->
-        <div panel-name="test-xml-Default_suite" class="panel">
+          </div> <!-- suite-Failed_suite__Default_suite_-class-failed -->
+        </div> <!-- panel Failed_suite__Default_suite_ -->
+        <div panel-name="test-xml-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">/tmp/testng-eclipse--1269406973/testng-customsuite.xml</span>
+            <span class="header-content">/home/wamik/RFC_CR/test-output/testng-failed.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+&lt;suite name=&quot;Failed suite [Default suite]&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test(failed)&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.vro.rfc.tests.rfc.InvestorHangoutTest&quot;&gt;
+      &lt;class name=&quot;com.vro.rfc.tests.rfc.REITSInvitsTest&quot;&gt;
         &lt;methods&gt;
-          &lt;include name=&quot;tc209_wrongOtpShowsError&quot;/&gt;
+          &lt;include name=&quot;tc030_seeDebtInvestmentsHasNoReit&quot;/&gt;
+          &lt;include name=&quot;tc036_hybridEquityConcentrationSameAsEquityPages&quot; invocation-numbers=&quot;0 1 2 3 4 5 6 7 8&quot;/&gt;
+          &lt;include name=&quot;suiteTearDown&quot;/&gt;
+          &lt;include name=&quot;tc011_thresholdRule&quot; invocation-numbers=&quot;3&quot;/&gt;
+          &lt;include name=&quot;suiteSetup&quot;/&gt;
+          &lt;include name=&quot;tc010_mahindraFofShowsReitTable&quot;/&gt;
+          &lt;include name=&quot;tc009_motilalIndexShowsReitTable&quot;/&gt;
+          &lt;include name=&quot;restoreRememberedInvestor&quot;/&gt;
+          &lt;include name=&quot;initPage&quot;/&gt;
+          &lt;include name=&quot;recoverToDashboard&quot;/&gt;
         &lt;/methods&gt;
-      &lt;/class&gt; &lt;!-- com.vro.rfc.tests.rfc.InvestorHangoutTest --&gt;
+      &lt;/class&gt; &lt;!-- com.vro.rfc.tests.rfc.REITSInvitsTest --&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Default test --&gt;
-&lt;/suite&gt; &lt;!-- Default suite --&gt;
+  &lt;/test&gt; &lt;!-- Default test(failed) --&gt;
+&lt;/suite&gt; &lt;!-- Failed suite [Default suite] --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="testlist-Default_suite" class="panel">
+        <div panel-name="testlist-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Tests for Default suite</span>
+            <span class="header-content">Tests for Failed suite [Default suite]</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Default test (1 class)</span>
+                <span class="test-name">Default test(failed) (1 class)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="group-Default_suite" class="panel">
+        <div panel-name="group-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Groups for Default suite</span>
+            <span class="header-content">Groups for Failed suite [Default suite]</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="times-Default_suite" class="panel">
+        <div panel-name="times-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Times for Default suite</span>
+            <span class="header-content">Times for Failed suite [Default suite]</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="times-div">
               <script type="text/javascript">
-suiteTableInitFunctions.push('tableData_Default_suite');
-function tableData_Default_suite() {
+suiteTableInitFunctions.push('tableData_Failed_suite__Default_suite_');
+function tableData_Failed_suite__Default_suite_() {
 var data = new google.visualization.DataTable();
 data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(13);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'tc209_wrongOtpShowsError')
-data.setCell(0, 2, 'com.vro.rfc.tests.rfc.InvestorHangoutTest')
-data.setCell(0, 3, 8060);
-window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+data.setCell(0, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(0, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(0, 3, 16049);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(1, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(1, 3, 9910);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(2, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(2, 3, 9369);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(3, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(3, 3, 9232);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(4, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(4, 3, 9010);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc010_mahindraFofShowsReitTable')
+data.setCell(5, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(5, 3, 8914);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(6, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(6, 3, 8828);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(7, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(7, 3, 8818);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(8, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(8, 3, 8805);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc036_hybridEquityConcentrationSameAsEquityPages')
+data.setCell(9, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(9, 3, 8792);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc030_seeDebtInvestmentsHasNoReit')
+data.setCell(10, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(10, 3, 8746);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'tc011_thresholdRule')
+data.setCell(11, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(11, 3, 7400);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'tc009_motilalIndexShowsReitTable')
+data.setCell(12, 2, 'com.vro.rfc.tests.rfc.REITSInvitsTest')
+data.setCell(12, 3, 1);
+window.suiteTableData['Failed_suite__Default_suite_']= { tableData: data, tableDiv: 'times-div-Failed_suite__Default_suite_'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 8 seconds</span>
-              <div id="times-div-Default_suite">
-              </div> <!-- times-div-Default_suite -->
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Failed_suite__Default_suite_">
+              </div> <!-- times-div-Failed_suite__Default_suite_ -->
             </div> <!-- times-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="reporter-Default_suite" class="panel">
+        <div panel-name="reporter-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Reporter output for Default suite</span>
+            <span class="header-content">Reporter output for Failed suite [Default suite]</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="ignored-methods-Default_suite" class="panel">
+        <div panel-name="ignored-methods-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">56 ignored methods</span>
+            <span class="header-content">38 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
-              <span class="ignored-class-name">com.vro.rfc.tests.rfc.InvestorHangoutTest</span>
+              <span class="ignored-class-name">com.vro.rfc.tests.rfc.REITSInvitsTest</span>
               <div class="ignored-methods-div">
-                <span class="ignored-method-name">tc207_otpModalHasDigitInputs</span>
+                <span class="ignored-method-name">tc028_debtCreditRatingBuckets</span>
                 <br/>
-                <span class="ignored-method-name">tc205_emailInputPresent</span>
+                <span class="ignored-method-name">tc021_commodityPageUnchanged</span>
                 <br/>
-                <span class="ignored-method-name">tc210_emptyOtpShowsValidation</span>
+                <span class="ignored-method-name">tc024_reitTableHasTrendSelectorAndDate</span>
                 <br/>
-                <span class="ignored-method-name">tc206_emailSubmissionShowsOtpModal</span>
+                <span class="ignored-method-name">tc037_hybridKeepsDebtConcentration</span>
                 <br/>
-                <span class="ignored-method-name">tc101_heroHeadingVisible</span>
+                <span class="ignored-method-name">tc015_justBelowTwentyPercentHidesTable</span>
                 <br/>
-                <span class="ignored-method-name">tc408_searchSpecialCharacters</span>
+                <span class="ignored-method-name">tc005_overviewNomenclature</span>
                 <br/>
-                <span class="ignored-method-name">tc102_heroSubtitleVisible</span>
+                <span class="ignored-method-name">tc012_belowThresholdNoTableNoHeading</span>
                 <br/>
-                <span class="ignored-method-name">tc201_liveThisFridayBadgeVisible</span>
+                <span class="ignored-method-name">tc032_noReitCardInAnalysis</span>
                 <br/>
-                <span class="ignored-method-name">tc302_libraryHasAtLeastOneCard</span>
+                <span class="ignored-method-name">tc039_advisorWebBothSurfaces</span>
                 <br/>
-                <span class="ignored-method-name">tc406_searchPlaceholder</span>
+                <span class="ignored-method-name">tc008_reitTableShownAboveThreshold</span>
                 <br/>
-                <span class="ignored-method-name">tc104_sponsorBadgeVisible</span>
+                <span class="ignored-method-name">tc031_reitOnlyPortfolioNoDebtInvestmentsLink</span>
                 <br/>
-                <span class="ignored-method-name">tc409_searchNarrowsToSubset</span>
+                <span class="ignored-method-name">tc040_vroWeb</span>
                 <br/>
-                <span class="ignored-method-name">tc701_testimonialsSectionPresent</span>
+                <span class="ignored-method-name">tc020_hybridPageOrderWithReitTable</span>
                 <br/>
-                <span class="ignored-method-name">tc103_credibilityMetaLinePresent</span>
+                <span class="ignored-method-name">tc041_vroApp</span>
                 <br/>
-                <span class="ignored-method-name">tc301_videoLibrarySectionPresent</span>
+                <span class="ignored-method-name">tc029_reitOnlyPortfolioHasNoDebtCards</span>
                 <br/>
-                <span class="ignored-method-name">tcB06_gracefulDegradationWithoutYoutubeData</span>
+                <span class="ignored-method-name">tc007_performanceAndTransactionsNomenclature</span>
                 <br/>
-                <span class="ignored-method-name">tc202_upcomingEpisodeTitleDisplayed</span>
+                <span class="ignored-method-name">tc004_dashboardAssetClassName</span>
                 <br/>
-                <span class="ignored-method-name">tc801_faqSectionPresent</span>
+                <span class="ignored-method-name">tc038_equityPagesKeepSingleConcentration</span>
                 <br/>
-                <span class="ignored-method-name">tcB01_titleTagContainsHangout</span>
+                <span class="ignored-method-name">tc016_equityPageOrder</span>
                 <br/>
-                <span class="ignored-method-name">tcB04_sponsorBadgeVisibleAtMobileWidth</span>
+                <span class="ignored-method-name">tc003_reitIsSeparateFromEquity</span>
                 <br/>
-                <span class="ignored-method-name">tc307_loadMoreAddsNine</span>
+                <span class="ignored-method-name">tc034_categoryColumn</span>
                 <br/>
-                <span class="ignored-method-name">tc001_pageLoadsAtCorrectUrl</span>
+                <span class="ignored-method-name">tc042_advisorApp</span>
                 <br/>
-                <span class="ignored-method-name">tc107_latestEpisodeCardTitleNotEmpty</span>
+                <span class="ignored-method-name">tc023_reitTableRowsWellFormed</span>
                 <br/>
-                <span class="ignored-method-name">tc002_sessionPersistsAfterVisit</span>
+                <span class="ignored-method-name">tc013_zeroExposureNoTable</span>
                 <br/>
-                <span class="ignored-method-name">tc401_searchBoxPresent</span>
+                <span class="ignored-method-name">tc027_mfClassifiedByPrimaryCategory</span>
                 <br/>
-                <span class="ignored-method-name">tc203_hostNameDhirendraKumarShown</span>
+                <span class="ignored-method-name">tc019_hybridPageOrder</span>
                 <br/>
-                <span class="ignored-method-name">tc802_allThreePrdFaqQuestionsPresent</span>
+                <span class="ignored-method-name">tc014_exactlyTwentyPercentShowsTable</span>
                 <br/>
-                <span class="ignored-method-name">tcB05_faqAccordionHasAriaExpanded</span>
+                <span class="ignored-method-name">tc033_topTenTopFiveMatchHoldings</span>
                 <br/>
-                <span class="ignored-method-name">tc106_latestEpisodeCardPresent</span>
+                <span class="ignored-method-name">tc002_oldAssetClassNameGone</span>
                 <br/>
-                <span class="ignored-method-name">tc703_allTestimonialsHaveAttributions</span>
+                <span class="ignored-method-name">tc017_debtPageUnchanged</span>
                 <br/>
-                <span class="ignored-method-name">tc402_searchFiltersLibrary</span>
+                <span class="ignored-method-name">tc035_hybridEquityConcentrationHasNoBondMetrics</span>
                 <br/>
-                <span class="ignored-method-name">tc805_clickExpandedFaqItemCollapsesAnswer</span>
+                <span class="ignored-method-name">tc026_noReitInTopEquityHoldings</span>
                 <br/>
-                <span class="ignored-method-name">tc804_clickFaqItemExpandsAnswer</span>
+                <span class="ignored-method-name">tc006_noAlternativesAnywhereInTracker</span>
                 <br/>
-                <span class="ignored-method-name">tc211_resendOtpDeliversWorkingCode</span>
+                <span class="ignored-method-name">tc018_debtPageWithHighReitStillNoReitTable</span>
                 <br/>
-                <span class="ignored-method-name">tc407_searchByTitleWord</span>
+                <span class="ignored-method-name">tc025_noReitInTopDebtHoldings</span>
                 <br/>
-                <span class="ignored-method-name">tc109_latestEpisodeCardCtaLinkValid</span>
+                <span class="ignored-method-name">tc001_assetAllocationUsesNewName</span>
                 <br/>
-                <span class="ignored-method-name">tc702_atLeastOneTestimonialDisplayed</span>
+                <span class="ignored-method-name">tc022_reitTableSameColumnsAsEquity</span>
                 <br/>
-                <span class="ignored-method-name">tcB03_canonicalUrlTagCorrect</span>
-                <br/>
-                <span class="ignored-method-name">tc404_clearSearchRestoresLibrary</span>
-                <br/>
-                <span class="ignored-method-name">tc405_searchCaseInsensitive</span>
-                <br/>
-                <span class="ignored-method-name">tc105_adityaBirlaLogoRendered</span>
-                <br/>
-                <span class="ignored-method-name">tc306_loadMoreButtonPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc403_searchEmptyStateShown</span>
-                <br/>
-                <span class="ignored-method-name">tcB02_metaDescriptionNonEmpty</span>
-                <br/>
-                <span class="ignored-method-name">tc803_faqHasAtLeastThreeItems</span>
-                <br/>
-                <span class="ignored-method-name">tcC03_googleOneTapTrackingElementPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc303_firstCardHasAllRequiredFields</span>
-                <br/>
-                <span class="ignored-method-name">tc305_clickingWatchNowOpensEpisode</span>
-                <br/>
-                <span class="ignored-method-name">tc208_socialProofLineDisplayed</span>
-                <br/>
-                <span class="ignored-method-name">tc901_reserveSpotRouteReachable</span>
-                <br/>
-                <span class="ignored-method-name">tc108_latestEpisodeCardHasPublishDate</span>
-                <br/>
-                <span class="ignored-method-name">tc902_legacyUrlRedirects</span>
-                <br/>
-                <span class="ignored-method-name">tc308_loadMoreUnavailableAtEnd</span>
-                <br/>
-                <span class="ignored-method-name">tcC02_reserveSpotButtonPresent</span>
-                <br/>
-                <span class="ignored-method-name">tc204_googleOneTapContainerPresent</span>
-                <br/>
-                <span class="ignored-method-name">tcC01_watchNowTrackingElementPresent</span>
+                <span class="ignored-method-name">tc043_sifPages</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="chronological-Default_suite" class="panel">
+        <div panel-name="chronological-Failed_suite__Default_suite_" class="panel">
           <div class="main-panel-header rounded-window-top">
             <span class="header-content">Methods in chronological order</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.vro.rfc.tests.rfc.InvestorHangoutTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.vro.rfc.tests.rfc.REITSInvitsTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite before">
                 <span class="method-name">suiteSetup</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-suite before -->
               <div class="configuration-class before">
                 <span class="method-name">initPage</span>
-                <span class="method-start">11356 ms</span>
+                <span class="method-start">12091 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-method before">
                 <span class="method-name">recoverToDashboard</span>
-                <span class="method-start">11465 ms</span>
+                <span class="method-start">12096 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">tc209_wrongOtpShowsError</span>
-                <span class="method-start">15392 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc030_seeDebtInvestmentsHasNoReit</span>
+                <span class="method-start">16528 ms</span>
               </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">returnToBaseUrl</span>
-                <span class="method-start">23454 ms</span>
-              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">25278 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(3906)</span>
+                <span class="method-start">29795 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">45846 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(2668)</span>
+                <span class="method-start">50118 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">60029 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(16453)</span>
+                <span class="method-start">63586 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">72599 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(686)</span>
+                <span class="method-start">76220 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">85027 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(16055)</span>
+                <span class="method-start">88933 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">97727 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(31784)</span>
+                <span class="method-start">101293 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">110112 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(17136)</span>
+                <span class="method-start">114167 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">123401 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(2882)</span>
+                <span class="method-start">127642 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">136471 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc036_hybridEquityConcentrationSameAsEquityPages(17359)</span>
+                <span class="method-start">140330 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">149701 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc011_thresholdRule(46321)</span>
+                <span class="method-start">153312 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">160715 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc010_mahindraFofShowsReitTable</span>
+                <span class="method-start">164282 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">recoverToDashboard</span>
+                <span class="method-start">173198 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc009_motilalIndexShowsReitTable</span>
+                <span class="method-start">177163 ms</span>
+              </div> <!-- test-method -->
               <div class="configuration-class after">
-                <span class="method-name">restoreViewport</span>
-                <span class="method-start">29222 ms</span>
+                <span class="method-name">restoreRememberedInvestor</span>
+                <span class="method-start">177166 ms</span>
               </div> <!-- configuration-class after -->
               <div class="configuration-suite after">
                 <span class="method-name">suiteTearDown</span>
-                <span class="method-start">29276 ms</span>
+                <span class="method-start">180117 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

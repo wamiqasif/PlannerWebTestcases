@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test(failed)</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/6/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/13/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Sep 30 11:26:42 IST 2026</td>
+<td>Started on:</td><td>Thu Dec 03 17:03:29 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>170 seconds (170141 ms)</td>
+<tr><td>Total time:</td><td>167 seconds (167976 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,49 +76,22 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartIn1Year()'><b>verifyMonthlyIncomePlanGeneration_StartIn1Year</b><br>Test class: com.vro.rfc.tests.rfc.PortfolioPlannerTest<br>Test method: Monthly income form: 'In the next 1 year' timeframe generates the plan with the correct headline (PRD 11.3.5, and the 'Your regular income plan' note under 11.2.9)</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //h1[normalize-space()=&apos;Your investment plan&apos;]&apos; (tried for 15 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:40)
-	at com.vro.rfc.pages.PortfolioPlannerPage.waitUntilInvestmentPlanStepLoaded(PortfolioPlannerPage.java:455)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartIn1Year(PortfolioPlannerTest.java:328)
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable()'><b>tc010_mahindraFofShowsReitTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-010 | R3 | PRODUCT FINDING: Mahindra Manulife Asia Pacific REITs FoF has 99 % REIT but no 'Top REITs & InvITs Holdings' table</td>
+<td><div><pre>java.lang.AssertionError: Mahindra FoF (REIT 99.46 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable(REITSInvitsTest.java:280)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h1[normalize-space()=&apos;Your investment plan&apos;]&quot;}
-  (Session info: chrome=152.0.7977.64)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;6.17.0-1032-oem&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [0dcd9a9b91f69f01c48744d716fe28aa, findElement {value=//h1[normalize-space()=&apos;Your investment plan&apos;], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.64, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:46835}, goog:processID: 363856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46835/devtoo..., se:cdpVersion: 152.0.7977.64, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy15.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 31 more
-... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace278986288", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace278986288'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //h1[normalize-space()=&apos;Your investment plan&apos;]&apos; (tried for 15 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:40)
-	at com.vro.rfc.pages.PortfolioPlannerPage.waitUntilInvestmentPlanStepLoaded(PortfolioPlannerPage.java:455)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartIn1Year(PortfolioPlannerTest.java:328)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1358395221", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1358395221'><pre>java.lang.AssertionError: Mahindra FoF (REIT 99.46 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable(REITSInvitsTest.java:280)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -147,161 +120,27 @@ Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h1[normalize-space()=&apos;Your investment plan&apos;]&quot;}
-  (Session info: chrome=152.0.7977.64)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;6.17.0-1032-oem&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [0dcd9a9b91f69f01c48744d716fe28aa, findElement {value=//h1[normalize-space()=&apos;Your investment plan&apos;], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.64, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:46835}, goog:processID: 363856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46835/devtoo..., se:cdpVersion: 152.0.7977.64, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
-	at jdk.internal.reflect.GeneratedConstructorAccessor15.newInstance(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy15.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 31 more
 </pre></div></td>
-<td>27</td>
-<td>com.vro.rfc.tests.rfc.PortfolioPlannerTest@c05fddc</td></tr>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartImmediately()'><b>verifyMonthlyIncomePlanGeneration_StartImmediately</b><br>Test class: com.vro.rfc.tests.rfc.PortfolioPlannerTest<br>Test method: Monthly income form: 'Immediately' timeframe generates the plan (PRD 11.3.5)</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //h1[normalize-space()=&apos;Your investment plan&apos;]&apos; (tried for 15 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:40)
-	at com.vro.rfc.pages.PortfolioPlannerPage.waitUntilInvestmentPlanStepLoaded(PortfolioPlannerPage.java:455)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartImmediately(PortfolioPlannerTest.java:353)
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 2668</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 2668 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h1[normalize-space()=&apos;Your investment plan&apos;]&quot;}
-  (Session info: chrome=152.0.7977.64)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;6.17.0-1032-oem&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [0dcd9a9b91f69f01c48744d716fe28aa, findElement {value=//h1[normalize-space()=&apos;Your investment plan&apos;], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.64, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:46835}, goog:processID: 363856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46835/devtoo..., se:cdpVersion: 152.0.7977.64, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy15.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 31 more
-... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace520043771", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace520043771'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //h1[normalize-space()=&apos;Your investment plan&apos;]&apos; (tried for 15 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:40)
-	at com.vro.rfc.pages.PortfolioPlannerPage.waitUntilInvestmentPlanStepLoaded(PortfolioPlannerPage.java:455)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartImmediately(PortfolioPlannerTest.java:353)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h1[normalize-space()=&apos;Your investment plan&apos;]&quot;}
-  (Session info: chrome=152.0.7977.64)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;6.17.0-1032-oem&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [0dcd9a9b91f69f01c48744d716fe28aa, findElement {value=//h1[normalize-space()=&apos;Your investment plan&apos;], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.64, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:46835}, goog:processID: 363856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46835/devtoo..., se:cdpVersion: 152.0.7977.64, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
-	at jdk.internal.reflect.GeneratedConstructorAccessor15.newInstance(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy15.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 31 more
-</pre></div></td>
-<td>27</td>
-<td>com.vro.rfc.tests.rfc.PortfolioPlannerTest@c05fddc</td></tr>
-<tr>
-<td title='com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyTaxSavingPlanGeneration()'><b>verifyTaxSavingPlanGeneration</b><br>Test class: com.vro.rfc.tests.rfc.PortfolioPlannerTest<br>Test method: Tax-saving form: entering an amount and clicking Continue generates the investment plan (PRD 11.3.4). Headline check is a KNOWN MISMATCH: the real screen currently shows the generic 'Your investment plan' headline, not the PRD-mandated 'Your tax-saving plan' - kept as-is intentionally to surface the gap, same as the CTA-label tests above.</td>
-<td><div><pre>java.lang.AssertionError: PRD requires &apos;Your tax-saving plan&apos; as the headline for this journey expected [Your tax-saving plan] but found [Your investment plan]
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyTaxSavingPlanGeneration(PortfolioPlannerTest.java:415)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace685827172", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace685827172'><pre>java.lang.AssertionError: PRD requires &apos;Your tax-saving plan&apos; as the headline for this journey expected [Your tax-saving plan] but found [Your investment plan]
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1667460576", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1667460576'><pre>java.lang.AssertionError: Hybrid fund 2668 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
 	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyTaxSavingPlanGeneration(PortfolioPlannerTest.java:415)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -331,21 +170,26 @@ Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>15</td>
-<td>com.vro.rfc.tests.rfc.PortfolioPlannerTest@c05fddc</td></tr>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyShowInvestmentPlanButtonLabel_MonthlyIncome()'><b>verifyShowInvestmentPlanButtonLabel_MonthlyIncome</b><br>Test class: com.vro.rfc.tests.rfc.PortfolioPlannerTest<br>Test method: Monthly income form: CTA text vs PRD's 'Show investment plan' requirement. KNOWN MISMATCH: the real button is labelled 'Get Investment Plan', so this test is expected to fail until the PRD and the shipped UI are reconciled - kept as-is intentionally to surface the gap.</td>
-<td><div><pre>java.lang.AssertionError: PRD requires the CTA to read &apos;Show investment plan&apos; on ALL three planner-option screens expected [Show investment plan] but found [Get Investment Plan]
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyShowInvestmentPlanButtonLabel_MonthlyIncome(PortfolioPlannerTest.java:289)
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 17136</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 17136 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace105393903", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace105393903'><pre>java.lang.AssertionError: PRD requires the CTA to read &apos;Show investment plan&apos; on ALL three planner-option screens expected [Show investment plan] but found [Get Investment Plan]
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2132065745", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2132065745'><pre>java.lang.AssertionError: Hybrid fund 17136 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
 	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyShowInvestmentPlanButtonLabel_MonthlyIncome(PortfolioPlannerTest.java:289)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -375,21 +219,26 @@ Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>12</td>
-<td>com.vro.rfc.tests.rfc.PortfolioPlannerTest@c05fddc</td></tr>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyShowInvestmentPlanButtonLabel_TaxSaving()'><b>verifyShowInvestmentPlanButtonLabel_TaxSaving</b><br>Test class: com.vro.rfc.tests.rfc.PortfolioPlannerTest<br>Test method: Tax-saving form: CTA text vs PRD's 'Show investment plan' requirement. KNOWN MISMATCH: the real button is labelled 'Continue', so this test is expected to fail until the PRD and the shipped UI are reconciled - kept as-is intentionally to surface the gap.</td>
-<td><div><pre>java.lang.AssertionError: PRD requires the CTA to read &apos;Show investment plan&apos; on ALL three planner-option screens expected [Show investment plan] but found [Continue]
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyShowInvestmentPlanButtonLabel_TaxSaving(PortfolioPlannerTest.java:374)
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 686</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 686 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace651828130", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace651828130'><pre>java.lang.AssertionError: PRD requires the CTA to read &apos;Show investment plan&apos; on ALL three planner-option screens expected [Show investment plan] but found [Continue]
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1656758409", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1656758409'><pre>java.lang.AssertionError: Hybrid fund 686 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
 	at org.testng.Assert.assertEquals(Assert.java:132)
-	at org.testng.Assert.assertEquals(Assert.java:656)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyShowInvestmentPlanButtonLabel_TaxSaving(PortfolioPlannerTest.java:374)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -419,52 +268,26 @@ Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>11</td>
-<td>com.vro.rfc.tests.rfc.PortfolioPlannerTest@c05fddc</td></tr>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartIn1To5Years()'><b>verifyMonthlyIncomePlanGeneration_StartIn1To5Years</b><br>Test class: com.vro.rfc.tests.rfc.PortfolioPlannerTest<br>Test method: Monthly income form: 'In the next 1-5 years' timeframe generates the plan (PRD 11.3.5)</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //h1[normalize-space()=&apos;Your investment plan&apos;]&apos; (tried for 15 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:40)
-	at com.vro.rfc.pages.PortfolioPlannerPage.waitUntilInvestmentPlanStepLoaded(PortfolioPlannerPage.java:455)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartIn1To5Years(PortfolioPlannerTest.java:308)
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 16055</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 16055 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h1[normalize-space()=&apos;Your investment plan&apos;]&quot;}
-  (Session info: chrome=152.0.7977.64)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;6.17.0-1032-oem&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [0dcd9a9b91f69f01c48744d716fe28aa, findElement {value=//h1[normalize-space()=&apos;Your investment plan&apos;], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.64, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:46835}, goog:processID: 363856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46835/devtoo..., se:cdpVersion: 152.0.7977.64, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy15.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 31 more
-... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace607907975", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace607907975'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //h1[normalize-space()=&apos;Your investment plan&apos;]&apos; (tried for 15 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:40)
-	at com.vro.rfc.pages.PortfolioPlannerPage.waitUntilInvestmentPlanStepLoaded(PortfolioPlannerPage.java:455)
-	at com.vro.rfc.tests.rfc.PortfolioPlannerTest.verifyMonthlyIncomePlanGeneration_StartIn1To5Years(PortfolioPlannerTest.java:308)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1326722237", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1326722237'><pre>java.lang.AssertionError: Hybrid fund 16055 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -493,41 +316,399 @@ Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h1[normalize-space()=&apos;Your investment plan&apos;]&quot;}
-  (Session info: chrome=152.0.7977.64)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;6.17.0-1032-oem&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [0dcd9a9b91f69f01c48744d716fe28aa, findElement {value=//h1[normalize-space()=&apos;Your investment plan&apos;], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.64, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:46835}, goog:processID: 363856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46835/devtoo..., se:cdpVersion: 152.0.7977.64, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 0dcd9a9b91f69f01c48744d716fe28aa
-	at jdk.internal.reflect.GeneratedConstructorAccessor15.newInstance(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy15.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 31 more
 </pre></div></td>
-<td>26</td>
-<td>com.vro.rfc.tests.rfc.PortfolioPlannerTest@c05fddc</td></tr>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable()'><b>tc009_motilalIndexShowsReitTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-009 | R3 | PRODUCT FINDING: Motilal Oswal Nifty REITs & Realty Index has 60 % REIT but no 'Top REITs & InvITs Holdings' table</td>
+<td><div><pre>java.lang.AssertionError: Motilal index (REIT 60.15 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable(REITSInvitsTest.java:273)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1519603449", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1519603449'><pre>java.lang.AssertionError: Motilal index (REIT 60.15 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable(REITSInvitsTest.java:273)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 31784</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 31784 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace777205720", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace777205720'><pre>java.lang.AssertionError: Hybrid fund 31784 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 2882</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 2882 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1753126130", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1753126130'><pre>java.lang.AssertionError: Hybrid fund 2882 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46321</td>
+<td><div><pre>java.lang.AssertionError: Fund 46321 REIT exposure 60.15 % layout(equity/hybrid=true) -&gt; REIT table expected=true, tables=[company-holding_table] expected [true] but found [false]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule(REITSInvitsTest.java:304)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace59360804", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace59360804'><pre>java.lang.AssertionError: Fund 46321 REIT exposure 60.15 % layout(equity/hybrid=true) -&gt; REIT table expected=true, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule(REITSInvitsTest.java:304)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 17359</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 17359 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace146136603", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace146136603'><pre>java.lang.AssertionError: Hybrid fund 17359 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 16453</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 16453 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace522525681", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace522525681'><pre>java.lang.AssertionError: Hybrid fund 16453 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 3906</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 3906 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace259426095", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace259426095'><pre>java.lang.AssertionError: Hybrid fund 3906 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>16</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit()'><b>tc030_seeDebtInvestmentsHasNoReit</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-030 | R12 | PRODUCT FINDING: 'See Debt Investments' list must not include REIT/InvIT instruments</td>
+<td><div><pre>java.lang.AssertionError: &apos;See Debt Investments&apos; lists a REIT/InvIT instrument: [Knowledge Realty Trust, Real Estate Investment Trusts, AAA, 704, 0.34] expected [false] but found [true]
+	at com.vro.rfc.base.Verify.lambda$assertFalse$2(Verify.java:31)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertFalse(Verify.java:31)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit(REITSInvitsTest.java:509)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1832101486", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1832101486'><pre>java.lang.AssertionError: &apos;See Debt Investments&apos; lists a REIT/InvIT instrument: [Knowledge Realty Trust, Real Estate Investment Trusts, AAA, 704, 0.34] expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.vro.rfc.base.Verify.lambda$assertFalse$2(Verify.java:31)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertFalse(Verify.java:31)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit(REITSInvitsTest.java:509)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@41330d4f</td></tr>
 </table><p>
 </body>
 </html>

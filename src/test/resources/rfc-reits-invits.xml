@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  PRD "REITs inclusion in top holdings / Equity Concentration rectification" - REITSInvitsTest only.
+  READ-ONLY tests (no investment is created, edited or deleted). Own browser + login (BaseTest @BeforeSuite).
+  Usage: mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/rfc-reits-invits.xml -Dheadless=true
+-->
+<suite name="RFC REITs and InvITs" parallel="false" verbose="2">
+    <listeners>
+        <listener class-name="com.vro.rfc.listeners.TestListener"/>
+    </listeners>
+    <test name="RFC REITs and InvITs">
+        <classes>
+            <class name="com.vro.rfc.tests.rfc.REITSInvitsTest"/>
+        </classes>
+    </test>
+</suite>
