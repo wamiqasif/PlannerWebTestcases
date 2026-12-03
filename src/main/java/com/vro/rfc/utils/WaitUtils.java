@@ -9,6 +9,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.util.function.Function;
 
 /**
  * Thin wrapper around WebDriverWait (itself a FluentWait) for the UI conditions
@@ -54,6 +55,28 @@ public final class WaitUtils {
 
     public boolean waitForText(By locator, String text) {
         return newWait().until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
+    }
+
+    /**
+     * Generic polling wait on a custom timeout, for long asynchronous operations (for example a
+     * server-side file import that takes minutes) where the default explicit wait is too short.
+     * Polls every 2 seconds by default; throws TimeoutException with the given description when it expires.
+     */
+    public <T> T waitUntil(Function<WebDriver, T> condition, int timeoutSeconds, String description) {
+        return waitUntil(condition, timeoutSeconds, 2, description);
+    }
+
+    /** Same as above with an explicit polling interval (for example 5 s for long server-side imports). */
+    public <T> T waitUntil(Function<WebDriver, T> condition, int timeoutSeconds, int pollSeconds, String description) {
+        return waitUntil(condition, timeoutSeconds, Duration.ofSeconds(pollSeconds), description);
+    }
+
+    /** Same with a fine-grained polling interval (for example 100 ms to detect that an element stopped moving). */
+    public <T> T waitUntil(Function<WebDriver, T> condition, int timeoutSeconds, Duration poll, String description) {
+        return new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds))
+                .pollingEvery(poll)
+                .withMessage(description)
+                .until(condition);
     }
 
     public boolean waitForUrlContains(String fragment) {

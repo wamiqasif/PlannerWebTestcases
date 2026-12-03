@@ -138,3 +138,41 @@ shaped like `${ENV_VAR}` are resolved from the environment at runtime
 (`ConfigReader.resolveEnv`) - this is how credentials stay out of the
 properties file and out of git. `config.properties.example` is the committed
 template; never put real credentials in either file.
+## OTP handling (Gmail)
+
+- OTP mailbox: wmqasif@gmail.com (env var HANGOUT_QA_EMAIL)
+- OTP sender: websitehelp@valueresearchonline.com
+- Subject: "[DEV] One Time Password for Login"
+- OTP is 6 digits, valid 10 minutes.
+- Never open Gmail in the browser and never ask for the Gmail password.
+
+### While exploring with Playwright MCP
+1. Before clicking any "Send OTP / Get OTP / Reserve" button, run `date +%s%3N` and keep the value as START.
+2. Click the button in the MCP browser.
+3. Fetch the OTP (replace START with the number from step 1):
+   `mvn -q compile exec:java -Dexec.mainClass=com.vro.rfc.utils.OtpCli -Dexec.args="websitehelp@valueresearchonline.com START 90"`
+   Read the line `OTP=xxxxxx` from the output.
+4. Type that OTP in the MCP browser and continue.
+
+### In test code
+Use `com.vro.rfc.utils.GmailOtpReader` (one instance per class, created in @BeforeClass):
+```java
+long start = System.currentTimeMillis();   // BEFORE requesting OTP
+// ... request OTP ...
+String otp = reader.waitForOtp("websitehelp@valueresearchonline.com", start, 90);
+```
+If HANGOUT_QA_EMAIL is not set, throw SkipException (never hardcode or bypass OTP).
+
+### Rules
+- Only dev/QA environments. Never request OTP on production.
+- Do not commit src/main/resources/credentials.json or tokens/.
+- Avoid repeated OTP requests in a loop (rate limits).
+
+## Locator rules
+- Priority: id > data-testid/data-* > name > aria-label/role > visible text
+- Never use: XPath index (//div[3]), auto-generated classes (css-1x2y, sc-abc), long absolute paths
+- Every locator must be verified live with Playwright MCP: match count must be exactly 1
+- Check desktop (1366px) and mobile (375px)
+- If no stable attribute exists, list it under "Ask dev to add data-testid"
+- Page objects go in com.vro.rfc.pages, tests in com.vro.rfc.tests.rfc
+- Test IDs: TC-<RFCID>-<NNN>

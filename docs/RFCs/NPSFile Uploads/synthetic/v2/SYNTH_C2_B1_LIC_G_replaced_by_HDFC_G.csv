@@ -1,0 +1,76 @@
+NPS Transaction Statement for Tier I Account
+
+Subscriber Details
+
+PRAN,'110999000402
+Subscriber Name,TEST SUBSCRIBER BONE
+Statement Generation Date :May 06  2026 09:12 AM
+Scheme Choice - ACTIVE CHOICE
+
+Investment Summary
+
+Value of your Holdings(Investments)as on May 06 2026 (in Rs),No of Contributions,Total Contribution in your account as onMay 06 2026 (in Rs),Total Withdrawal as onMay 06 2026 (in Rs),Total Notional Gain/Loss as onMay 06 2026 (in Rs),Withdrawal/ deduction in units towards intermediary charges (in Rs),Return on Investment(XIRR), 2.29% ,
+(A),,(B),(C),D=(A-B)+C,E,,,
+Rs 9583909.70,58,Rs 16180751.00,Rs 6789267.45,Rs 192426.15,Rs 40245.04, , ,
+
+
+Investment Details - Scheme Wise Summary
+Particulars,Scheme wise Value of your Holdings(Investments) (in Rs) (E = U * N),Total Units ( U ),NAV as on 05-May-2026 ( N ),
+NPS TRUST A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME G - TIER I GS,1472293.38,48125.6439,30.5927,
+NPS TRUST A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME E - TIER I GS,4167977.45,77938.6073,53.4777,
+NPS TRUST A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME C - TIER I GS,3943638.87,131037.4930,30.0955,
+
+ Contribution/Redemption Details during the selected period
+
+Date,Particulars,Uploaded By,Employee Contribution(Rs),Employer's Contribution(Rs),Total(Rs),
+
+No,
+
+
+
+Transaction Details
+
+
+NPS TRUST- A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME G - TIER I POP
+Date,Description,Amount (in Rs),NAV,Units
+01-Apr-2026,Opening balance,,,48327.6257
+01-Apr-2026,Debit of units due to implementation of Multiple NAV Framework,(1458914.36),30.1880,(48327.6257)
+06-May-2026,Closing Balance,,,0.0000
+
+
+NPS TRUST- A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME E - TIER I POP
+Date,Description,Amount (in Rs),NAV,Units
+01-Apr-2026,Opening balance,,,78265.7098
+01-Apr-2026,Debit of units due to implementation of Multiple NAV Framework,(3879122.50),49.5635,(78265.7098)
+06-May-2026,Closing Balance,,,0.0000
+
+
+NPS TRUST- A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME C - TIER I POP
+Date,Description,Amount (in Rs),NAV,Units
+01-Apr-2026,Opening balance,,,131587.4480
+01-Apr-2026,Debit of units due to implementation of Multiple NAV Framework,(3939715.03),29.9399,(131587.4480)
+06-May-2026,Closing Balance,,,0.0000
+
+
+NPS TRUST A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME G - TIER I GS
+Date,Description,Amount (in Rs),NAV,Units
+01-Apr-2026,Opening balance,,,0.0000
+01-Apr-2026,Credit of units due to implementation of Multiple NAV Framework,1458914.36,30.1880,48327.6257
+10-Apr-2026,Withdrawal for Ack id 108122025439004,(6185.08),30.6220,(201.9818)
+06-May-2026,Closing Balance,,,48125.6439
+
+
+NPS TRUST A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME E - TIER I GS
+Date,Description,Amount (in Rs),NAV,Units
+01-Apr-2026,Opening balance,,,0.0000
+01-Apr-2026,Credit of units due to implementation of Multiple NAV Framework,3879122.50,49.5635,78265.7098
+10-Apr-2026,Withdrawal for Ack id 108122025439004,(17485.42),53.4555,(327.1025)
+06-May-2026,Closing Balance,,,77938.6073
+
+
+NPS TRUST A/C HDFC PENSION FUND MANAGEMENT LIMITED SCHEME C - TIER I GS
+Date,Description,Amount (in Rs),NAV,Units
+01-Apr-2026,Opening balance,,,0.0000
+01-Apr-2026,Credit of units due to implementation of Multiple NAV Framework,3939715.03,29.9399,131587.4480
+10-Apr-2026,Withdrawal for Ack id 108122025439004,(16574.54),30.1380,(549.9550)
+06-May-2026,Closing Balance,,,131037.4930

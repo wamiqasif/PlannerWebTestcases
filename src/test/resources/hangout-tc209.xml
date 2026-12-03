@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Runs ONLY TC-IH-209 (wrong OTP is rejected). Sends one real OTP email, so it needs the approved QA mailbox:
+  set -a; source .env; set +a      (or export HANGOUT_QA_EMAIL / pass -Dhangout.qa.email=...)
+  mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/hangout-tc209.xml
+-->
+<suite name="Hangout TC-209" parallel="false" verbose="2">
+    <listeners>
+        <listener class-name="com.vro.rfc.listeners.TestListener"/>
+    </listeners>
+    <test name="TC-IH-209">
+        <classes>
+            <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
+                <methods>
+                    <include name="tc209_wrongOtpShowsError"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

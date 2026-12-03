@@ -6,7 +6,7 @@ base.url=https://qa.valueresearch.in/login
 
 browser=chrome
 # overridden per-run with -Dheadless=true|false
-headless=false
+headless=true
 
 # Resolved from environment variables at runtime - never hardcode real values here.
 username=${ENV_USERNAME}

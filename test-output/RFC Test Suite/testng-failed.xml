@@ -6,30 +6,152 @@
   </listeners>
   <test thread-count="5" name="RFC Regression(failed)">
     <classes>
-      <class name="com.vro.rfc.tests.rfc.RFC001_Test">
+      <class name="com.vro.rfc.tests.rfc.NpsStandaloneImportTest">
         <methods>
-          <include name="verifyRFC001PortfolioNavigation"/>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="tc016_standaloneHasNoPopSuffix"/>
+          <include name="tc011_standaloneSeparateWith100Percent"/>
+          <include name="tc010_over100DoesNotFailImport"/>
+          <include name="tc009_standaloneHoldingKept"/>
+          <include name="suiteTearDown"/>
+          <include name="suiteSetup"/>
+          <include name="tc006_msfFormatImports"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsStandaloneImportTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsPopToGsMatchingTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="cleanAndRestoreDisplaySetting"/>
+          <include name="suiteTearDown"/>
+          <include name="tc042b_noCrossSchemeCredit"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+          <include name="tc042a_eachPopSchemeSwitchesToItsOwnGs"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsPopToGsMatchingTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsControlImportTest">
+        <methods>
+          <include name="tc044_activePopHoldingsHavePopSuffix"/>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
           <include name="suiteTearDown"/>
           <include name="suiteSetup"/>
           <include name="recoverToDashboard"/>
         </methods>
-      </class> <!-- com.vro.rfc.tests.rfc.RFC001_Test -->
-      <class name="com.vro.rfc.tests.rfc.PortfolioPlannerTest">
+      </class> <!-- com.vro.rfc.tests.rfc.NpsControlImportTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsMixedFileTest">
         <methods>
-          <include name="verifyShowInvestmentPlanButtonLabel_MonthlyIncome"/>
-          <include name="verifyMonthlyIncomePlanGeneration_StartIn1Year"/>
-          <include name="verifyTaxSavingPlanGeneration"/>
-          <include name="verifyMonthlyIncomePlanGeneration_StartImmediately"/>
-          <include name="verifyMonthlyIncomePlanGeneration_StartIn1To5Years"/>
+          <include name="initPages"/>
+          <include name="tc047c_activePopSchemeKeepsPopSuffix"/>
+          <include name="removeImportedHoldings"/>
+          <include name="tc047b_gsSchemeHasSchemePrefChangeCredit"/>
+          <include name="tc047a_standaloneImportedInMixedFile"/>
           <include name="suiteTearDown"/>
-          <include name="verifyEditInvestmentPlanButtonOpensEditScreenChangeAmount"/>
           <include name="suiteSetup"/>
-          <include name="openPortfolioPlanner"/>
-          <include name="verifyShowInvestmentPlanButtonLabel_TaxSaving"/>
           <include name="recoverToDashboard"/>
-          <include name="loadTestData"/>
         </methods>
-      </class> <!-- com.vro.rfc.tests.rfc.PortfolioPlannerTest -->
+      </class> <!-- com.vro.rfc.tests.rfc.NpsMixedFileTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsReturnsHeaderTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="tc043b_headerEqualsTableForSwitchFiles"/>
+          <include name="suiteTearDown"/>
+          <include name="cleanAfterEachScenario"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsReturnsHeaderTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsPopToGsNegativeTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="suiteTearDown"/>
+          <include name="cleanAfterEachScenario"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+          <include name="tc027_reuploadAddsNoSecondSwitch"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsPopToGsNegativeTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsNarrationPlusSwitchTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="tc026b_unitsNotDoubled"/>
+          <include name="tc026a_oneSwitchPerScheme"/>
+          <include name="cleanAndRestoreDisplaySetting"/>
+          <include name="suiteTearDown"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsNarrationPlusSwitchTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsPopToGsSwitchTest">
+        <methods>
+          <include name="cleanAndRestoreSetting"/>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="tc029_sameUnitsCreditedToGs"/>
+          <include name="tc033_switchNotCountedAsContribution"/>
+          <include name="tc028_popClosesAtZero"/>
+          <include name="tc022_autoSwitchAdded"/>
+          <include name="tc035_postSwitchUnitsUseGsNav"/>
+          <include name="tc030_popNavUsedForBothLegs"/>
+          <include name="suiteSetup"/>
+          <include name="tc032_valueUnchangedBySwitch"/>
+          <include name="suiteTearDown"/>
+          <include name="tc036_noPopTransactionsAfterSwitch"/>
+          <include name="recoverToDashboard"/>
+          <include name="tc031_gsStartingNavEqualsPopNav"/>
+          <include name="tc037_popClosesAtExactlyFourDecimals"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsPopToGsSwitchTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsFileUploadTest">
+        <methods>
+          <include name="tc004_premiumUserCanOpenUpload"/>
+          <include name="suiteTearDown"/>
+          <include name="initPages"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsFileUploadTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsMultiStandaloneImportTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="suiteTearDown"/>
+          <include name="tc012_multipleStandaloneHoldingsSeparate"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsMultiStandaloneImportTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsPopWithoutMatchingGsTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="tc045b_unmatchedSchemeIsNotMovedElsewhere"/>
+          <include name="removeImportedHoldings"/>
+          <include name="cleanAndRestoreDisplaySetting"/>
+          <include name="suiteTearDown"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+          <include name="tc045a_matchedSchemesAreSwitched"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsPopWithoutMatchingGsTest -->
+      <class name="com.vro.rfc.tests.rfc.NpsMnfWithContributionsTest">
+        <methods>
+          <include name="initPages"/>
+          <include name="removeImportedHoldings"/>
+          <include name="suiteTearDown"/>
+          <include name="tc019_debitAndCreditUnitsNetToZero"/>
+          <include name="tc015_popSuffixOnPreMnfSchemes"/>
+          <include name="tc041_popHoldingsVisibleWhenSoldInvestmentsDisplayed"/>
+          <include name="suiteSetup"/>
+          <include name="tc017_debitNarrationIsSchemePrefChangeOut"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.NpsMnfWithContributionsTest -->
     </classes>
   </test> <!-- RFC Regression(failed) -->
 </suite> <!-- Failed suite [RFC Test Suite] -->

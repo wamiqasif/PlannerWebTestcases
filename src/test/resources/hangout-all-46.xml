@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  All InvestorHangoutTest methods (46 original + TC-IH-209/210/211 OTP negatives; every method is enabled=true).
+  Own suite => own browser + one login (BaseTest @BeforeSuite). Does not touch testng.xml.
+  OTP tests (TC-IH-206/207/209/210/211) read the mail via GmailOtpReader (Gmail API OAuth, src/main/resources/credentials.json + tokens/).
+  They execute only when HANGOUT_QA_EMAIL (or -Dhangout.qa.email) is set, otherwise they are reported SKIPPED (blocked).
+  Sender is fixed: websitehelp@valueresearchonline.com. Run only the OTP ones: -Dtest=InvestorHangoutTest#tc206*+tc207*+tc209*+tc210*+tc211*
+  Usage: mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/hangout-all-46.xml -Dheadless=true
+-->
+<suite name="InvestorHangout Full Suite" parallel="false" verbose="2">
+    <listeners>
+        <listener class-name="com.vro.rfc.listeners.TestListener"/>
+    </listeners>
+    <test name="Investor Hangout - all">
+        <classes>
+            <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest"/>
+        </classes>
+    </test>
+</suite>

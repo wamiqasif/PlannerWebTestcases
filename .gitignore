@@ -14,3 +14,11 @@ logs/
 .factorypath
 
 *.log
+tokens/
+src/main/resources/credentials.json
+.playwright-mcp/
+docs/rfc/*/rfc.*
+
+src/test/resources/testdata/NPS/
+
+.env

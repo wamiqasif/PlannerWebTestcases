@@ -1,9 +1,13 @@
 package com.vro.rfc.pages;
 
 import com.vro.rfc.config.ConfigReader;
+import org.openqa.selenium.By;
+import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+
+import java.util.List;
 
 public class LoginPage extends BasePage {
 
@@ -26,6 +30,16 @@ public class LoginPage extends BasePage {
 
     public LoginPage(WebDriver driver) {
         super(driver);
+    }
+
+    /** Instant, non-waiting, non-throwing: is the login page's "Log in with password" button visible RIGHT NOW? */
+    public boolean isPasswordLoginButtonDisplayedNow() {
+        try {
+            List<WebElement> buttons = driver.findElements(By.cssSelector("button[data-user='Log in with password']"));
+            return !buttons.isEmpty() && buttons.get(0).isDisplayed();
+        } catch (StaleElementReferenceException e) {
+            return false;
+        }
     }
 
     public void clickLoginWithPassword() {

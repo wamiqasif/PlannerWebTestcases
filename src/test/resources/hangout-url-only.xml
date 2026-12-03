@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Targeted suite for InvestorHangoutTest URL/redirect tests only.
+  Runs the 4 executable (enabled=true) tests without the full RFC suite.
+  Usage: mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/hangout-url-only.xml -Dheadless=true
+-->
+<suite name="InvestorHangout URL Suite" parallel="false" verbose="2">
+    <listeners>
+        <listener class-name="com.vro.rfc.listeners.TestListener"/>
+    </listeners>
+    <test name="Hangout URL Tests">
+        <classes>
+            <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
+                <methods>
+                    <include name="tc001_pageLoadsAtCorrectUrl"/>
+                    <include name="tc002_sessionPersistsAfterVisit"/>
+                    <include name="tc901_reserveSpotRouteReachable"/>
+                    <include name="tc902_legacyUrlRedirects"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

@@ -18,8 +18,23 @@
 
     <test name="RFC Regression">
         <classes>
-            <class name="com.vro.rfc.tests.rfc.RFC001_Test"/>
-            <class name="com.vro.rfc.tests.rfc.PortfolioPlannerTest"/>
+           
+            <class name="com.vro.rfc.tests.rfc.NpsFileUploadTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsControlImportTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsMnfWithContributionsTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsMnfNoContributionsTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsPopToGsSwitchTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsPopToGsNegativeTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsStandaloneImportTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsMultiStandaloneImportTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsMixedFileTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsStateGovtRegressionTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsDuplicateUploadTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsReturnsHeaderTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsPopToGsMatchingTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsNarrationPlusSwitchTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsPopWithoutMatchingGsTest"/>
+            <class name="com.vro.rfc.tests.rfc.NpsCorruptFileTest"/>
             <!-- Add new RFC test classes here, e.g.: -->
             <!-- <class name="com.vro.rfc.tests.rfc.RFC002_Test"/> -->
         </classes>
