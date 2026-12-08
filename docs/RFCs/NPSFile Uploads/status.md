@@ -1,6 +1,6 @@
 # RFC #36944 – NPS Import correction: status summary
 
-Updated: 2026-11-30 · Scope: NSDL (Protean) import only (KFintech out of scope) · Environment: advisorqa2 (QA2), suite account, label 89660276 (clean investor for POP→GS tests: label 89660729, investor "wamiq", PAN CCZPA7818B)
+Updated: 2026-11-30 · Scope: NSDL (Protean) import only (KFintech out of scope) · Environment: advisorqa2 (QA2), suite account, label 89660276 (clean investor for POP→GS tests: label 89660731, investor "wamiq", PAN CCZPA7818B)
 
 Automation: `NpsFileUploadTest` (group `fast`, suite `rfc-36944-fast.xml`, 1:33 min) and the three import classes (group `import`, suite `rfc-36944-import.xml`, 8:40 min). Docs: test-cases.md, locators.md, bugs.md.
 
@@ -78,7 +78,7 @@ Owner = who has to act to unblock or fix (Me = automation/QA, PM, Dev).
 | B-2 | Failed import shows "Your file is under process…" and no reason | Medium | Open | Dev | – |
 | B-3 | Multi-NAV file imports as PARTIAL, debit leg of the switch not stored, nothing says what was skipped | Medium | Open | Dev | TC-017, TC-019 |
 | B-4 | POP holdings (with "POP" suffix) and their Scheme Preference Change (Out) not shown even with "Display investments" = Display | High | **Confirmed by PM** – open | Dev | TC-041, TC-015, TC-017 |
-| B-9 | No automatic POP→GS Scheme Preference Change dated 31-Mar-2026 when POP opening=0 on 1-Apr, closing balance existed on 31-Mar and GS opening>0; GS opening balance imported as a normal "Investment" (cost inflated); no POP holding. Evidence: clean investor label 89660729, synthetic HDFC-E pair | High | Open – confirm with a real file pair | Dev | TC-022, 028–033, 036, 037 |
+| B-9 | No automatic POP→GS Scheme Preference Change dated 31-Mar-2026 when POP opening=0 on 1-Apr, closing balance existed on 31-Mar and GS opening>0; GS opening balance imported as a normal "Investment" (cost inflated); no POP holding. Evidence: clean investor label 89660731, synthetic HDFC-E pair | High | Open – confirm with a real file pair | Dev | TC-022, 028–033, 036, 037 |
 | B-8 | NSDL widget says XLS/XLSX only but CSV is accepted | Low | Open | Dev/PM | TC-001 documents behaviour |
 | C-1 | Standalone scheme skipped silently – both name styles tried (v2 A1 id 99600, A2 id 99601: PARTIAL, standalone + Aug contribution missing) | – | Candidate – dev must give the exact scheme name from the scheme master | Dev | TC-009 (blocked) |
 | C-2 | POP→GS auto-switch not validated | – | Promoted to B-9 (validated on the clean investor with synthetic files) | – | – |
@@ -96,11 +96,11 @@ Owner = who has to act to unblock or fix (Me = automation/QA, PM, Dev).
 | ~~Q-03~~ | **Resolved (PM, 2026-12-01):** a duplicate switch must not be created – the POP→GS switch is part of the Multi-NAV framework itself; if the narrations already show the switch, the auto-switch must not be added again. | – | TC-026 expected updated: one Scheme Preference Change per scheme, units not doubled |
 | ~~Q-04~~ | **Resolved (PM, 2026-12-01):** the auto-switch happens within the same fund manager and the same scheme type (POP E → GS E, C → C, G → G). | – | New TC-042; TC-022 / 029 match rule |
 | OQ-3 | **If the matching GS scheme (same fund manager and scheme type) is not in the file for a POP scheme, what is the expected behaviour?** (no switch and POP units stay / switch to another GS / import flagged / message shown) | PM/Dev | A TC next to TC-042 once answered |
-| Env | Clean investor in use: name "wamiq", label-ids=89660729, PAN CCZPA7818B (QA only). All POP→GS imports ran there and were fully cleaned up; setting "Display investments" restored to Hide | – (resolved) | – |
+| Env | Clean investor in use: name "wamiq", label-ids=89660731, PAN CCZPA7818B (QA only). All POP→GS imports ran there and were fully cleaned up; setting "Display investments" restored to Hide | – (resolved) | – |
 | Env | ~~Premium credentials~~ – resolved 2026-11-30, TC-004 passes. Note: with `BASIC_AUTH_USER/PASS` set, browser start-up used to fail (Selenium 4.27 has no DevTools implementation for Chrome 156); Basic Auth registration is now non-fatal (warning only) | – | – |
 
 ## Environment notes for the lead
-- **Data left on QA for the B-9 investigation (2026-12-01):** clean label 89660729 (investor id 87683729, now named "SYNTHETIC TEST USER") holds nps_holding_id 17746954 (imports 99634/99635). Delete it (transactions page → "Delete investment") once dev has looked, before the next suite run – otherwise new imports merge into it and the clean-investor results change.
+- **Data left on QA for the B-9 investigation (2026-12-01):** clean label 89660731 (investor id 87683729, now named "SYNTHETIC TEST USER") holds nps_holding_id 17746954 (imports 99634/99635). Delete it (transactions page → "Delete investment") once dev has looked, before the next suite run – otherwise new imports merge into it and the clean-investor results change.
 - **Never run two NPS suites at once on this account.** On 2026-12-01 two runs overlapped (reports created 6 s apart); one run's cleanup deleted the other run's imports (holdings 17746911–16), baselines were wrong and pages were left half-loaded. The suite now takes a file lock (`rfc-36944-nps-account.lock` in the temp folder) and a second run fails fast. Cleanup only deletes ids that are newer than every holding that existed before the scenario.
 - Headed Chrome in a background window left the NPS panel semi-transparent (mid fade-in) and the CRA dropdown "not visible"; the dropdown wait is 30 s + one reload and failures save a screenshot, page source and a diagnosis. Not seen in headless single runs.
 - Importing a file renames the investor to the name in the file (clean investor "wamiq" shows as "TEST SUBSCRIBER POPGS" after the synthetic imports).

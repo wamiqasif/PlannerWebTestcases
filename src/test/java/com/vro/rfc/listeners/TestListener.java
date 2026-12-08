@@ -2,6 +2,7 @@ package com.vro.rfc.listeners;
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
+import com.aventstack.extentreports.MediaEntityBuilder;
 import com.aventstack.extentreports.Status;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.vro.rfc.base.BaseTest;
@@ -150,6 +151,13 @@ public class TestListener implements ITestListener, IInvokedMethodListener {
             lastTest.log(Status.INFO, "[cleanup] " + message);
         } else if (currentTest != null) {
             currentTest.log(Status.INFO, message);
+        }
+    }
+
+    /** Embeds a screenshot (base64 PNG) into the running test's report entry; the image lives inside the HTML file. */
+    public static void attachScreenshot(String title, String base64) {
+        if (currentTest != null && base64 != null) {
+            currentTest.info(title, MediaEntityBuilder.createScreenCaptureFromBase64String(base64).build());
         }
     }
 

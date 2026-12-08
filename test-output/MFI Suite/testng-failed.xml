@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MFI Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <listeners>
+    <listener class-name="com.vro.rfc.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="MFI Tests(failed)" verbose="2">
+    <classes>
+      <class name="com.vro.rfc.tests.rfc.MfiTest">
+        <methods>
+          <include name="tc016_digitalSubscribeCheckoutForm"/>
+          <include name="tc028_escapeClosesDrawer"/>
+          <include name="suiteTearDown"/>
+          <include name="logTestIntro"/>
+          <include name="initPage"/>
+          <include name="tc004_plansDefaults"/>
+          <include name="suiteSetup"/>
+          <include name="recoverToDashboard"/>
+          <include name="quitOwnBrowser"/>
+          <include name="tc001_pageLoads"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.MfiTest -->
+    </classes>
+  </test> <!-- MFI Tests(failed) -->
+</suite> <!-- Failed suite [MFI Suite] -->

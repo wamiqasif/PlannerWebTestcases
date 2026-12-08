@@ -1,0 +1,280 @@
+<html>
+<head>
+<title>TestNG:  MFI Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>MFI Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>40/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Dec 08 15:41:19 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>152 seconds (152155 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc003_valuePillars()'><b>tc003_valuePillars</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-003 | Value proposition shows three pillars</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc103_prdPricingTable()'><b>tc103_prdPricingTable</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-103 | PRD s2: all four plans show the PRD per-month and billed prices</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc023_checkoutSummaryAndLinks()'><b>tc023_checkoutSummaryAndLinks</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-023 | Checkout order summary: SSL line, Refund policy, Terms and Privacy links</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc002_hero()'><b>tc002_hero</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-002 | Hero: logo, tagline and skip link present</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc028_escapeClosesDrawer()'><b>tc028_escapeClosesDrawer</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-028 | Escape closes the checkout drawer</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc026_printDigitalAddressErrors()'><b>tc026_printDigitalAddressErrors</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-026 | Print + Digital: empty street / PIN raise inline errors</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc024_emptySubmitInlineErrors()'><b>tc024_emptySubmitInlineErrors</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-024 | Empty submit shows inline errors beside every field and keeps the drawer open</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc017_printDigitalSubscribeCheckoutForm()'><b>tc017_printDigitalSubscribeCheckoutForm</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-017 | Print + Digital: Subscribe opens checkout with address fields; form accepts email + mobile</td>
+<td></td>
+<td>3</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiLoggedInTest.tc040_digitalPrefilled()'><b>tc040_digitalPrefilled</b><br>Test class: com.vro.rfc.tests.rfc.MfiLoggedInTest<br>Test method: TC-MFI-040 | Signed-in, Digital: Email, Mobile and Name are prefilled from the account</td>
+<td></td>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.MfiLoggedInTest@5c86dbc5</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc013_footerLinks()'><b>tc013_footerLinks</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-013 | Footer legal links point to valueresearchonline.com</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc019_lp2Variant()'><b>tc019_lp2Variant</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-019 | ?seg=lp2 serves the lapsed variant and is noindex</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc030_footerContent()'><b>tc030_footerContent</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-030 | Footer carries VRIPL entity, advice disclosure and legal links</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc011_faqExpandCollapse()'><b>tc011_faqExpandCollapse</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-011 | FAQ items expand and collapse on click</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc008_giftSection()'><b>tc008_giftSection</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-008 | Free gift 'The Right SIP' lists nine fund lists</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc033_closingCtaRepeatsPlan()'><b>tc033_closingCtaRepeatsPlan</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-033 | PRD s2: the closing CTA repeats the selected plan's price and billing</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc005_planToggle()'><b>tc005_planToggle</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-005 | Print + Digital plan updates price; term switch toggles 1y/3y</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc032_pricesSameOnAllVariants()'><b>tc032_pricesSameOnAllVariants</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-032 | PRD s2: prices are identical on LP1, LP2 and LP3</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc009_archive()'><b>tc009_archive</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-009 | Archive section shows anniversary issue covers</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc018_lp1Default()'><b>tc018_lp1Default</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-018 | LP1 (no param) is indexable with the cold headline</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc001_pageLoads()'><b>tc001_pageLoads</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-001 | Page loads at the correct URL, not a 404, correct title</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc022_checkoutPreferences()'><b>tc022_checkoutPreferences</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-022 | Checkout title/subhead; auto-renew and WhatsApp are ticked by default</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc029_mobileCheckout()'><b>tc029_mobileCheckout</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-029 | Mobile 375px: checkout drawer renders and the page has no horizontal scroll</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc010_faqList()'><b>tc010_faqList</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-010 | FAQ lists four questions, collapsed by default</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc004_plansDefaults()'><b>tc004_plansDefaults</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-004 | Plans default to Digital, 3 years, with Subscribe CTA</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc031_copyRules()'><b>tc031_copyRules</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-031 | Copy rules: no em dash, no 'find your fund', credential line present, no 'introductory'</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc036_faqKeyboard()'><b>tc036_faqKeyboard</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-036 | PRD s1/s8: FAQ accordion works from the keyboard</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc034_indianDigitGrouping()'><b>tc034_indianDigitGrouping</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-034 | PRD s8: rupee amounts use Indian digit grouping</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc015_seoMeta()'><b>tc015_seoMeta</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-015 | SEO: meta description present and canonical is the page URL</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc020_lp3Variant()'><b>tc020_lp3Variant</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-020 | ?seg=lp3 serves the registered-VRO variant and is noindex</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc038_newUserDigitalPurchase()'><b>tc038_newUserDigitalPurchase</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-038 | PRD s6: new user buys Digital 3y in the sandbox (UPI QR) and lands on the confirmation page</td>
+<td></td>
+<td>38</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc037_preferenceToggles()'><b>tc037_preferenceToggles</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-037 | PRD s6: Auto Renewal and WhatsApp checkboxes can be un-ticked and re-ticked</td>
+<td></td>
+<td>3</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc006_subscribeCtaCount()'><b>tc006_subscribeCtaCount</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-006 | Page exposes three Subscribe CTAs</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc025_invalidEmailMobile()'><b>tc025_invalidEmailMobile</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-025 | Malformed email / mobile are rejected inline</td>
+<td></td>
+<td>5</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc016_digitalSubscribeCheckoutForm()'><b>tc016_digitalSubscribeCheckoutForm</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-016 | Digital: Subscribe opens checkout; form accepts email + mobile; Pay amount matches plan</td>
+<td></td>
+<td>3</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiLoggedInTest.tc041_printSavedAddresses()'><b>tc041_printSavedAddresses</b><br>Test class: com.vro.rfc.tests.rfc.MfiLoggedInTest<br>Test method: TC-MFI-041 | Signed-in, Print + Digital: saved addresses are listed (open on desktop, first one selected) and can be switched</td>
+<td></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.MfiLoggedInTest@5c86dbc5</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc007_issuePreviewLightbox()'><b>tc007_issuePreviewLightbox</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-007 | Issue preview thumbnails open and close a lightbox</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc021_unknownSegFallsThrough()'><b>tc021_unknownSegFallsThrough</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-021 | Unknown ?seg value falls through to LP1 (indexable)</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc014_refundDialog()'><b>tc014_refundDialog</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-014 | Footer 'Refunds and cancellation' opens the refund policy dialog</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc012_faqRefundAnswer()'><b>tc012_faqRefundAnswer</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-012 | FAQ refund answer states the 6-month window</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.MfiTest.tc035_keyboardSkipLink()'><b>tc035_keyboardSkipLink</b><br>Test class: com.vro.rfc.tests.rfc.MfiTest<br>Test method: TC-MFI-035 | PRD s8: first Tab stop is 'Skip to main content' and Enter jumps to #main-content</td>
+<td></td>
+<td>1</td>
+<td>com.vro.rfc.tests.rfc.MfiTest@29f7cefd</td></tr>
+</table><p>
+</body>
+</html>

@@ -63,6 +63,15 @@ to the XML suite, not to a class (see the comment at the top of `testng.xml`).
 one authenticated browser session, and parallelizing would require separate
 sessions per thread, which is out of scope for this framework.
 
+### Browser crash recovery
+
+The "browser starts exactly once" rule has one exception: if Chrome dies or its renderer hangs mid-run
+(`UnreachableBrowserException`, `NoSuchSessionException`, "Timed out receiving message from renderer"),
+`BaseTest.recoverToDashboard()` calls `DriverManager.restartDriver()`, logs in again and carries on (max 3
+restarts per suite run). Without this TestNG fails every later `@BeforeMethod` and SKIPs the rest of the suite.
+A test class that built page objects in `@BeforeClass` must override `onBrowserRestarted()` and rebuild them from
+`driver` (see `REITSInvitsTest`). The test that was running when the browser died still fails.
+
 ### Session recovery
 
 Before each `@Test` method, `BaseTest.recoverToDashboard()` runs:

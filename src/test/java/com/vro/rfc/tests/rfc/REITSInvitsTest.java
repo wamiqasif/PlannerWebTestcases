@@ -2,12 +2,15 @@ package com.vro.rfc.tests.rfc;
 
 import com.vro.rfc.base.BaseTest;
 import com.vro.rfc.base.Verify;
+import com.vro.rfc.listeners.TestListener;
 import com.vro.rfc.pages.NpsPortfolioPage;
 import com.vro.rfc.pages.REITSInvitsPage;
 import com.vro.rfc.pages.REITSInvitsPage.ConcentrationBlock;
 import com.vro.rfc.pages.REITSInvitsPage.FundPortfolio;
 import com.vro.rfc.pages.REITSInvitsPage.TrackerTab;
+import org.testng.ITestResult;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
@@ -87,7 +90,30 @@ public class REITSInvitsTest extends BaseTest {
         page = new REITSInvitsPage(driver);
     }
 
+    /** The shared browser was replaced after a crash: the page object still holds the dead driver. */
+    @Override
+    protected void onBrowserRestarted() {
+        page = new REITSInvitsPage(driver);
+    }
+
     /** The account remembers the last investor opened; hand it back to the one the other RFC classes expect. */
+    /** On a failed test, embed a whole-page screenshot (failing area outlined) in the report. Tests that attach their own evidence set {@code evidenceAttached}. */
+    @AfterMethod(alwaysRun = true)
+    public void attachFailureEvidence(ITestResult result) {
+        try {
+            if (result.getStatus() == ITestResult.FAILURE && !evidenceAttached) {
+                TestListener.attachScreenshot("Failure screenshot (whole page, failing area outlined) | " + driver.getCurrentUrl(), page.fullPageEvidence());
+            }
+        } catch (RuntimeException e) {
+            // A dead browser must not turn this @AfterMethod into a configuration failure (TestNG would skip the rest of the class)
+            logStep("No failure screenshot (browser not reachable): " + e.getClass().getSimpleName());
+        } finally {
+            evidenceAttached = false;
+        }
+    }
+
+    private boolean evidenceAttached;
+
     @AfterClass(alwaysRun = true)
     public void restoreRememberedInvestor() {
         try {
@@ -273,11 +299,14 @@ public class REITSInvitsTest extends BaseTest {
         Verify.assertTrue(fp.hasReitTable(), "Motilal index (REIT " + fp.reitExposure() + " %) must show the REIT table, tables=" + fp.holdingTableIds);
     }
 
-    @Test(description = "TC-REIT-010 | R3 | PRODUCT FINDING: Mahindra Manulife Asia Pacific REITs FoF has 99 % REIT but no 'Top REITs & InvITs Holdings' table")
-    public void tc010_mahindraFofShowsReitTable() {
+    /** PM answer Q1 (2026-12-04): for FoF pages VRO lists the underlying funds as holdings; the REIT table does not apply. Not a bug (BUG-2 closed). */
+    @Test(description = "TC-REIT-010 | R3 | PM-confirmed: Mahindra Manulife Asia Pacific REITs FoF (99 % REIT) lists its underlying fund in holdings and shows NO 'Top REITs & InvITs Holdings' table")
+    public void tc010_mahindraFofShowsUnderlyingFundNotReitTable() {
         FundPortfolio fp = fund(MAHINDRA_REIT_FOF);
         Verify.assertTrue(fp.reitExposure() >= REIT_TABLE_THRESHOLD, "Test data: Mahindra FoF should have >= 20 % REIT, has " + fp.reitExposure());
-        Verify.assertTrue(fp.hasReitTable(), "Mahindra FoF (REIT " + fp.reitExposure() + " %) must show the REIT table, tables=" + fp.holdingTableIds);
+        Verify.assertFalse(fp.hasReitTable(), "FoF page must not show the REIT table (PM Q1), tables=" + fp.holdingTableIds);
+        Verify.assertTrue(fp.holdings.containsKey(REITSInvitsPage.TABLE_EQUITY) && fp.holdings.get(REITSInvitsPage.TABLE_EQUITY).size() > 0,
+                "FoF page should list the underlying fund(s) in its holdings table, tables=" + fp.holdingTableIds);
     }
 
     @DataProvider(name = "thresholdRuleFunds")
@@ -325,12 +354,12 @@ public class REITSInvitsTest extends BaseTest {
         }
     }
 
-    @Test(enabled = false, description = "TC-REIT-014 | R3a | Boundary: fund with exactly 20.00 % REIT/InvIT shows the table (needs seeded data)")
+    @Test(enabled = false, description = "TC-REIT-014 | R3a | Boundary: fund with exactly 20.00 % REIT/InvIT shows the table (SKIPPED per PM Q10: no such fund, dev will not seed)")
     public void tc014_exactlyTwentyPercentShowsTable() {
         // No fund at exactly 20.00 % exists on QA2 - ask dev to seed one, then assert hasReitTable() == true.
     }
 
-    @Test(enabled = false, description = "TC-REIT-015 | R3a | Boundary: fund with 19.99 % REIT/InvIT hides the table (needs seeded data)")
+    @Test(enabled = false, description = "TC-REIT-015 | R3a | Boundary: fund with 19.99 % REIT/InvIT hides the table (SKIPPED per PM Q10: no such fund, dev will not seed)")
     public void tc015_justBelowTwentyPercentHidesTable() {
         // No fund at 19.99 % exists on QA2 - ask dev to seed one, then assert hasReitTable() == false.
     }
@@ -361,7 +390,7 @@ public class REITSInvitsTest extends BaseTest {
         }
     }
 
-    @Test(enabled = false, description = "TC-REIT-018 | R5 | Debt fund with >= 20 % REIT/InvIT still shows only the Debt table (needs seeded data)")
+    @Test(enabled = false, description = "TC-REIT-018 | R5 | Debt fund with >= 20 % REIT/InvIT still shows only the Debt table (SKIPPED per PM Q10: no such fund)")
     public void tc018_debtPageWithHighReitStillNoReitTable() {
         // No debt fund with >= 20 % REIT exists on QA2.
     }
@@ -377,7 +406,7 @@ public class REITSInvitsTest extends BaseTest {
         }
     }
 
-    @Test(enabled = false, description = "TC-REIT-020 | R6 | Hybrid fund with >= 20 % REIT/InvIT: Equity, Debt, then REITs & InvITs (needs seeded data)")
+    @Test(enabled = false, description = "TC-REIT-020 | R6 | Hybrid fund with >= 20 % REIT/InvIT: Equity, Debt, then REITs & InvITs (SKIPPED per PM Q10: no such fund)")
     public void tc020_hybridPageOrderWithReitTable() {
         // No hybrid-layout fund with >= 20 % REIT exists on QA2 (WhiteOak Dividend Yield renders with the equity layout).
     }
@@ -388,6 +417,19 @@ public class REITSInvitsTest extends BaseTest {
         Verify.assertFalse(fp.hasReitTable(), "Commodity fund must not show a REIT table");
         Verify.assertEquals(fp.holdingTableIds.size(), 1, "Commodity fund should keep its single holdings table, tables=" + fp.holdingTableIds);
         logStep("Commodity fund heading (informational): " + fp.holdingHeadings);
+    }
+
+    /** PM answer Q6 (2026-12-04): renaming "Top Holdings" to "Top Equity Holdings" / "Top Commodity Holdings" is wanted ("better to rename"). Fails until done (BUG-5). */
+    @Test(dataProvider = "reitTableFunds", description = "TC-REIT-044 | R4 | PM Q6: equity fund page heading of the first holdings table is 'Top Equity Holdings'")
+    public void tc044_equityHoldingsHeadingRenamed(int fundId) {
+        FundPortfolio fp = fund(fundId);
+        Verify.assertEquals(fp.holdingHeadings.get(REITSInvitsPage.TABLE_EQUITY), "Top Equity Holdings", "Equity page holdings heading, fund " + fundId);
+    }
+
+    @Test(description = "TC-REIT-045 | R7 | PM Q6: commodity fund page heading is 'Top Commodity Holdings'")
+    public void tc045_commodityHoldingsHeadingRenamed() {
+        FundPortfolio fp = fund(COMMODITY_FUND);
+        Verify.assertTrue(fp.holdingHeadings.containsValue("Top Commodity Holdings"), "Commodity page heading, found " + fp.holdingHeadings);
     }
 
     // =============================================================================================================
@@ -500,15 +542,20 @@ public class REITSInvitsTest extends BaseTest {
 
     @Test(description = "TC-REIT-030 | R12 | PRODUCT FINDING: 'See Debt Investments' list must not include REIT/InvIT instruments")
     public void tc030_seeDebtInvestmentsHasNoReit() {
+        // PM Q5: debt securities ISSUED by a REIT/InvIT (e.g. Altius Telecom Infrastructure Trust bonds, type Bonds/Debentures) stay in the list; only REIT/InvIT units must be absent.
         page.openTracker(TrackerTab.ANALYSIS, LABEL_MF_WITH_REIT_FUNDS);
         Verify.assertTrue(page.isSeeDebtInvestmentsLinkPresent(), "'See Debt Investments' link should exist for this portfolio");
         List<List<String>> rows = page.debtInvestmentRows();
         Verify.assertTrue(!rows.isEmpty(), "Debt investments list should not be empty");
         for (List<String> r : rows) {
             String type = norm(r.get(1));
-            Verify.assertFalse(type.contains("real estate investment trust") || type.contains("infrastructure investment trust")
-                            || type.contains("reit") || type.contains("invit"),
-                    "'See Debt Investments' lists a REIT/InvIT instrument: " + r);
+            boolean reit = type.contains("real estate investment trust") || type.contains("infrastructure investment trust")
+                    || type.contains("reit") || type.contains("invit");
+            if (reit && !evidenceAttached) {
+                TestListener.attachScreenshot("See Debt Investments modal, offending row highlighted", page.debtRowEvidence(r.get(0)));
+                evidenceAttached = true;
+            }
+            Verify.assertFalse(reit, "'See Debt Investments' lists a REIT/InvIT instrument: " + r);
         }
     }
 
@@ -610,11 +657,15 @@ public class REITSInvitsTest extends BaseTest {
         }
     }
 
-    @Test(dataProvider = "hybridFunds", description = "TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')")
+    /** PM answer Q4 (2026-12-04): "Top 10 Stocks" or "Top 10 Holdings" are both fine (ideally same as equity pages). BUG-4 downgraded to a cosmetic note. */
+    @Test(dataProvider = "hybridFunds", description = "TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')")
     public void tc036_hybridEquityConcentrationSameAsEquityPages(int fundId) {
         List<String> equityPageLabels = fund(ABSL_LARGE_MID).equityConcentration().labels();
-        ConcentrationBlock hybrid = fund(fundId).equityConcentration();
-        Verify.assertEquals(hybrid.labels(), equityPageLabels, "Hybrid fund " + fundId + " Equity Concentration labels vs equity page labels");
+        List<String> hybridLabels = new ArrayList<>();
+        for (String l : fund(fundId).equityConcentration().labels()) {
+            hybridLabels.add(l.replace("Top 10 Holdings", "Top 10 Stocks").replace("Top 5 Holdings", "Top 5 Stocks"));
+        }
+        Verify.assertEquals(hybridLabels, equityPageLabels, "Hybrid fund " + fundId + " Equity Concentration labels vs equity page labels (Holdings/Stocks wording tolerated)");
     }
 
     @Test(dataProvider = "hybridFunds", description = "TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)")
@@ -666,8 +717,8 @@ public class REITSInvitsTest extends BaseTest {
         // Manual / Appium scope.
     }
 
-    @Test(enabled = false, description = "TC-REIT-043 | R17 | SIF details pages (Equity/Hybrid/Debt SIFs) follow the same table order and threshold rule")
+    @Test(enabled = false, description = "TC-REIT-043 | R17 | SIF details pages follow the same table order and threshold rule (N/A for now per PM Q9: no SIF holds REITs/InvITs)")
     public void tc043_sifPages() {
-        // No SIF scheme id is known yet. Add the SIF ids to the dataproviders above (same assertions apply).
+        // PM Q9: no SIF currently holds REIT/InvIT securities, so nothing to verify. Re-enable when one does: add the SIF ids to the dataproviders above (same assertions apply).
     }
 }

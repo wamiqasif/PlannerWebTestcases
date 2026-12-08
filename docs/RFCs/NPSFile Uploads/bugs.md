@@ -1,6 +1,6 @@
 # RFC #36944 – NPS Import correction: defects / mismatches for Jira
 
-Environment: `https://advisorqa2.valueresearch.in` (QA2), suite account wamiqasif+spqa@valueresearch.in (free plan), investor "Wamiq Azeem Asif" label 89660276; clean investor "wamiq" label 89660729 for the POP→GS bug (B-9). Observed 2026-11-30 / 2026-12-01.
+Environment: `https://advisorqa2.valueresearch.in` (QA2), suite account wamiqasif+spqa@valueresearch.in (free plan), investor "Wamiq Azeem Asif" label 89660276; clean investor "wamiq" label 89660731 for the POP→GS bug (B-9). Observed 2026-11-30 / 2026-12-01.
 Reporter: wamiqasif@valueresearch.in
 RFC reference: #36944 "Portfolio Changes: NPS Import correction" (https://space.valueresearchonline.in/issues/36944).
 Sample files: Drive folder "NPS Files – multi nav" (copies in `src/test/resources/testdata/NPS/`, contain personal data – do not attach publicly).
@@ -16,7 +16,7 @@ Not listed here on purpose: B-5 (cost basis – open question OQ-1, not a bug), 
 |---|---|
 | Login | https://qa.valueresearch.in/login → "Log in with password" → **wamiqasif+spqa@valueresearch.in** (password: ask the QA owner; never stored in the repo). The session is shared with advisorqa2. |
 | NPS upload page, investor "Wamiq Azeem Asif" | https://advisorqa2.valueresearch.in/my-investments/uploads/?tab=nps&**label-ids=89660276** (B-1, B-2, B-3, B-4, B-8) |
-| NPS upload page, clean investor "wamiq" (PAN CCZPA7818B, no NPS data) | https://advisorqa2.valueresearch.in/my-investments/uploads/?tab=nps&**label-ids=89660729** (B-9) |
+| NPS upload page, clean investor "wamiq" (PAN CCZPA7818B, no NPS data) | https://advisorqa2.valueresearch.in/my-investments/uploads/?tab=nps&**label-ids=89660731** (B-9) |
 | Overview (NPS holdings) | https://advisorqa2.valueresearch.in/my-investments/overview/?label-ids=<label> → tab NPS |
 | Transactions of one holding | Overview → row menu (⋮ icon) → "Edit/view transactions", or `/my-investments/view-edit-transactions?label-ids=<label>&nps-holding-id=<holding id>` |
 | Import | Select "Import from NSDL" in the CRA dropdown, choose the file, click "Upload NSDL XLS". Imports are asynchronous: wait 1–3 minutes (once more than 6) for the progress card to show SUCCESS / PARTIAL / FAILED. |
@@ -40,7 +40,7 @@ Not listed here on purpose: B-5 (cost basis – open question OQ-1, not a bug), 
 - **Expected:** Import completes (SUCCESS or PARTIAL). POP schemes get a "Scheme Pref Change – Out" (Debit of units due to Multiple NAV Framework) and GS schemes a "Scheme Pref Change – In" on 01-Apr-2026, as happens for the other Multi-NAV file.
 - **Actual:** Status card shows `data-upload-status="FAILED"` ("Upload Failed"), nothing is imported (import id 99533).
 - **Notes:** File has no contributions in the period and all three POP schemes close at 0.0000. Control file without narrations (`2026-27.csv`) imports (SUCCESS); the sibling Multi-NAV file `20260506_102843_82355487_110153966257_15.csv`, which has contributions, imports (PARTIAL). Needs developer log for import id 99533.
-- **Root-cause isolation (2026-12-01, `synthetic/v2/` C0–C3, each uploaded alone on the clean investor, label 89660729):**
+- **Root-cause isolation (2026-12-01, `synthetic/v2/` C0–C3, each uploaded alone on the clean investor, label 89660731):**
 
   | File | Only change vs the failing file | Result | Import id | Time |
   |---|---|---|---|---|
@@ -102,24 +102,24 @@ Not listed here on purpose: B-5 (cost basis – open question OQ-1, not a bug), 
 - **Reported by:** wamiqasif@valueresearch.in · **Test account (QA2):** wamiqasif+spqa@valueresearch.in
 
 - **Severity:** High · **RFC:** AC "If the opening balance in POP is 0 as of 1 April 2026, but the user has a closing balance as of 31 March 2026 and an opening balance in the GS scheme, add a Scheme Preference Change dated 31 March 2026, changing the scheme preference from POP to GS" plus the calculation rules (full POP units debited and credited to GS, both at the POP NAV, no financial impact, switch not counted as contribution/withdrawal)
-- **Environment / data:** QA2, clean investor "wamiq" (label 89660729, no NPS data before the test). Synthetic files (fake identity, HDFC Scheme E), see `docs/RFCs/NPSFile Uploads/synthetic/`:
+- **Environment / data:** QA2, clean investor "wamiq" (label 89660731, no NPS data before the test). Synthetic files (fake identity, HDFC Scheme E), see `docs/RFCs/NPSFile Uploads/synthetic/`:
   1. `SYNTHETIC_B1_HDFC-E_FY25-26_POP_closing_31Mar.csv` – FY25-26, closing balance 1,000.0000 units on 31-Mar-2026, NAV 49.5635
   2. `SYNTHETIC_B2_HDFC-E_FY26-27_POP_open0_GS_open_positive.csv` – FY26-27, POP block opening 0.0000 / closing 0.0000 on 1-Apr-2026, GS block opening 1,000.0000, one contribution on 04-May-2026
 - **Steps**
   1. Log in as **wamiqasif+spqa@valueresearch.in**. Set Portfolio > Settings > **"Display investments" → "Display investments"**.
-  2. Open https://advisorqa2.valueresearch.in/my-investments/uploads/?tab=nps&**label-ids=89660729** (clean investor "wamiq", PAN CCZPA7818B).
+  2. Open https://advisorqa2.valueresearch.in/my-investments/uploads/?tab=nps&**label-ids=89660731** (clean investor "wamiq", PAN CCZPA7818B).
   3. "Import from NSDL" → file 1 (`SYNTHETIC_B1_…`), wait for SUCCESS; then file 2 (`SYNTHETIC_B2_…`), wait for SUCCESS.
-  4. Open https://advisorqa2.valueresearch.in/my-investments/overview/?label-ids=89660729 → tab NPS → "Edit/view transactions" of the holding.
+  4. Open https://advisorqa2.valueresearch.in/my-investments/overview/?label-ids=89660731 → tab NPS → "Edit/view transactions" of the holding.
   5. Clean up: delete the holding (transactions page → "Delete investment") and restore the setting to "Hide investments".
 - **Expected:** a Scheme Preference Change dated 31-Mar-2026: POP debited 1,000.0000 units and GS credited 1,000.0000 units, both at NAV 49.5635 (amount ₹49,563.50); POP holding listed with "POP" suffix closing at 0.0000; the switch not counted as a contribution.
 - **Actual:** one merged holding "HDFC Pension Fund - Scheme E - TIER I" (units 1,169.9856) with only "Investment in NPS" rows: 31-Mar-2026 (183.5221 units), **01-Apr-2026 816.4779 units / ₹40,467.50 – the GS opening balance imported as a normal investment**, 04-May-2026 (169.9856). No Scheme Preference Change row, no POP holding, and the GS opening balance inflates the invested amount (sum of "Investment in NPS" amounts is ₹58,659.00 instead of the real contributions ₹18,192.00).
 - **Status:** raised from the clean-investor run (2026-11-30), awaiting PM/dev confirmation.
 - **Caveat:** synthetic files; the same checks should be repeated with a real FY25-26 + FY26-27 pair from PM/Dev before closing.
 - **Note on the files:** the FY25-26 synthetic file must carry realistic NAVs: an earlier version with a contribution dated 15-Jan-2026 at the 31-Mar NAV failed to import (ids 99571 and others), while the same file with the contribution on 31-Mar-2026 imports – the importer seems to reject a NAV that does not match the date.
-- **Re-confirmed with the v2 files (2026-12-01, `synthetic/v2/`, clean investor 89660729, Display investments = Display):** `SYNTH_B1_FY25-26_POP_closing_31Mar2026.csv` then `SYNTH_B2_…with_POP_zero_sections.csv` (B1 id 99602 SUCCESS "3 NPS with 39 transactions", B2 id 99603 SUCCESS "3 NPS with 15 transactions") and, on a fresh clean state, B1 then `SYNTH_B3_…GS_only_no_POP_sections.csv` (B1 id 99604, B3 id 99605, both SUCCESS). **Identical outcome in both runs:** 0 "Scheme Pref Change" rows, no POP holdings, and the GS opening balance is booked on 01-Apr-2026 as an "Investment in NPS" for the difference in units: E 8,953.6078 units / ₹4,43,772.14, C 1,072.5492 units / ₹32,112.02, G 3,866.4112 units / ₹1,06,767.08 (all three schemes, not only E). So the missing POP sections in B3 make no difference. Final units match the files (E 11,865.0060, C 1,424.2744, G 5,349.6849).
+- **Re-confirmed with the v2 files (2026-12-01, `synthetic/v2/`, clean investor 89660731, Display investments = Display):** `SYNTH_B1_FY25-26_POP_closing_31Mar2026.csv` then `SYNTH_B2_…with_POP_zero_sections.csv` (B1 id 99602 SUCCESS "3 NPS with 39 transactions", B2 id 99603 SUCCESS "3 NPS with 15 transactions") and, on a fresh clean state, B1 then `SYNTH_B3_…GS_only_no_POP_sections.csv` (B1 id 99604, B3 id 99605, both SUCCESS). **Identical outcome in both runs:** 0 "Scheme Pref Change" rows, no POP holdings, and the GS opening balance is booked on 01-Apr-2026 as an "Investment in NPS" for the difference in units: E 8,953.6078 units / ₹4,43,772.14, C 1,072.5492 units / ₹32,112.02, G 3,866.4112 units / ₹1,06,767.08 (all three schemes, not only E). So the missing POP sections in B3 make no difference. Final units match the files (E 11,865.0060, C 1,424.2744, G 5,349.6849).
 - **Re-verified with the Life Cycle header (2026-12-01):** the same v2 B1 + B2 pair with `Scheme Choice - Life Cycle 75 - High (15E / 55 Y)` (`SYNTHETIC_X2_B1/B2_LifeCycle_header.csv`, ids 99664 / 99665, both SUCCESS) gives the identical result – no Scheme Pref Change row, no POP holding, GS opening booked as an Investment (E 8,953.6078 units / ₹4,43,772.14, C 1,072.5492, G 3,866.4112). So B-9 does NOT depend on the scheme-choice line.
 - **Related:** B-3, B-4 (POP holdings not stored), OQ-1 (cost basis).
-- **Test cases that cover this bug** (automated in `NpsPopToGsSwitchTest` and `NpsPopToGsNegativeTest`, clean investor label 89660729):
+- **Test cases that cover this bug** (automated in `NpsPopToGsSwitchTest` and `NpsPopToGsNegativeTest`, clean investor label 89660731):
 
   | TC | What it checks | Result (2026-12-01) |
   |---|---|---|
@@ -135,11 +135,11 @@ Not listed here on purpose: B-5 (cost basis – open question OQ-1, not a bug), 
   | TC-36944-024 / 025 / 027 | No switch without closing balance / with GS opening 0 / no second switch on re-upload | PASS (negative checks, only meaningful once the switch exists) |
 
 - **For developers – data left on QA on purpose (2026-12-01, 15:47–15:59 IST):** the repro was run once more WITHOUT the automatic cleanup, so the rows exist now:
-  - Label (URL parameter `label-ids`): **89660729**; investor id **87683729** (the investor was created as "wamiq"; the import renamed it to **"SYNTHETIC TEST USER"** – importing a file renames the investor to the name in the file)
+  - Label (URL parameter `label-ids`): **89660731**; investor id **87683729** (the investor was created as "wamiq"; the import renamed it to **"SYNTHETIC TEST USER"** – importing a file renames the investor to the name in the file)
   - **nps_holding_id 17746954** – "HDFC Pension Fund - Scheme E - TIER I", PRAN `110999000003`, 1,169.9856 units
   - Import ids (`/my-investments/import-summary/?nps-file-id=`): **99634** = B1 (SUCCESS, 91 s, "1 NPS with 2 transactions"), **99635** = B2 (SUCCESS, "1 NPS with 2 transactions"; took more than 480 s – see slow import below)
   - Transactions of that holding: `04-May-2026 Investment 169.9856 units ₹9,096.00`, `01-Apr-2026 Investment 816.4779 units ₹40,467.50`, `31-Mar-2026 Investment 183.5221 units ₹9,096.00`; no Scheme Preference Change.
-  - **Why the query found nothing earlier:** all earlier runs were removed by the automation's cleanup right after each run, so `nps_holdings` had no row for this label at that moment. Please re-run the query now. If it still returns nothing for `label_id = 89660729`, look the data up by `nps_holding_id = 17746954` (or PRAN `110999000003`, or import id 99635) – the label id shown in the QA URL may not be the value stored in `eusr.nps_holdings.label_id`; please tell me which column to use.
+  - **Why the query found nothing earlier:** all earlier runs were removed by the automation's cleanup right after each run, so `nps_holdings` had no row for this label at that moment. Please re-run the query now. If it still returns nothing for `label_id = 89660731`, look the data up by `nps_holding_id = 17746954` (or PRAN `110999000003`, or import id 99635) – the label id shown in the QA URL may not be the value stored in `eusr.nps_holdings.label_id`; please tell me which column to use.
   - These rows stay until I am told to delete them (they would also merge into any new import on that label).
 - **Slow import (logged):** import id 99635 (`SYNTHETIC_B2_HDFC-E_FY26-27_POP_open0_GS_open_positive.csv`) was not finished after 485 s and reached SUCCESS later; the same file normally takes 42–98 s.
 - **Automated repro:** `NpsPopToGsSwitchTest` TC-36944-022, 028–033, 036, 037 (all fail); TC-035 passes; negative checks TC-024, 025, 027 pass trivially.

@@ -271,7 +271,15 @@ public class NpsPortfolioPage extends BasePage {
                 outcome = "NO REDIRECT and no alert within 20s (url " + driver.getCurrentUrl() + ")";
             }
             if ("OK".equals(outcome)) {
-                return;
+                // The error toast is rendered AFTER the redirect: the check above can win the race (seen 2026-12-04:
+                // "Unable to delete ... PoP" toast on screen while the delete was reported OK). Give the toast time.
+                if (wait.isPresentWithin(DELETE_ALERT, 4)) {
+                    outcome = "ALERT: " + driver.findElements(DELETE_ALERT).stream()
+                            .map(a -> String.valueOf(a.getAttribute("textContent")).replaceAll("\\s+", " ").trim())
+                            .filter(t -> !t.isEmpty()).findFirst().orElse("(empty alert)");
+                } else {
+                    return;
+                }
             }
             lastProblem = outcome;
             step("Delete of holding " + holdingId + " failed: " + outcome);

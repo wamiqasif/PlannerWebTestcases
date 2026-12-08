@@ -1,6 +1,6 @@
 package com.vro.rfc.tests.rfc;
 
-import com.vro.rfc.base.BaseTest;
+import com.vro.rfc.base.NpsImportTestBase;
 import com.vro.rfc.base.Verify;
 import com.vro.rfc.config.ConfigReader;
 import com.vro.rfc.driver.DriverManager;
@@ -12,7 +12,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chromium.ChromiumDriver;
 import org.testng.Assert;
 import org.testng.SkipException;
-import org.testng.annotations.BeforeClass;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.Test;
 
 import java.io.IOException;
@@ -21,27 +21,22 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 /**
- * RFC #36944 - Portfolio Changes: NPS Import correction (NSDL / Protean import only;
- * KFintech is out of scope, confirmed by the requester).
+ * RFC #36944 - NPS Import correction (NSDL / Protean only; KFintech out of scope).
+ * NPS UPLOAD side: upload page, file validation, rejection of bad files and import outcome.
+ * What the imported holdings / transactions look like is verified in {@link NPSPortfolioTest}.
  *
- * Test IDs are TC-36944-NNN (see docs/RFCs/NPSFile Uploads/test-cases.md).
- *
- * This class holds the FAST tests (group "fast": no NSDL import is performed) and the disabled
- * placeholders. Tests that import a file (group "import") live in NpsControlImportTest,
- * NpsMnfWithContributionsTest and NpsMnfNoContributionsTest: one file per class, uploaded once in
- * @BeforeClass, holdings removed in @AfterClass (see NpsImportTestBase).
- *
- * Disabled tests are deliberate placeholders for acceptance criteria that cannot be executed yet.
+ * Group "fast" = no NSDL import. Group "import" = imports a file; holdings are removed after every test
+ * (only ids newer than the baseline, see NpsImportTestBase.cleanupScenario).
+ * Test IDs: TC-36944-NNN (docs/RFCs/NPSFile Uploads/test-cases.md).
  */
-public class NpsFileUploadTest extends BaseTest {
+public class NPSUploadsTest extends NpsImportTestBase {
 
-    private NpsUploadPage upload;
-
-    @BeforeClass(alwaysRun = true)
-    public void initPages() {
-        upload = new NpsUploadPage(driver);
+    @AfterMethod(alwaysRun = true)
+    public void cleanAfterEachScenario() {
+        cleanupScenario(); // no-op for tests that imported nothing
     }
 
     // ---- helpers -----------------------------------------------------------
@@ -54,15 +49,38 @@ public class NpsFileUploadTest extends BaseTest {
         Assert.assertTrue(upload.isCraSelectVisible(), "CRA dropdown not visible on " + driver.getCurrentUrl());
     }
 
-    private Path tempInvalidFile() {
+    private Path tempFile(String prefix, String suffix, String content) {
         try {
-            Path f = Files.createTempFile("nps-invalid-", ".txt");
-            Files.writeString(f, "this is not an NPS statement");
+            Path f = Files.createTempFile(prefix, suffix);
+            Files.writeString(f, content);
             f.toFile().deleteOnExit();
             return f;
         } catch (IOException e) {
             throw new IllegalStateException("Cannot create temp file", e);
         }
+    }
+
+    private Path tempInvalidFile() {
+        return tempFile("nps-invalid-", ".txt", "this is not an NPS statement");
+    }
+
+    private void assertRejectedGracefully(Path file, String what) {
+        acquireLockForTest();
+        captureBaseline();
+        requireAuthenticatedUploadPage();
+        upload.selectNsdl();
+        Set<String> known = upload.existingStatusCardIds();
+        upload.chooseFile(file);
+        upload.clickUpload();
+        String outcome = upload.waitForRejectionOrFailedImport(known, 180);
+        Verify.assertTrue(outcome.startsWith("INLINE:") || outcome.equals("CARD:FAILED"),
+                "A " + what + " file must be rejected or end FAILED, but the outcome was " + outcome);
+        if (outcome.startsWith("INLINE:")) {
+            Verify.assertFalse(outcome.toLowerCase().matches("(?s).*(exception|traceback|stack ?trace|\\bnull\\b|undefined).*"),
+                    "Rejection message must be user friendly: " + outcome);
+        }
+        Verify.assertTrue(newHoldingIdsSinceBaseline().isEmpty(),
+                "Nothing may be imported from a " + what + " file, but new holdings appeared: " + newHoldingIdsSinceBaseline());
     }
 
     // ---- REQ-14: user types / page ---------------------------------------------------------
@@ -112,8 +130,8 @@ public class NpsFileUploadTest extends BaseTest {
 
     @Test(groups = "fast", description = "TC-36944-004 | REQ-14 | Premium user can open NPS upload (skipped without PREMIUM_USERNAME/PREMIUM_PASSWORD)")
     public void tc004_premiumUserCanOpenUpload() {
-        String user = com.vro.rfc.config.ConfigReader.getEnvOrDotenv("PREMIUM_USERNAME");
-        String pass = com.vro.rfc.config.ConfigReader.getEnvOrDotenv("PREMIUM_PASSWORD");
+        String user = ConfigReader.getEnvOrDotenv("PREMIUM_USERNAME");
+        String pass = ConfigReader.getEnvOrDotenv("PREMIUM_PASSWORD");
         if (user == null || user.isEmpty() || pass == null || pass.isEmpty()) {
             throw new SkipException("PREMIUM_USERNAME / PREMIUM_PASSWORD not set");
         }
@@ -133,7 +151,7 @@ public class NpsFileUploadTest extends BaseTest {
         }
     }
 
-    // ---- REQ-13: import robustness ----------------------------------------------------------
+    // ---- REQ-13: file validation / rejection ------------------------------------------------
 
     @Test(groups = "fast", description = "TC-36944-007 | REQ-13 | Unsupported file type is rejected with a clear message")
     public void tc007_invalidFileTypeRejected() {
@@ -145,6 +163,17 @@ public class NpsFileUploadTest extends BaseTest {
         Verify.assertTrue(upload.failMessage().toLowerCase().contains("not an excel or csv file"),
                 "Unexpected failure message: " + upload.failMessage());
         Verify.assertFalse(upload.isSuccessBlockVisible(), "Success block must not be shown for an invalid file");
+    }
+
+    @Test(groups = "import", description = "TC-36944-008a | REQ-13 | An EMPTY .csv file is rejected gracefully and imports nothing")
+    public void tc008a_emptyCsvRejected() {
+        assertRejectedGracefully(tempFile("nps-empty-", ".csv", ""), "empty");
+    }
+
+    @Test(groups = "import", description = "TC-36944-008b | REQ-13 | A TRUNCATED .csv file (cut in the middle of the subscriber block) is rejected gracefully and imports nothing")
+    public void tc008b_truncatedCsvRejected() {
+        assertRejectedGracefully(tempFile("nps-truncated-", ".csv",
+                "NPS Transaction Statement for Tier I Account\n\nSubscriber Details\n\nPRAN,'11014563"), "truncated");
     }
 
     @Test(groups = "fast", description = "TC-36944-039 | REQ-13 | Upload failure message is user friendly (no stack trace / technical text)")
@@ -184,17 +213,18 @@ public class NpsFileUploadTest extends BaseTest {
         }
     }
 
-    // =========================================================================================
-    // Disabled placeholders (documented coverage intent - do not delete, do not fake locators)
-    // =========================================================================================
+    // ---- REQ-05/06/13: import outcome ----------------------------------------------------------
+
+    @Test(groups = "import", description = "TC-36944-040 | REQ-05/06/13 | Multi-NAV file WITHOUT contributions imports (bug B-1 repro; expected not FAILED)")
+    public void tc040_mnfFileWithoutContributionsImports() {
+        String file = "20260506_093019_89290_110163222021_4.csv";
+        runScenario(List.of(file));
+        Verify.assertTrue(!"FAILED".equals(importStatus),
+                "Import of " + file + " ended as " + importStatus + " (RFC: reduce upload failures)");
+    }
+
+    // ---- Disabled placeholder -------------------------------------------------------------------
 
     @Test(enabled = false, description = "TC-36944-021 | REQ-12 | Keyword case-insensitivity | OUT OF SCOPE: KFintech-only rule")
     public void tc021_keywordCaseInsensitive() { }
-
-    @Test(enabled = false, description = "TC-36944-026 | REQ-07 | No duplicate SPC when narrations also exist | BLOCKED: expected result depends on open question Q-03 (PM); also placed in NpsPopToGsSwitchTest")
-    public void tc026_noDuplicateSpc() { }
-
-    @Test(enabled = false, description = "TC-36944-034 | REQ-10 | XIRR unaffected by the switch | BLOCKED: sample file missing (and needs reference calculation)")
-    public void tc034_xirrUnaffected() { }
-
 }

@@ -69,6 +69,22 @@ public final class DriverManager {
         return isolated;
     }
 
+    /**
+     * Crash recovery only: discards the shared driver (even a dead one - quit() errors are swallowed) and starts a
+     * fresh browser. The new browser has NO session; the caller must log in again.
+     */
+    public static synchronized void restartDriver() {
+        if (driver != null) {
+            try {
+                driver.quit();
+            } catch (RuntimeException e) {
+                logger.warn("Old browser could not be closed cleanly (it is probably dead): {}", e.getClass().getSimpleName());
+            }
+            driver = null;
+        }
+        initializeDriver();
+    }
+
     public static synchronized void quitDriver() {
         if (driver != null) {
             driver.quit();

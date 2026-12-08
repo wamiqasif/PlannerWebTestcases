@@ -5,16 +5,23 @@
     <classes>
       <class name="com.vro.rfc.tests.rfc.REITSInvitsTest">
         <methods>
-          <include name="tc030_seeDebtInvestmentsHasNoReit"/>
-          <include name="tc036_hybridEquityConcentrationSameAsEquityPages" invocation-numbers="0 1 2 3 4 5 6 7 8"/>
-          <include name="suiteTearDown"/>
+          <include name="attachFailureEvidence"/>
+          <include name="tc038_equityPagesKeepSingleConcentration"/>
+          <include name="tc001_assetAllocationUsesNewName" invocation-numbers="0"/>
           <include name="tc011_thresholdRule" invocation-numbers="3"/>
+          <include name="tc034_categoryColumn"/>
           <include name="suiteSetup"/>
-          <include name="tc010_mahindraFofShowsReitTable"/>
+          <include name="tc035_hybridEquityConcentrationHasNoBondMetrics"/>
+          <include name="initPage"/>
+          <include name="tc044_equityHoldingsHeadingRenamed"/>
+          <include name="tc036_hybridEquityConcentrationSameAsEquityPages"/>
+          <include name="suiteTearDown"/>
+          <include name="tc045_commodityHoldingsHeadingRenamed"/>
+          <include name="tc039_advisorWebBothSurfaces"/>
           <include name="tc009_motilalIndexShowsReitTable"/>
           <include name="restoreRememberedInvestor"/>
-          <include name="initPage"/>
           <include name="recoverToDashboard"/>
+          <include name="tc037_hybridKeepsDebtConcentration"/>
         </methods>
       </class> <!-- com.vro.rfc.tests.rfc.REITSInvitsTest -->
     </classes>

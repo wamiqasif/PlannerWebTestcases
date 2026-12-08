@@ -11,6 +11,7 @@
     <test name="MFI Tests">
         <classes>
             <class name="com.vro.rfc.tests.rfc.MfiTest"/>
+            <class name="com.vro.rfc.tests.rfc.MfiLoggedInTest"/>
         </classes>
     </test>
 </suite>

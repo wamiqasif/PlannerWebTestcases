@@ -1,6 +1,7 @@
 package com.vro.rfc.pages;
 
 import com.vro.rfc.config.ConfigReader;
+import com.vro.rfc.utils.ScreenshotUtils;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.StaleElementReferenceException;
@@ -455,6 +456,56 @@ public class REITSInvitsPage extends BasePage {
             }
         }
         return rows;
+    }
+
+    // =============================================================================================================
+    // failure evidence (embedded in the ExtentReports HTML, base64 - no external files)
+    // =============================================================================================================
+
+    /**
+     * Whole-page screenshot of whatever page the browser is on, with the Asset Allocation list, the holdings tables
+     * and the Concentration headings outlined in red so the failing area is easy to find. Best effort: never throws.
+     */
+    public String fullPageEvidence() {
+        try {
+            ((JavascriptExecutor) driver).executeScript(
+                    "document.querySelectorAll('#fund-portfolio ul.portfolio-tab-list, #fund-portfolio table[id^=\"company-holding_table\"], #fund-portfolio h3')"
+                            + ".forEach(function(e){e.style.outline='3px solid #e11d48';e.style.outlineOffset='2px';});");
+            return ScreenshotUtils.fullPageBase64(driver);
+        } catch (RuntimeException e) {
+            logger.info("Could not capture failure evidence: {}", e.getMessage());
+            return null;
+        }
+    }
+
+    /**
+     * Opens the "See Debt Investments" modal, scrolls to the row whose text contains {@code rowText}, outlines it in
+     * red and returns a screenshot of the modal (base64); then closes the modal. Best effort: never throws.
+     */
+    public String debtRowEvidence(String rowText) {
+        try {
+            List<WebElement> link = driver.findElements(SEE_DEBT_INVESTMENTS_LINK);
+            if (link.isEmpty()) {
+                return null;
+            }
+            // the anchor can be hidden/off-screen ("element not interactable"): open the Bootstrap modal via a JS click
+            ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block:'center'});arguments[0].click();", link.get(0));
+            wait.waitUntil(d -> d.findElements(DEBT_INVESTMENTS_MODAL_ROWS).size() > 1 ? Boolean.TRUE : null, 30, 1,
+                    "debt investments rows did not load");
+            ((JavascriptExecutor) driver).executeScript(
+                    "var t=arguments[0];var rows=document.querySelectorAll('#investment-modal-debt-investments table tbody tr');"
+                            + "for(var i=0;i<rows.length;i++){if(rows[i].textContent.replace(/\\s+/g,' ').indexOf(t)>=0){"
+                            + "rows[i].scrollIntoView({block:'center'});rows[i].style.outline='3px solid #e11d48';"
+                            + "rows[i].style.backgroundColor='#fee2e2';return true;}}return false;", rowText);
+            String shot = ScreenshotUtils.fullPageBase64Viewport(driver);
+            ((JavascriptExecutor) driver).executeScript(
+                    "var m=document.querySelector('#investment-modal-debt-investments');"
+                            + "if(m){var b=m.querySelector('[data-dismiss=\"modal\"],button.close');if(b){b.click();}}");
+            return shot;
+        } catch (RuntimeException e) {
+            logger.info("Could not capture debt-row evidence: {}", e.getMessage());
+            return null;
+        }
     }
 
     // =============================================================================================================

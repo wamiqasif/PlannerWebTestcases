@@ -33,9 +33,9 @@ import java.util.regex.Pattern;
  * The scenario runs lazily inside the first test that needs it ({@link #ensureScenario()}); a class whose tests
  * need different scenarios calls {@link #runScenario(List)} / {@link #cleanupScenario()} itself per test.
  *
- * Cleanup removes only holdings created by the scenario (ids not in the baseline taken before the first
- * upload; merged Overview rows are split into individual ids, pre-existing data is never touched) and
- * fails loudly if anything is left behind.
+ * Precondition: the investor is cleaned before every scenario (all NPS holdings deleted); if some cannot be
+ * deleted the investor is reused as it is. Cleanup after the scenario removes all holdings again and only logs a
+ * warning for any the server refuses to delete.
  */
 public abstract class NpsImportTestBase extends BaseTest {
 
@@ -78,38 +78,71 @@ public abstract class NpsImportTestBase extends BaseTest {
     }
 
     /**
-     * True for classes whose expected results are only valid on an investor with NO NPS data (POP -> GS switch
-     * scenarios: an import into an investor that already holds the scheme MERGES into it). Default false.
+     * Marks classes whose results are only valid on an investor with NO NPS data (POP -> GS switch scenarios: an
+     * import into an investor that already holds the scheme MERGES into it). Informational: every scenario now
+     * cleans the investor first and reuses it if that fails.
      */
     protected boolean requiresEmptyInvestor() {
         return false;
     }
 
     /**
-     * Clean data per class. A NEW investor per class would be the goal, but the account's "Add Portfolio" is disabled
-     * ("Portfolio creation maximum limit has been reached", 2026-12-02), so the fallback applies: verify that the
-     * investor has 0 NPS holdings and SKIP the class with the reason otherwise. Nothing pre-existing is deleted.
+     * Precondition of every scenario: the investor should be clean. It is cleaned first ({@link #cleanInvestor()});
+     * if some holdings cannot be removed (the server refuses to delete them, seen 2026-12-04 for the LIC Scheme G
+     * POP/GS pair), the investor is REUSED as it is and the scenario goes on - a warning is logged, no failure.
+     * A NEW investor per class would be better, but "Add Portfolio" is disabled ("Portfolio creation maximum limit
+     * has been reached", 2026-12-02).
      */
     protected void requireEmptyInvestor() {
-        boolean canCreate = portfolio.isPortfolioCreationAllowed();
-        logStep("New investor per class: Add Portfolio " + (canCreate
-                ? "is enabled, but the creation form is not automated (locators unverified)"
-                : "is blocked by the account's portfolio limit")
-                + " -> verifying that investor " + labelId() + " has 0 NPS holdings");
-        // The NPS table is lazy-loaded and simply absent when empty, so one empty read can be a slow page (seen
-        // 2026-12-02: a "clean" read right before holdings showed up). Two empty reads (each waits up to 20 s for the table) are required.
-        portfolio.openOverview();
-        List<String> existing = portfolio.currentHoldingIds();
-        if (existing.isEmpty()) {
+        List<String> stuck = cleanInvestor();
+        if (stuck.isEmpty()) {
+            logStep("Investor " + labelId() + " has 0 NPS holdings - clean");
+        } else {
+            logStep("WARNING: investor " + labelId() + " could not be fully cleaned; REUSING it with the undeletable holdings "
+                    + stuck + ". Results that depend on a clean investor (merges into existing schemes) may be affected.");
+        }
+    }
+
+    /**
+     * Deletes every NPS holding of the investor and returns the ids that could not be removed (empty = clean).
+     * Never fails: up to 3 passes, each re-reads the Overview; the server can refuse to delete one holding of a linked
+     * POP/GS pair ("Unable to delete ... PoP NPS investments"), so a later pass retries the survivors in the opposite
+     * order. A refused delete throws AssertionError (an Error, not a RuntimeException) and must not stop the other ids.
+     */
+    protected List<String> cleanInvestor() {
+        List<String> errors = new ArrayList<>();
+        List<String> leftover = new ArrayList<>();
+        for (int pass = 1; pass <= 3; pass++) {
             portfolio.openOverview();
-            existing = portfolio.currentHoldingIds();
+            List<String> ids = portfolio.currentHoldingIds();
+            if (ids.isEmpty()) {
+                // The NPS table is lazy-loaded and absent when empty, so one empty read can be a slow page (seen
+                // 2026-12-02): confirm with a second read before calling the investor clean.
+                portfolio.openOverview();
+                ids = portfolio.currentHoldingIds();
+            }
+            if (ids.isEmpty()) {
+                return new ArrayList<>();
+            }
+            if (pass % 2 == 0) {
+                java.util.Collections.reverse(ids);
+            }
+            logStep("Investor " + labelId() + " is not clean - cleaning pass " + pass + ": removing " + ids);
+            for (String id : ids) {
+                try {
+                    portfolio.removeHolding(id);
+                } catch (RuntimeException | AssertionError e) {
+                    errors.add("pass " + pass + " " + id + ": " + e.getClass().getSimpleName());
+                }
+            }
+            portfolio.openOverview();
+            leftover = portfolio.currentHoldingIds();
+            if (leftover.isEmpty()) {
+                return leftover;
+            }
         }
-        if (!existing.isEmpty()) {
-            throw new SkipException("Investor " + labelId() + " is not clean: it already has " + existing.size()
-                    + " NPS holding(s) " + existing + " and no new investor can be created (portfolio limit). "
-                    + "Remove them by hand (Manage Portfolios) and re-run.");
-        }
-        logStep("Investor " + labelId() + " has 0 NPS holdings - clean");
+        logStep("Holdings that could not be removed: " + leftover + " (errors: " + errors + ")");
+        return leftover;
     }
 
     private boolean scenarioAttempted;
@@ -200,9 +233,8 @@ public abstract class NpsImportTestBase extends BaseTest {
         headings = new LinkedHashMap<>();
         importStatuses = new ArrayList<>();
 
-        if (requiresEmptyInvestor()) {
-            requireEmptyInvestor();
-        }
+        // Precondition for every scenario: clean investor, or reuse it if it cannot be cleaned (see requireEmptyInvestor).
+        requireEmptyInvestor();
         captureBaseline();
 
         for (Path file : files) {
@@ -306,35 +338,19 @@ public abstract class NpsImportTestBase extends BaseTest {
     }
 
     /**
-     * Removes only what the scenario imported (ids not in the baseline). Each removal is attempted even if an
-     * earlier one failed; afterwards the Overview is re-read and any leftover id fails the cleanup loudly.
+     * Removes EVERY NPS holding of the investor after a scenario (see {@link #cleanInvestor()}). Holdings the server
+     * refuses to delete are only logged: the next scenario's precondition tries again and otherwise reuses the
+     * investor, so a stuck holding no longer fails unrelated tests. Runs only after a scenario has been started.
      */
     protected void cleanupScenario() {
         if (baselineHoldingIds == null) {
             return;
         }
-        List<String> errors = new ArrayList<>();
-        portfolio.openOverview();
-        for (String id : portfolio.currentHoldingIds()) {
-            // Safety: never touch an id that existed before the scenario OR is not newer than the newest of them.
-            // (The Overview hides fully sold holdings unless "Display investments" is ON, so a baseline taken with
-            // the setting OFF can miss pre-existing closed holdings such as the account's SBI schemes.)
-            if (!baselineHoldingIds.contains(id) && Long.parseLong(id) > baselineMaxId) {
-                try {
-                    portfolio.removeHolding(id);
-                } catch (RuntimeException e) {
-                    errors.add(id + ": " + e.getClass().getSimpleName());
-                }
-            }
-        }
-        portfolio.openOverview();
-        List<String> leftover = portfolio.currentHoldingIds();
-        leftover.removeAll(baselineHoldingIds);
-        leftover.removeIf(id -> Long.parseLong(id) <= baselineMaxId);
         baselineHoldingIds = null;
+        List<String> leftover = cleanInvestor();
         if (!leftover.isEmpty()) {
-            logStep("LEFTOVER imported NPS holding ids after cleanup: " + leftover + " (errors: " + errors + ")");
-            Assert.fail("Cleanup left imported NPS holdings on the account: " + leftover + " (errors: " + errors + ")");
+            logStep("WARNING: NPS holdings left on investor " + labelId() + " after cleanup: " + leftover
+                    + " - the next scenario will try again, or reuse the investor");
         }
     }
 

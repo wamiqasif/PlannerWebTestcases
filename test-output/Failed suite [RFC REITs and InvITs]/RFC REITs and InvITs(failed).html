@@ -1,0 +1,1458 @@
+<html>
+<head>
+<title>TestNG:  RFC REITs and InvITs(failed)</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>RFC REITs and InvITs(failed)</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>67/13/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Dec 03 18:19:35 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>588 seconds (588960 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit()'><b>tc030_seeDebtInvestmentsHasNoReit</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-030 | R12 | PRODUCT FINDING: 'See Debt Investments' list must not include REIT/InvIT instruments</td>
+<td><div><pre>java.lang.AssertionError: &apos;See Debt Investments&apos; lists a REIT/InvIT instrument: [Knowledge Realty Trust, Real Estate Investment Trusts, AAA, 704, 0.34] expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.vro.rfc.base.Verify.lambda$assertFalse$2(Verify.java:31)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertFalse(Verify.java:31)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit(REITSInvitsTest.java:509)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1294609708", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1294609708'><pre>java.lang.AssertionError: &apos;See Debt Investments&apos; lists a REIT/InvIT instrument: [Knowledge Realty Trust, Real Estate Investment Trusts, AAA, 704, 0.34] expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.vro.rfc.base.Verify.lambda$assertFalse$2(Verify.java:31)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertFalse(Verify.java:31)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit(REITSInvitsTest.java:509)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 686</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 686 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1811283037", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1811283037'><pre>java.lang.AssertionError: Hybrid fund 686 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 3906</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 3906 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1195987491", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1195987491'><pre>java.lang.AssertionError: Hybrid fund 3906 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 16453</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 16453 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace382000207", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace382000207'><pre>java.lang.AssertionError: Hybrid fund 16453 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 17136</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 17136 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1157283415", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1157283415'><pre>java.lang.AssertionError: Hybrid fund 17136 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable()'><b>tc010_mahindraFofShowsReitTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-010 | R3 | PRODUCT FINDING: Mahindra Manulife Asia Pacific REITs FoF has 99 % REIT but no 'Top REITs & InvITs Holdings' table</td>
+<td><div><pre>java.lang.AssertionError: Mahindra FoF (REIT 99.46 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable(REITSInvitsTest.java:280)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace819869420", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace819869420'><pre>java.lang.AssertionError: Mahindra FoF (REIT 99.46 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsReitTable(REITSInvitsTest.java:280)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable()'><b>tc009_motilalIndexShowsReitTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-009 | R3 | PRODUCT FINDING: Motilal Oswal Nifty REITs & Realty Index has 60 % REIT but no 'Top REITs & InvITs Holdings' table</td>
+<td><div><pre>java.lang.AssertionError: Motilal index (REIT 60.15 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable(REITSInvitsTest.java:273)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace673430832", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace673430832'><pre>java.lang.AssertionError: Motilal index (REIT 60.15 %) must show the REIT table, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable(REITSInvitsTest.java:273)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 31784</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 31784 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace729762027", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace729762027'><pre>java.lang.AssertionError: Hybrid fund 31784 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46321</td>
+<td><div><pre>java.lang.AssertionError: Fund 46321 REIT exposure 60.15 % layout(equity/hybrid=true) -&gt; REIT table expected=true, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule(REITSInvitsTest.java:304)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1900198933", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1900198933'><pre>java.lang.AssertionError: Fund 46321 REIT exposure 60.15 % layout(equity/hybrid=true) -&gt; REIT table expected=true, tables=[company-holding_table] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule(REITSInvitsTest.java:304)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 2668</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 2668 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace996957972", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace996957972'><pre>java.lang.AssertionError: Hybrid fund 2668 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 16055</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 16055 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1566245378", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1566245378'><pre>java.lang.AssertionError: Hybrid fund 16055 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 17359</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 17359 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace159359298", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace159359298'><pre>java.lang.AssertionError: Hybrid fund 17359 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | PRODUCT FINDING: Hybrid Equity Concentration structure is identical to the Equity pages (labels 'Top 10 Stocks', not 'Top 10 Holdings')<br>Parameters: 2882</td>
+<td><div><pre>java.lang.AssertionError: Hybrid fund 2882 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2111401863", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2111401863'><pre>java.lang.AssertionError: Hybrid fund 2882 Equity Concentration labels vs equity page labels expected [[No. of Stocks, Top 10 Stocks, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]] but found [[No. of Stocks, Top 10 Holdings, Top 5 Stocks, Top 3 Sectors, Portfolio P/B Ratio, Portfolio P/E Ratio]]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at com.vro.rfc.base.Verify.lambda$assertEquals$3(Verify.java:35)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertEquals(Verify.java:35)
+	at com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages(REITSInvitsTest.java:617)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc039_advisorWebBothSurfaces()'><b>tc039_advisorWebBothSurfaces</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-039 | R17 | Advisor web (advisorqa2): fund page and tracker both reflect the change (smoke across both surfaces)</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc024_reitTableHasTrendSelectorAndDate()'><b>tc024_reitTableHasTrendSelectorAndDate</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-024 | R8 | REIT table has the same extras as the equity table: 'Holding Trend' month selector and 'As on' date<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 686</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc024_reitTableHasTrendSelectorAndDate()'><b>tc024_reitTableHasTrendSelectorAndDate</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-024 | R8 | REIT table has the same extras as the equity table: 'Holding Trend' month selector and 'As on' date<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc016_equityPageOrder()'><b>tc016_equityPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-016 | R4 | Equity fund page order: Top (Equity) Holdings first, then Top REITs & InvITs Holdings, nothing else<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 27</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 16782</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc024_reitTableHasTrendSelectorAndDate()'><b>tc024_reitTableHasTrendSelectorAndDate</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-024 | R8 | REIT table has the same extras as the equity table: 'Holding Trend' month selector and 'As on' date<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc022_reitTableSameColumnsAsEquity()'><b>tc022_reitTableSameColumnsAsEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-022 | R8 | REIT table has the same columns as the Top Equity Holdings table<br>Parameters: 46142</td>
+<td></td>
+<td>6</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc023_reitTableRowsWellFormed()'><b>tc023_reitTableRowsWellFormed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-023 | R8 | REIT table rows: named, numeric % Assets > 0, sorted high to low<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc029_reitOnlyPortfolioHasNoDebtCards()'><b>tc029_reitOnlyPortfolioHasNoDebtCards</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-029 | R11,R13 | A portfolio with only REITs/InvITs has no Debt Credit Rating card and no Asset Allocation card</td>
+<td></td>
+<td>22</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc019_hybridPageOrder()'><b>tc019_hybridPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-019 | R6 | Hybrid fund page order: Top Equity Holdings, then Top Debt Holdings; no REIT table below 20 %</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 40105</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 19701</td>
+<td></td>
+<td>11</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc032_noReitCardInAnalysis()'><b>tc032_noReitCardInAnalysis</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-032 | R13 | Analysis tab has no REITs & InvITs card and the Asset Allocation card does not mention them<br>Parameters: 89660287</td>
+<td></td>
+<td>6</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 3906</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc022_reitTableSameColumnsAsEquity()'><b>tc022_reitTableSameColumnsAsEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-022 | R8 | REIT table has the same columns as the Top Equity Holdings table<br>Parameters: 46305</td>
+<td></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc027_mfClassifiedByPrimaryCategory()'><b>tc027_mfClassifiedByPrimaryCategory</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-027 | R10 | MF holdings are classed by the fund's primary category: equity-category REIT index funds are not in the Analysis 'Fixed Income Investments' list</td>
+<td></td>
+<td>5</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 16453</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc032_noReitCardInAnalysis()'><b>tc032_noReitCardInAnalysis</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-032 | R13 | Analysis tab has no REITs & InvITs card and the Asset Allocation card does not mention them<br>Parameters: 89660280</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 2882</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 27</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc025_noReitInTopDebtHoldings()'><b>tc025_noReitInTopDebtHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-025 | R9 | REIT/InvIT securities are not listed in 'Top Debt Holdings' of debt and hybrid funds</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 44122</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 16055</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc032_noReitCardInAnalysis()'><b>tc032_noReitCardInAnalysis</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-032 | R13 | Analysis tab has no REITs & InvITs card and the Asset Allocation card does not mention them<br>Parameters: 89660731</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc038_equityPagesKeepSingleConcentration()'><b>tc038_equityPagesKeepSingleConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-038 | R16 | Equity pages show a single 'Concentration' block with the equity metrics only (unchanged)</td>
+<td></td>
+<td>14</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc021_commodityPageUnchanged()'><b>tc021_commodityPageUnchanged</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-021 | R7 | Commodity (gold) fund page: no REIT table, one holdings table, unchanged</td>
+<td></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc023_reitTableRowsWellFormed()'><b>tc023_reitTableRowsWellFormed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-023 | R8 | REIT table rows: named, numeric % Assets > 0, sorted high to low<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc028_debtCreditRatingBuckets()'><b>tc028_debtCreditRatingBuckets</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-028 | R11 | Debt Credit Rating only has the standard rating buckets - no REIT/InvIT bucket</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc016_equityPageOrder()'><b>tc016_equityPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-016 | R4 | Equity fund page order: Top (Equity) Holdings first, then Top REITs & InvITs Holdings, nothing else<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 17136</td>
+<td></td>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 31784</td>
+<td></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc023_reitTableRowsWellFormed()'><b>tc023_reitTableRowsWellFormed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-023 | R8 | REIT table rows: named, numeric % Assets > 0, sorted high to low<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc022_reitTableSameColumnsAsEquity()'><b>tc022_reitTableSameColumnsAsEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-022 | R8 | REIT table has the same columns as the Top Equity Holdings table<br>Parameters: 46152</td>
+<td></td>
+<td>7</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 17359</td>
+<td></td>
+<td>9</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 16782</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 2668</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc026_noReitInTopEquityHoldings()'><b>tc026_noReitInTopEquityHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-026 | R9 | REIT/InvIT securities are not listed in 'Top (Equity) Holdings'; REIT table has no equity shares</td>
+<td></td>
+<td>14</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 44122</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc016_equityPageOrder()'><b>tc016_equityPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-016 | R4 | Equity fund page order: Top (Equity) Holdings first, then Top REITs & InvITs Holdings, nothing else<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc031_reitOnlyPortfolioNoDebtInvestmentsLink()'><b>tc031_reitOnlyPortfolioNoDebtInvestmentsLink</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-031 | R12 | REIT-only portfolio: no 'See Debt Investments' link at all</td>
+<td></td>
+<td>3</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc017_debtPageUnchanged()'><b>tc017_debtPageUnchanged</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-017 | R5 | Debt fund page: only 'Top Debt Holdings', no REIT table (REIT < 20 % funds)</td>
+<td></td>
+<td>28</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@700fb871</td></tr>
+</table><p>
+</body>
+</html>

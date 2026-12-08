@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Failed suite [RFC REITs and InvITs]]]" guice-stage="DEVELOPMENT" verbose="2">
+  <listeners>
+    <listener class-name="com.vro.rfc.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="RFC REITs and InvITs(failed)(failed)(failed)" verbose="2">
+    <classes>
+      <class name="com.vro.rfc.tests.rfc.REITSInvitsTest">
+        <methods>
+          <include name="tc030_seeDebtInvestmentsHasNoReit"/>
+          <include name="suiteTearDown"/>
+          <include name="tc036_hybridEquityConcentrationSameAsEquityPages" invocation-numbers="0 1 2 3 4 5 6 7 8"/>
+          <include name="tc011_thresholdRule" invocation-numbers="3"/>
+          <include name="suiteSetup"/>
+          <include name="tc009_motilalIndexShowsReitTable"/>
+          <include name="tc010_mahindraFofShowsReitTable"/>
+          <include name="restoreRememberedInvestor"/>
+          <include name="initPage"/>
+          <include name="recoverToDashboard"/>
+        </methods>
+      </class> <!-- com.vro.rfc.tests.rfc.REITSInvitsTest -->
+    </classes>
+  </test> <!-- RFC REITs and InvITs(failed)(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Failed suite [RFC REITs and InvITs]]] -->

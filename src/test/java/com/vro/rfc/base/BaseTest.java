@@ -6,7 +6,9 @@ import com.vro.rfc.listeners.TestListener;
 import com.vro.rfc.pages.DashboardPage;
 import com.vro.rfc.pages.LoginPage;
 import com.vro.rfc.utils.WaitUtils;
+import org.openqa.selenium.NoSuchSessionException;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.remote.UnreachableBrowserException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.testng.annotations.AfterSuite;
@@ -32,18 +34,27 @@ public class BaseTest {
     protected static WebDriver driver;
     protected DashboardPage dashboardPage;
 
+    /** A dead browser is replaced at most this many times per suite run, so a systemic problem cannot loop forever. */
+    private static final int MAX_BROWSER_RESTARTS = 3;
+    private static int browserRestarts;
+
     @BeforeSuite(alwaysRun = true)
     public void suiteSetup() {
         DriverManager.initializeDriver();
         driver = DriverManager.getDriver();
 
-        driver.get(ConfigReader.getBaseUrl());
-
-        new LoginPage(driver).login();
-
         dashboardPage = new DashboardPage(driver);
-        dashboardPage.waitUntilLoaded();
-        logger.info("LOGIN STATUS: SUCCESS");
+        try {
+            driver.get(ConfigReader.getBaseUrl());
+            new LoginPage(driver).login();
+            dashboardPage.waitUntilLoaded();
+            logger.info("LOGIN STATUS: SUCCESS");
+        } catch (org.openqa.selenium.WebDriverException e) {
+            // QA sometimes hangs or shows no authenticated nav after login. Do not fail the whole suite (that SKIPs
+            // every test): recoverToDashboard() re-checks the session before each test and re-logs in if needed.
+            logger.warn("Login/dashboard not confirmed in suite setup ({}) - ignoring, per-test recovery will handle the session",
+                    e.getClass().getSimpleName());
+        }
 
         logger.info("Suite setup complete: browser launched once, logged in once, dashboard ready");
     }
@@ -62,6 +73,29 @@ public class BaseTest {
      */
     @BeforeMethod(alwaysRun = true)
     public void recoverToDashboard() {
+        if (!requiresAuthenticatedSession()) {
+            // Public-page RFCs (e.g. MFI landing page) do not need the dashboard; only keep the browser alive.
+            if (!isBrowserAlive()) {
+                restartBrowserAndLogin();
+            }
+            return;
+        }
+        if (!isBrowserAlive()) {
+            restartBrowserAndLogin();
+            return;
+        }
+        try {
+            recoverOnCurrentBrowser();
+        } catch (org.openqa.selenium.WebDriverException e) {
+            if (!isHungRenderer(e)) {
+                throw e;
+            }
+            logger.error("The browser renderer is hung ({}), a fresh browser will be started", e.getClass().getSimpleName());
+            restartBrowserAndLogin();
+        }
+    }
+
+    private void recoverOnCurrentBrowser() {
         dashboardPage = new DashboardPage(driver);
 
         if (!dashboardPage.isLoaded()) {
@@ -74,6 +108,61 @@ public class BaseTest {
         if (!driver.getCurrentUrl().equals(ConfigReader.getBaseUrl())) {
             openBaseUrlAndEnsureDashboard();
         }
+    }
+
+    /** Override with false in a test class that only visits public pages: skips the per-test dashboard recovery. */
+    protected boolean requiresAuthenticatedSession() {
+        return true;
+    }
+
+    /** ChromeDriver reports a stuck renderer as "Timed out receiving message from renderer"; the page can never recover. */
+    private static boolean isHungRenderer(Throwable e) {
+        String message = e.getMessage();
+        return message != null && message.contains("Timed out receiving message from renderer");
+    }
+
+    /** True while chromedriver can still talk to the browser. A crashed Chrome throws UnreachableBrowserException. */
+    private static boolean isBrowserAlive() {
+        try {
+            driver.getWindowHandle();
+            return true;
+        } catch (UnreachableBrowserException | NoSuchSessionException e) {
+            logger.error("Browser is dead ({}), a fresh one will be started", e.getClass().getSimpleName());
+            return false;
+        } catch (RuntimeException e) {
+            // e.g. a slow renderer: the browser still answers, so it is not a crash
+            return true;
+        }
+    }
+
+    /**
+     * Crash recovery (the only place besides suiteSetup that starts a browser): when Chrome died, TestNG would
+     * otherwise fail this @BeforeMethod for every remaining test and SKIP them all (114 skips on 2026-12-08).
+     * Starts a new browser, logs in once and rebuilds the page objects of the running test class through
+     * {@link #onBrowserRestarted()}. At most {@link #MAX_BROWSER_RESTARTS} restarts per suite run.
+     */
+    private void restartBrowserAndLogin() {
+        if (browserRestarts >= MAX_BROWSER_RESTARTS) {
+            throw new IllegalStateException("The browser died again after " + MAX_BROWSER_RESTARTS
+                    + " restarts - giving up so the run does not loop (check Chrome / memory / QA connectivity)");
+        }
+        browserRestarts++;
+        logger.warn("Restarting the browser (restart {} of {})", browserRestarts, MAX_BROWSER_RESTARTS);
+        DriverManager.restartDriver();
+        driver = DriverManager.getDriver();
+        driver.get(ConfigReader.getBaseUrl());
+        new LoginPage(driver).login();
+        dashboardPage = new DashboardPage(driver);
+        dashboardPage.waitUntilLoaded(60);
+        onBrowserRestarted();
+        logger.info("Browser restarted and logged in again");
+    }
+
+    /**
+     * Hook for test classes that built page objects in @BeforeClass: they still hold the dead driver, so override this
+     * and re-create them from the inherited {@code driver}. Default: nothing to do.
+     */
+    protected void onBrowserRestarted() {
     }
 
     /**
