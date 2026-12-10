@@ -3,3 +3,6 @@
 sif.base.url=https://qa.valueresearch.in
 sif.funds=apex-hybrid-long-short-fund-direct-plan-5000124
 sif.reit.funds=
+
+# Login/Sign-up screen checks: a mobile number that belongs to the tester (a real SMS/WhatsApp message is sent to it). Empty = mobile cases SKIP.
+login.test.mobile=

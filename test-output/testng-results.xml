@@ -1,324 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="2" failed="6" skipped="0">
+<testng-results ignored="0" total="10" passed="8" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-10T11:29:46 IST" name="Failed suite [InvestorHangout Full Suite]" finished-at="2026-12-10T11:33:01 IST" duration-ms="194254">
+  <suite started-at="2026-12-10T19:16:45 IST" name="Default suite" finished-at="2026-12-10T19:18:03 IST" duration-ms="77827">
     <groups>
     </groups>
-    <test started-at="2026-12-10T11:29:46 IST" name="Investor Hangout - all(failed)" finished-at="2026-12-10T11:33:01 IST" duration-ms="194254">
-      <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
-        <test-method is-config="true" signature="suiteSetup()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:29:26 IST" name="suiteSetup" finished-at="2026-12-10T11:29:46 IST" duration-ms="20307" status="PASS">
+    <test started-at="2026-12-10T19:16:45 IST" name="Default test" finished-at="2026-12-10T19:18:03 IST" duration-ms="77827">
+      <class name="com.vro.rfc.tests.rfc.LoginCombinationsTest">
+        <test-method is-config="true" signature="suiteSetup()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:33 IST" name="suiteSetup" finished-at="2026-12-10T19:16:45 IST" duration-ms="11676" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- suiteSetup -->
-        <test-method is-config="true" signature="initPage()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:29:46 IST" name="initPage" finished-at="2026-12-10T11:29:47 IST" duration-ms="97" status="PASS">
+        <test-method is-config="true" signature="initLoginSheet()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:45 IST" name="initLoginSheet" finished-at="2026-12-10T19:16:45 IST" duration-ms="553" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- initPage -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:29:47 IST" name="recoverToDashboard" finished-at="2026-12-10T11:30:20 IST" duration-ms="33464" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tcC02_reserveSpotButtonPresent()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:30:20 IST" name="tcC02_reserveSpotButtonPresent" description="TC-IH-C02 | Tracking: &#039;Reserve Spot&#039; button is present for GTM lead event" finished-at="2026-12-10T11:30:23 IST" duration-ms="3240" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tcC02_reserveSpotButtonPresent -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:30:23 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:30:30 IST" duration-ms="6511" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:30:30 IST" name="recoverToDashboard" finished-at="2026-12-10T11:30:36 IST" duration-ms="6292" status="PASS">
+        </test-method> <!-- initLoginSheet -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:45 IST" name="recoverToDashboard" finished-at="2026-12-10T19:16:45 IST" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tc205_emailInputPresent()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:30:36 IST" name="tc205_emailInputPresent" description="TC-IH-205 | Register Widget: email input field is present" finished-at="2026-12-10T11:30:54 IST" duration-ms="17823" status="FAIL">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()='Or register with your email'] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.27.0', revision: 'd6e718d134'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-48-generic', java.version: '17.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43317}, goog:processID: 38267, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43317/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 597776c0a79d5de256b68989f702d81a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()='Or register with your email'] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.27.0', revision: 'd6e718d134'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-48-generic', java.version: '17.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43317}, goog:processID: 38267, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43317/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 597776c0a79d5de256b68989f702d81a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-at com.vro.rfc.utils.WaitUtils.waitForClickable(WaitUtils.java:45)
-at com.vro.rfc.pages.InvestorHangoutPage.revealEmailForm(InvestorHangoutPage.java:368)
-at com.vro.rfc.pages.InvestorHangoutPage.isEmailInputPresent(InvestorHangoutPage.java:374)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc205_emailInputPresent(InvestorHangoutTest.java:457)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        <test-method signature="setupUserAgent()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:45 IST" name="setupUserAgent" description="SETUP remember the browser&#039;s normal user agent" finished-at="2026-12-10T19:16:47 IST" duration-ms="2170" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tc205_emailInputPresent -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:30:54 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:31:01 IST" duration-ms="6513" status="PASS">
+        </test-method> <!-- setupUserAgent -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:47 IST" name="restoreBrowser" finished-at="2026-12-10T19:16:47 IST" duration-ms="18" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:01 IST" name="recoverToDashboard" finished-at="2026-12-10T11:31:09 IST" duration-ms="7866" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:47 IST" name="recoverToDashboard" finished-at="2026-12-10T19:16:47 IST" duration-ms="4" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tc211_resendOtpDeliversWorkingCode()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:09 IST" name="tc211_resendOtpDeliversWorkingCode" description="TC-IH-211 | Register Widget: Resend code re-issues the same OTP, which still works" finished-at="2026-12-10T11:31:17 IST" duration-ms="7974" status="FAIL">
-          <exception class="com.google.api.client.auth.oauth2.TokenResponseException">
-            <message>
-              <![CDATA[400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[com.google.api.client.auth.oauth2.TokenResponseException: 400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}
-at com.google.api.client.auth.oauth2.TokenResponseException.from(TokenResponseException.java:103)
-at com.google.api.client.auth.oauth2.TokenRequest.executeUnparsed(TokenRequest.java:308)
-at com.google.api.client.auth.oauth2.TokenRequest.execute(TokenRequest.java:324)
-at com.google.api.client.auth.oauth2.Credential.executeRefreshToken(Credential.java:547)
-at com.google.api.client.auth.oauth2.Credential.refreshToken(Credential.java:470)
-at com.google.api.client.auth.oauth2.Credential.intercept(Credential.java:201)
-at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:880)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:565)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:506)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:616)
-at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:98)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc211_resendOtpDeliversWorkingCode(InvestorHangoutTest.java:559)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- com.google.api.client.auth.oauth2.TokenResponseException -->
+        <test-method signature="cb01_lastUsedGoogle()[pri:1, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:47 IST" name="cb01_lastUsedGoogle" description="CB-01 Prototype switch &#039;Last time you used Google&#039; (QA: cookie llm=google): &#039;Last time you used Google&#039; above &#039;Continue with Google&#039;" finished-at="2026-12-10T19:16:57 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="9112" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tc211_resendOtpDeliversWorkingCode -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:17 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:31:23 IST" duration-ms="6270" status="PASS">
+        </test-method> <!-- cb01_lastUsedGoogle -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:57 IST" name="restoreBrowser" finished-at="2026-12-10T19:16:57 IST" duration-ms="14" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:23 IST" name="recoverToDashboard" finished-at="2026-12-10T11:31:29 IST" duration-ms="5543" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:57 IST" name="recoverToDashboard" finished-at="2026-12-10T19:16:57 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tc103_credibilityMetaLinePresent()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:29 IST" name="tc103_credibilityMetaLinePresent" description="TC-IH-103 | Hero: credibility meta line &#039;450+ episodes&#039; is present" finished-at="2026-12-10T11:31:45 IST" duration-ms="16526" status="FAIL">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //main//span[not(*) and contains(normalize-space(),'episodes')] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.27.0', revision: 'd6e718d134'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-48-generic', java.version: '17.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43317}, goog:processID: 38267, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43317/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 597776c0a79d5de256b68989f702d81a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //main//span[not(*) and contains(normalize-space(),'episodes')] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.27.0', revision: 'd6e718d134'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-48-generic', java.version: '17.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43317}, goog:processID: 38267, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43317/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 597776c0a79d5de256b68989f702d81a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:37)
-at com.vro.rfc.pages.InvestorHangoutPage.getCredibilityMetaLineText(InvestorHangoutPage.java:323)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc103_credibilityMetaLinePresent(InvestorHangoutTest.java:277)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        <test-method signature="cb02_lastUsedApple()[pri:2, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:16:57 IST" name="cb02_lastUsedApple" description="CB-02 Apple variant (QA: llm=apple): &#039;Last time you used Apple&#039;" finished-at="2026-12-10T19:17:06 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="9024" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tc103_credibilityMetaLinePresent -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:45 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:31:51 IST" duration-ms="5573" status="PASS">
+        </test-method> <!-- cb02_lastUsedApple -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:06 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:06 IST" duration-ms="14" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:51 IST" name="recoverToDashboard" finished-at="2026-12-10T11:31:57 IST" duration-ms="5851" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:06 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:06 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tc207_otpModalHasDigitInputs()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:31:57 IST" name="tc207_otpModalHasDigitInputs" description="TC-IH-207 | Register Widget: OTP step has one OTP input + Submit, and the emailed OTP verifies" finished-at="2026-12-10T11:32:03 IST" duration-ms="5983" status="FAIL">
-          <exception class="com.google.api.client.auth.oauth2.TokenResponseException">
-            <message>
-              <![CDATA[400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[com.google.api.client.auth.oauth2.TokenResponseException: 400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}
-at com.google.api.client.auth.oauth2.TokenResponseException.from(TokenResponseException.java:103)
-at com.google.api.client.auth.oauth2.TokenRequest.executeUnparsed(TokenRequest.java:308)
-at com.google.api.client.auth.oauth2.TokenRequest.execute(TokenRequest.java:324)
-at com.google.api.client.auth.oauth2.Credential.executeRefreshToken(Credential.java:547)
-at com.google.api.client.auth.oauth2.Credential.refreshToken(Credential.java:470)
-at com.google.api.client.auth.oauth2.Credential.intercept(Credential.java:201)
-at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:880)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:565)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:506)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:616)
-at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:98)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.readAndSubmitOtp(InvestorHangoutTest.java:127)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs(InvestorHangoutTest.java:502)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- com.google.api.client.auth.oauth2.TokenResponseException -->
+        <test-method signature="cb03_lastUsedEmail()[pri:3, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:06 IST" name="cb03_lastUsedEmail" description="CB-03 E-mail variant (QA: llm=email): &#039;Last time you used email&#039; next to the e-mail field (not in the prototype: QA-only behaviour)" finished-at="2026-12-10T19:17:16 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="10403" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tc207_otpModalHasDigitInputs -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:03 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:32:11 IST" duration-ms="7439" status="PASS">
+        </test-method> <!-- cb03_lastUsedEmail -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:16 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:16 IST" duration-ms="18" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:11 IST" name="recoverToDashboard" finished-at="2026-12-10T11:32:17 IST" duration-ms="6221" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:16 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:16 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tcB03_canonicalUrlTagCorrect()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:17 IST" name="tcB03_canonicalUrlTagCorrect" description="TC-IH-B03 | SEO: canonical URL tag is present and points to the production URL" finished-at="2026-12-10T11:32:19 IST" duration-ms="2187" status="FAIL">
+        <test-method signature="cb04_noLastUsed()[pri:4, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:16 IST" name="cb04_noLastUsed" description="CB-04 No llm cookie: no &#039;Last time you used&#039; hint anywhere (prototype switch off)" finished-at="2026-12-10T19:17:24 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="7484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cb04_noLastUsed -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:24 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:24 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:24 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:24 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recoverToDashboard -->
+        <test-method signature="cb05_inAppInstagram()[pri:5, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:24 IST" name="cb05_inAppInstagram" description="CB-05 Prototype switch &#039;In-app browser&#039; (Instagram user agent): banner &#039;Google and Apple sign-in do not work inside this app&#039;s browser...&#039; with the field first" finished-at="2026-12-10T19:17:31 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="7518" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[Canonical URL tag is missing or does not point to: https://qa.valueresearch.in/videos/investors-hangout/ expected [true] but found [false]]]>
+              <![CDATA[Instagram in-app browser: [banner 'Google and Apple sign-in do not work inside this app's browser. Use your email or mobile number, or open this page in Chrome or Safari.' is missing] | QA door shows: Sign in or create your free account Free account: watchlists, portfolio tracking, fund alerts and our newsletters. Continue with Google Continue with Apple or Email or mobile number Continue By continuing, you agree to our Terms and Conditions. Trouble signing in? How we handle your data expected [true] but found [false]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: Canonical URL tag is missing or does not point to: https://qa.valueresearch.in/videos/investors-hangout/ expected [true] but found [false]
+              <![CDATA[java.lang.AssertionError: Instagram in-app browser: [banner 'Google and Apple sign-in do not work inside this app's browser. Use your email or mobile number, or open this page in Chrome or Safari.' is missing] | QA door shows: Sign in or create your free account Free account: watchlists, portfolio tracking, fund alerts and our newsletters. Continue with Google Continue with Apple or Email or mobile number Continue By continuing, you agree to our Terms and Conditions. Trouble signing in? How we handle your data expected [true] but found [false]
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1578)
 at org.testng.Assert.assertTrue(Assert.java:57)
 at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
 at com.vro.rfc.base.Verify.run(Verify.java:41)
 at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB03_canonicalUrlTagCorrect(InvestorHangoutTest.java:1074)
+at com.vro.rfc.tests.rfc.LoginCombinationsTest.inApp(LoginCombinationsTest.java:132)
+at com.vro.rfc.tests.rfc.LoginCombinationsTest.cb05_inAppInstagram(LoginCombinationsTest.java:138)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -352,46 +127,30 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tcB03_canonicalUrlTagCorrect -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:19 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:32:26 IST" duration-ms="6374" status="PASS">
+        </test-method> <!-- cb05_inAppInstagram -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:31 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:31 IST" duration-ms="13" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:26 IST" name="recoverToDashboard" finished-at="2026-12-10T11:32:32 IST" duration-ms="6695" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:31 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:31 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tc206_emailSubmissionShowsOtpModal()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:32 IST" name="tc206_emailSubmissionShowsOtpModal" description="TC-IH-206 | Register Widget: entering email shows OTP modal, and the emailed OTP verifies" finished-at="2026-12-10T11:32:38 IST" duration-ms="6051" status="FAIL">
-          <exception class="com.google.api.client.auth.oauth2.TokenResponseException">
+        <test-method signature="cb06_inAppFacebook()[pri:6, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:31 IST" name="cb06_inAppFacebook" description="CB-06 In-app browser, Facebook app user agent (FBAN/FBAV): same banner" finished-at="2026-12-10T19:17:39 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="7441" status="FAIL">
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}]]>
+              <![CDATA[Facebook in-app browser: [banner 'Google and Apple sign-in do not work inside this app's browser. Use your email or mobile number, or open this page in Chrome or Safari.' is missing] | QA door shows: Sign in or create your free account Free account: watchlists, portfolio tracking, fund alerts and our newsletters. Continue with Google Continue with Apple or Email or mobile number Continue By continuing, you agree to our Terms and Conditions. Trouble signing in? How we handle your data expected [true] but found [false]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[com.google.api.client.auth.oauth2.TokenResponseException: 400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}
-at com.google.api.client.auth.oauth2.TokenResponseException.from(TokenResponseException.java:103)
-at com.google.api.client.auth.oauth2.TokenRequest.executeUnparsed(TokenRequest.java:308)
-at com.google.api.client.auth.oauth2.TokenRequest.execute(TokenRequest.java:324)
-at com.google.api.client.auth.oauth2.Credential.executeRefreshToken(Credential.java:547)
-at com.google.api.client.auth.oauth2.Credential.refreshToken(Credential.java:470)
-at com.google.api.client.auth.oauth2.Credential.intercept(Credential.java:201)
-at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:880)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:565)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:506)
-at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:616)
-at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:98)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.readAndSubmitOtp(InvestorHangoutTest.java:127)
-at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc206_emailSubmissionShowsOtpModal(InvestorHangoutTest.java:482)
+              <![CDATA[java.lang.AssertionError: Facebook in-app browser: [banner 'Google and Apple sign-in do not work inside this app's browser. Use your email or mobile number, or open this page in Chrome or Safari.' is missing] | QA door shows: Sign in or create your free account Free account: watchlists, portfolio tracking, fund alerts and our newsletters. Continue with Google Continue with Apple or Email or mobile number Continue By continuing, you agree to our Terms and Conditions. Trouble signing in? How we handle your data expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+at com.vro.rfc.base.Verify.run(Verify.java:41)
+at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+at com.vro.rfc.tests.rfc.LoginCombinationsTest.inApp(LoginCombinationsTest.java:132)
+at com.vro.rfc.tests.rfc.LoginCombinationsTest.cb06_inAppFacebook(LoginCombinationsTest.java:144)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -422,35 +181,59 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- com.google.api.client.auth.oauth2.TokenResponseException -->
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tc206_emailSubmissionShowsOtpModal -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:39 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:32:45 IST" duration-ms="6912" status="PASS">
+        </test-method> <!-- cb06_inAppFacebook -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:39 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:39 IST" duration-ms="11" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:45 IST" name="recoverToDashboard" finished-at="2026-12-10T11:32:53 IST" duration-ms="7678" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:39 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:39 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- recoverToDashboard -->
-        <test-method signature="tcC03_googleOneTapTrackingElementPresent()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:53 IST" name="tcC03_googleOneTapTrackingElementPresent" description="TC-IH-C03 | Tracking: Google One-Tap container is present for GTM sign-up event" finished-at="2026-12-10T11:32:55 IST" duration-ms="1645" status="PASS">
+        <test-method signature="cb07_mobileView()[pri:7, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:39 IST" name="cb07_mobileView" description="CB-07 Prototype &#039;Mobile&#039; button (375 x 812): the door fits, no sideways scroll, Continue at least 44 px high" finished-at="2026-12-10T19:17:47 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="7973" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tcC03_googleOneTapTrackingElementPresent -->
-        <test-method is-config="true" signature="returnToBaseUrl()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:32:55 IST" name="returnToBaseUrl" finished-at="2026-12-10T11:33:01 IST" duration-ms="5828" status="PASS">
+        </test-method> <!-- cb07_mobileView -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:47 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:47 IST" duration-ms="23" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- returnToBaseUrl -->
-        <test-method is-config="true" signature="restoreViewport()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:33:01 IST" name="restoreViewport" finished-at="2026-12-10T11:33:01 IST" duration-ms="3" status="PASS">
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:47 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:47 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- restoreViewport -->
-        <test-method is-config="true" signature="suiteTearDown()[pri:0, instance:com.vro.rfc.tests.rfc.InvestorHangoutTest@1224144a]" started-at="2026-12-10T11:33:01 IST" name="suiteTearDown" finished-at="2026-12-10T11:33:01 IST" duration-ms="85" status="PASS">
+        </test-method> <!-- recoverToDashboard -->
+        <test-method signature="cb08_ipadView()[pri:8, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:47 IST" name="cb08_ipadView" description="CB-08 Prototype &#039;iPad&#039; button (768 x 1024): the door fits, no sideways scroll, Continue at least 44 px high" finished-at="2026-12-10T19:17:54 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="7867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cb08_ipadView -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:54 IST" name="restoreBrowser" finished-at="2026-12-10T19:17:54 IST" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="recoverToDashboard()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:54 IST" name="recoverToDashboard" finished-at="2026-12-10T19:17:55 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recoverToDashboard -->
+        <test-method signature="cb09_desktopView()[pri:9, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:17:55 IST" name="cb09_desktopView" description="CB-09 Prototype &#039;Desktop&#039; button (1366 x 768): the door fits, no sideways scroll" finished-at="2026-12-10T19:18:02 IST" depends-on-methods="com.vro.rfc.tests.rfc.LoginCombinationsTest.setupUserAgent" duration-ms="7908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cb09_desktopView -->
+        <test-method is-config="true" signature="restoreBrowser()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:18:02 IST" name="restoreBrowser" finished-at="2026-12-10T19:18:02 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- restoreBrowser -->
+        <test-method is-config="true" signature="closeLoginSheet()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:18:02 IST" name="closeLoginSheet" finished-at="2026-12-10T19:18:03 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeLoginSheet -->
+        <test-method is-config="true" signature="suiteTearDown()[pri:0, instance:com.vro.rfc.tests.rfc.LoginCombinationsTest@626abbd0]" started-at="2026-12-10T19:18:03 IST" name="suiteTearDown" finished-at="2026-12-10T19:18:03 IST" duration-ms="83" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- suiteTearDown -->
-      </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->
-    </test> <!-- Investor Hangout - all(failed) -->
-  </suite> <!-- Failed suite [InvestorHangout Full Suite] -->
+      </class> <!-- com.vro.rfc.tests.rfc.LoginCombinationsTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

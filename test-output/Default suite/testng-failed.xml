@@ -3,65 +3,19 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
+      <class name="com.vro.rfc.tests.rfc.LoginCombinationsTest">
         <methods>
-          <include name="tc211_resendOtpDeliversWorkingCode"/>
-          <include name="tc408_searchSpecialCharacters"/>
-          <include name="tc802_allThreePrdFaqQuestionsPresent"/>
-          <include name="tc805_clickExpandedFaqItemCollapsesAnswer"/>
-          <include name="restoreViewport"/>
-          <include name="tc804_clickFaqItemExpandsAnswer"/>
-          <include name="tc106_latestEpisodeCardPresent"/>
-          <include name="tc203_hostNameDhirendraKumarShown"/>
-          <include name="tc407_searchByTitleWord"/>
-          <include name="tc306_loadMoreButtonPresent"/>
-          <include name="tcB03_canonicalUrlTagCorrect"/>
-          <include name="tc404_clearSearchRestoresLibrary"/>
-          <include name="tcC03_googleOneTapTrackingElementPresent"/>
-          <include name="tc206_emailSubmissionShowsOtpModal"/>
-          <include name="tcB02_metaDescriptionNonEmpty"/>
-          <include name="tc701_testimonialsSectionPresent"/>
-          <include name="tcB06_gracefulDegradationWithoutYoutubeData"/>
-          <include name="tc109_latestEpisodeCardCtaLinkValid"/>
-          <include name="tc901_reserveSpotRouteReachable"/>
-          <include name="tc204_googleOneTapContainerPresent"/>
-          <include name="tc103_credibilityMetaLinePresent"/>
-          <include name="tc307_loadMoreAddsNine"/>
-          <include name="tc002_sessionPersistsAfterVisit"/>
-          <include name="tc702_atLeastOneTestimonialDisplayed"/>
-          <include name="tcB04_sponsorBadgeVisibleAtMobileWidth"/>
-          <include name="tc210_emptyOtpShowsValidation"/>
-          <include name="tcC02_reserveSpotButtonPresent"/>
-          <include name="tc205_emailInputPresent"/>
-          <include name="initPage"/>
-          <include name="tc406_searchPlaceholder"/>
-          <include name="tc803_faqHasAtLeastThreeItems"/>
-          <include name="tc409_searchNarrowsToSubset"/>
-          <include name="tcC01_watchNowTrackingElementPresent"/>
-          <include name="tc703_allTestimonialsHaveAttributions"/>
-          <include name="tc308_loadMoreUnavailableAtEnd"/>
-          <include name="tc207_otpModalHasDigitInputs"/>
-          <include name="tc402_searchFiltersLibrary"/>
-          <include name="tc405_searchCaseInsensitive"/>
-          <include name="tc105_adityaBirlaLogoRendered"/>
-          <include name="tc902_legacyUrlRedirects"/>
-          <include name="tc208_socialProofLineDisplayed"/>
-          <include name="tc305_clickingWatchNowOpensEpisode"/>
-          <include name="returnToBaseUrl"/>
-          <include name="suiteSetup"/>
-          <include name="tc001_pageLoadsAtCorrectUrl"/>
-          <include name="tc201_liveThisFridayBadgeVisible"/>
-          <include name="tc107_latestEpisodeCardTitleNotEmpty"/>
-          <include name="tc209_wrongOtpShowsError"/>
-          <include name="tc801_faqSectionPresent"/>
-          <include name="tc401_searchBoxPresent"/>
-          <include name="tc403_searchEmptyStateShown"/>
-          <include name="tcB05_faqAccordionHasAriaExpanded"/>
+          <include name="setupUserAgent"/>
+          <include name="closeLoginSheet"/>
           <include name="suiteTearDown"/>
+          <include name="restoreBrowser"/>
+          <include name="cb05_inAppInstagram"/>
+          <include name="suiteSetup"/>
+          <include name="initLoginSheet"/>
           <include name="recoverToDashboard"/>
-          <include name="tcB01_titleTagContainsHangout"/>
+          <include name="cb06_inAppFacebook"/>
         </methods>
-      </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->
+      </class> <!-- com.vro.rfc.tests.rfc.LoginCombinationsTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

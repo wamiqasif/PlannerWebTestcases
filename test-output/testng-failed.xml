@@ -1,27 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Failed suite [InvestorHangout Full Suite]]" guice-stage="DEVELOPMENT" verbose="2">
-  <listeners>
-    <listener class-name="com.vro.rfc.listeners.TestListener"/>
-  </listeners>
-  <test thread-count="5" name="Investor Hangout - all(failed)(failed)" verbose="2">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
+      <class name="com.vro.rfc.tests.rfc.LoginCombinationsTest">
         <methods>
-          <include name="tc103_credibilityMetaLinePresent"/>
-          <include name="tc211_resendOtpDeliversWorkingCode"/>
-          <include name="initPage"/>
-          <include name="tc205_emailInputPresent"/>
+          <include name="setupUserAgent"/>
+          <include name="closeLoginSheet"/>
           <include name="suiteTearDown"/>
-          <include name="tc207_otpModalHasDigitInputs"/>
-          <include name="returnToBaseUrl"/>
-          <include name="restoreViewport"/>
-          <include name="tcB03_canonicalUrlTagCorrect"/>
+          <include name="restoreBrowser"/>
+          <include name="cb05_inAppInstagram"/>
           <include name="suiteSetup"/>
+          <include name="initLoginSheet"/>
           <include name="recoverToDashboard"/>
-          <include name="tc206_emailSubmissionShowsOtpModal"/>
+          <include name="cb06_inAppFacebook"/>
         </methods>
-      </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->
+      </class> <!-- com.vro.rfc.tests.rfc.LoginCombinationsTest -->
     </classes>
-  </test> <!-- Investor Hangout - all(failed)(failed) -->
-</suite> <!-- Failed suite [Failed suite [InvestorHangout Full Suite]] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

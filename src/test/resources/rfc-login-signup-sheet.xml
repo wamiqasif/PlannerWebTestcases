@@ -13,11 +13,7 @@
     </listeners>
     <test name="RFC Login Signup Sheet">
         <classes>
-            <class name="com.vro.rfc.tests.rfc.LoginDoorSheetTest"/>
-            <class name="com.vro.rfc.tests.rfc.LoginAccountSheetTest"/>
-            <class name="com.vro.rfc.tests.rfc.LoginLimitsSheetTest"/>
-            <class name="com.vro.rfc.tests.rfc.LoginPlatformSheetTest"/>
-            <class name="com.vro.rfc.tests.rfc.LoginSheetNotAutomatedTest"/>
+            <class name="com.vro.rfc.tests.rfc.LoginSignupTest"/>
         </classes>
     </test>
 </suite>

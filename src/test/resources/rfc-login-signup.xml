@@ -13,7 +13,7 @@
     </listeners>
     <test name="RFC Login Signup Rev5">
         <classes>
-            <class name="com.vro.rfc.tests.rfc.LoginSignupRev5Test"/>
+            <class name="com.vro.rfc.tests.rfc.LoginSignupTest"/>
         </classes>
     </test>
 </suite>

@@ -1,9 +1,9 @@
 # Login / Sign-up (Revision 5) - bugs found by the test-sheet automation
 
 - **Environment:** https://qa.valueresearch.in/ (QA, desktop Chrome 1366px unless stated)
-- **Found on:** 2026-12-09 (last updated 2026-12-09, evening)
+- **Found on:** 2026-12-09 (last updated 2026-12-10)
 - **Source of expected results:** Google Sheet "VRO sign-in pre-deployment test cases" (case IDs below) and the Revision 5 PRD
-- **Found by:** `LoginDoorSheetTest`, `LoginAccountSheetTest`, `LoginPlatformSheetTest` (suite `src/test/resources/rfc-login-signup-sheet.xml`)
+- **Found by:** `LoginDoorSheetTest`, `LoginAccountSheetTest`, `LoginPlatformSheetTest`, `LoginLimitsSheetTest`, `LoginPrototypeScreensTest` (screens compared with `VRO_Sign-in_Prototype-v11.html`) (suite `src/test/resources/rfc-login-signup-sheet.xml`)
 - **Mailbox used for OTP:** throwaway `wamiqasif+throwaway@valueresearch.in` and fresh `wamiqasif+ls<timestamp><tag>@valueresearch.in` plus-addresses
 
 **Common precondition (all bugs):** fresh, signed-out browser session (no cookies). Open https://qa.valueresearch.in/ and click the header **Sign Up** link; the "Sign in or create your free account" modal opens. Field ids: `lsm-mail-check` (email/mobile), Continue = `lsm-stories-signup`. Never submit a real 10-digit mobile number on QA (a real SMS goes out).
@@ -12,7 +12,8 @@
 
 ## Current situation (2026-12-09 evening)
 
-- 19 bugs listed. Needing a human re-check (Observed): B-05, B-10, B-15, B-18, B-19, plus the CD-12 part of B-09 and the mouse-focus part of B-17. The other 12 are Confirmed.
+- **Updated 2026-12-10: 36 bugs listed (B-01 to B-36).** Needing a human re-check (Observed): B-05, B-10, B-15, B-25, B-31 and the mouse-focus part of B-17. All others are Confirmed. Heavy and long cases have now been run (FB-16, FB-18, SE-04..08, CD-03): see B-21, B-22, B-30, B-31.
+- Original note (2026-12-09): 19 bugs listed, 12 Confirmed.
 - Full sheet suite first run: 68 tests, 23 pass, 33 fail, 12 skipped. After the test-side fixes below, DR-13, AX-02 and PF-02 pass; the Account class was re-run (6 of its 17 tests pass, 3 are skipped behind AC-03, the rest are the bugs above or cascades of AC-03).
 - **Not yet re-run after the fixes** (OTP rate limit: 20 per hour per IP, so wait about an hour): NL-03, AP-01, AP-07, AN-04 login event (skipped behind AC-03), SE-01 to SE-03 (Limits class), SP-02, AX-03 recheck, NL-05 (now on its own reader).
 - **Not run at all:** heavy cases (`-Dheavy.tests=true`: CD-03 expiry needs `-Dlong.tests=true`, FB-16, FB-18, SE-04 to SE-08) - they send many OTPs and trigger 24 h locks.
@@ -45,6 +46,23 @@ Test-side problems found and fixed in the automation on 2026-12-09 (not bugs): d
 | B-16 | DR-14 | P2 | Trouble-signing-in help has 5 lines, wording differs from the sheet | Confirmed |
 | B-17 | AX-02 / AX-03 | P1 | Tab key leaves the door; focus is not in the door after a mouse open | Confirmed (Tab) / Observed (focus) |
 | B-18 | NL-05 | P2 | Subscribe with nothing switched on shows no "Switch on at least one newsletter" message | Observed |
+| B-20 | DR-05 | P1 | Spaced/prefixed mobile formats keep Continue disabled | Confirmed |
+| B-21 | SE-01 / SE-04..06 / SE-08 | P1 | 5 wrong OTPs give the legacy "locked out for 30 minutes" message; no "Too many wrong attempts", no 24 h "OTPs are paused" screen | Confirmed |
+| B-22 | CD-03 | P1 | Expired OTP (after 10 min) shows the generic 6-digit message, not "This OTP has expired. We have sent a new one." | Confirmed (message), new-OTP-sent not checked |
+| B-23 | PS-20 / CD-01 | P1 | OTP screen for a mobile number says "Sent to 7289003758. Not there in a minute? Check spam." - e-mail wording and the number is NOT masked | Confirmed (2026-12-10) |
+| B-24 | PS-21 / FB-08 | P1 | For a mobile number "Try another way" offers "Get OTP by email" instead of "Use email instead" (PRD: "Get OTP by email" removed) | Confirmed |
+| B-25 | PS-24 / FB-06 | P2 | "Get OTP on WhatsApp" does not change the OTP screen ("Sent on WhatsApp to +91 72••• ••758." never shows); toast only says "Please enter the 6-digit OTP sent to your registered phone number" | Observed |
+| B-26 | PS-10 / PS-20 | P3 | Resend timer reads "Resend OTP in 29s", PRD/prototype "Resend OTP in 0:29" | Confirmed |
+| B-27 | PS-11 | P3 | Swap field label is "Enter your mobile number", prototype label is "Mobile number" | Confirmed |
+| B-28 | PS-15 / AP-07 | P2 | No "You're signed out of VRO and Value Research Advisor." toast after logout | Confirmed |
+| B-29 | AP-01 / PS-14 | P1 | Account panel is still the old "Account Settings" page; Revision 5 panel (heading, Sign-in details, Messages from us, Sign out of all other devices, Delete my account) is missing | Confirmed |
+| B-30 | FB-16 | P3 | "Continue with Google" is not added to "Try another way" after the 3rd OTP send | Confirmed (2026-12-10 heavy run) |
+| B-31 | FB-18 | P1 | The 6th OTP send in an hour is not refused with "5 OTPs sent in the past hour. Try again later, or continue with Google." | Observed (2026-12-10 heavy run) |
+| B-32 | CD-12 | P2 | Offline while verifying the OTP: QA shows no new message at all (not even a generic one) | Confirmed (2026-12-10; part of B-09) |
+| B-33 | CB-05 / CB-06 | P2 | No in-app-browser banner: with an Instagram or Facebook-app user agent the door looks the same (prototype: "Google and Apple sign-in do not work inside this app's browser...", field first) | Confirmed (user-agent override) |
+| B-34 | CB-07 / CB-08 (extends B-11) | P1 | The page scrolls sideways at 375 px and 768 px (document 787 px wide); the desktop 1366 px view is fine | Confirmed |
+| B-35 | CB-20 | P3 | No typo hint for e-mails such as name@gmial.com (prototype: "Did you mean name@gmail.com?...") | Observed (no typo list found in QA's script-v2.js; not tried live, because Continue would send an OTP to a real gmial.com mailbox) |
+| B-36 | PS-36 | P3 | Email OTP screen lacks the line "The email also has a link that signs you in with one tap." (prototype v11 shows it under "The OTP is valid for 10 minutes.") | Confirmed (2026-12-10) |
 | B-19 | AC-03 | P2 | No "You're signed in." toast for a returning reader | Confirmed (reload-safe recorder saw no toast text, 2026-12-10) |
 
 ---
@@ -320,9 +338,98 @@ Test-side problems found and fixed in the automation on 2026-12-09 (not bugs): d
 
 ---
 
+## B-20 - Mobile formats with spaces / +91 / 0 / 91 are not accepted (DR-05)
+
+**Preconditions:** common precondition. Never submit (a real SMS goes out); only type.
+
+**Test steps**
+1. Type `98765 43210`, then `09876543210`, then `+91 98765 43210`, then `919876543210` in the email-or-mobile field.
+2. Look at **Continue** (waited 4 s each time).
+
+**Expected:** each format is accepted and cleaned to 9876543210; Continue is enabled.
+
+**Actual:** the helper switches to "We'll send an OTP by SMS." and the field keeps the text as typed, but Continue stays disabled for all four. (Plain 10 digits enables it, even 5876543210 - see B-02.)
+
+---
+
+## B-21 - 5 wrong OTPs show the legacy "locked out for 30 minutes" message; no "Too many wrong attempts" and no 24 h pause (SE-01, SE-04..06)
+
+**Preconditions:** common precondition; a fresh plus-address e-mail with an OTP sent.
+
+**Test steps**
+1. Enter a wrong OTP five times.
+2. Read the messages after the 5th entry.
+3. (SE-04) Try to carry on towards 15 wrong entries / the "OTPs are paused" screen; (SE-06) open the door in a new browser with the same e-mail.
+
+**Expected:** "Too many wrong attempts, so this OTP no longer works. Send a new OTP." and the OTP stops working; after 15 wrong in 24 h the "OTPs are paused" screen (Google / Apple offered), the same in a new browser, no OTP sent.
+
+**Actual:** the old message "You have been locked out for the next 30 minutes because of multiple invalid attempts. You may unlock your username by clicking on the Forgot Password or through social login." (together with the generic "Please enter the 6-digit OTP sent to your registered email address, ..."). The identifier is locked for 30 minutes after 5 wrong entries, so the 15-in-24 h pause is never reached: the "OTPs are paused" screen never appears (SE-04, SE-05 for an unknown e-mail, SE-06 in a new browser). Confirmed 2026-12-10 (SE-04 now stops with an explicit message; SE-05/SE-06 time out waiting for the pause screen). Resend is not offered while locked (SE-08 times out on Resend).
+
+---
+
+## B-22 - Expired OTP gives no expiry message and no new OTP (CD-03)
+
+**Preconditions:** common precondition; a fresh e-mail with an OTP sent.
+
+**Test steps**
+1. Request an OTP and wait 10 minutes (run with `-Dlong.tests=true`).
+2. Enter the (now expired) OTP.
+
+**Expected:** "This OTP has expired. We have sent a new one." and a new OTP arrives.
+
+**Actual:** "Please enter the 6-digit OTP sent to your registered email address, ..." (the generic message). Found 2026-12-10. Not checked: whether QA also sent a new OTP.
+
+---
+
+## B-23 to B-28 - found by the prototype screen checks (LoginPrototypeScreensTest, 2026-12-10)
+
+Source of expected text: `VRO_Sign-in_Prototype-v11.html` (see `docs/VRO-Signin-Prototype-v11-analysis.md`). All steps start from the common precondition.
+
+- **B-23 (P1)** Type a mobile number at the door, Continue. OTP screen sub-line shows "Sent to 7289003758. Not there in a minute? Check spam." Expected "Sent by SMS to +91 72••• ••758." (no spam hint, number masked). The full number on screen is also a privacy gap.
+- **B-24 (P1)** On that OTP screen open "Try another way" after 15 s. QA lists "Get OTP on WhatsApp" and "Get OTP by email"; prototype lists "Get OTP on WhatsApp" and "Use email instead". As a result the "Use email instead" field (FB-08) and switching to a different email (FB-09/10) cannot be reached.
+- **B-25 (P2)** Choose "Get OTP on WhatsApp". The screen stays on the SMS/e-mail wording and the list still shows "Get OTP on WhatsApp"; a toast says the OTP went to the registered phone number. Expected "Sent on WhatsApp to +91 72••• ••758." and "Get OTP by SMS" in the list. Whether the WhatsApp message was actually delivered was not checked (observed by automation only).
+- **B-26 (P3)** Resend line reads "Resend OTP in 29s"; expected "Resend OTP in 0:29".
+- **B-27 (P3)** After "Use mobile number instead" the label reads "Enter your mobile number"; prototype: "Mobile number".
+- **B-28 (P2)** Log out: no toast. Expected "You're signed out of VRO and Value Research Advisor." (the recorder saw no such text).
+
+Also confirmed by the same run (already listed): "There is no password" help line and only 5 help lines (B-16), door messages missing (B-01..B-03), Account panel is still the old Account Settings page.
+
+---
+
+## B-29 to B-32 - found 2026-12-10 (prototype screen checks and heavy run)
+
+**B-29 (P1) Account panel not Revision 5 (AP-01, PS-14).** Steps: sign in, open https://qa.valueresearch.in/myaccount/. Expected (prototype): "Your Value Research account", "One account for VRO and Value Research Advisor", "Sign-in details" (Email, Mobile number, Google, Apple), "Messages from us" with "Messages about your account, such as OTPs, receipts and security alerts, are always sent.", "Sign out", "Sign out of all other devices", "Delete my account". Actual: the old page "User name: <email> / Account Settings / Subscription History / Newsletter Settings / My Addresses / Edit / Set Password / Delete Account / Register AMCs...".
+
+**B-30 (P3) No Google after the 3rd send (FB-16).** Steps: request an OTP for a fresh e-mail, tap Resend twice (waiting 30 s each), open "Try another way". Expected: "Continue with Google" is in the list after the third send. Actual: it is not in the list.
+
+**B-31 (P1, Observed) Send limit not shown (FB-18).** Steps: request an OTP for a fresh e-mail, then Resend four more times, 30 s apart, then a sixth time. Expected: "5 OTPs sent in the past hour. Try again later, or continue with Google." Actual: that message was not found in the OTP message line (the run now also records toast/page text on failure; re-check by hand whether QA sends a 6th OTP or shows the limit somewhere else).
+
+**B-32 (P2) Offline while verifying shows nothing (CD-12).** Steps: reach the OTP screen with a valid OTP, switch the browser offline, type the OTP. Expected: "No connection. Check your network and try again." and the same OTP still works afterwards. Actual: no new message appears within 20 s (the previous "OTP has been sent to your mail." stays). This replaces the "Observed" CD-12 part of B-09.
+
+---
+
+## B-33 to B-35 - combinations of the prototype side panel recreated on QA (2026-12-10)
+
+- **B-33 (P2)** Prototype switch "In-app browser". Recreated with a user-agent override (Instagram app, Facebook app). Expected: a banner "Google and Apple sign-in do not work inside this app's browser. Use your email or mobile number, or open this page in Chrome or Safari." and the e-mail-or-mobile field above Google/Apple. Actual: the normal door (Google, Apple, then the field), no banner. Also no in-app detection exists in QA's `script-v2.js`.
+- **B-34 (P1)** Prototype buttons Mobile / iPad. Recreated with window sizes 375x812 and 768x1024. Open the home page and the door: the document is 787 px wide in a 375 px (and a 768 px) window, so the page scrolls sideways. This is the same fault as B-11 (320 px) but it also shows at 375 px and 768 px.
+- **B-35 (P3, Observed)** Prototype typo list (`gmial.com`, `gamil.com`, `gmai.com`, `gmail.con`, `gmail.co`, `yaho.com`, `yahoo.con`, `rediffmail.con`, `hotmial.com`, `outlok.com`) is not present in QA's script. Not tried live.
+
+**Matches found (no bug):** "Last time you used Google / Apple" appears above the Google button when cookie `llm` is `google` / `apple`, and "Last time you used email" next to the field for `llm=email` (QA-only extra); no hint without the cookie. Triggers: header ("Sign in or create your free account"), knowledge-center / portfolio ("Sign in to track your portfolio", sub-line matches the prototype), newsletter cards (Weekly, Editor's Note, Fundline, Stock Insight: own headline, badge, name, e-mail-only field), fund report button ("Should you own <fund>?", "Free fund report", "Read the report").
+
+**Design differences to confirm with product (not logged as bugs):** the prototype's trigger headlines "Get VR Daily in your inbox" (newsletter) and "Sign in to download Best Funds 2026" (report) differ from QA's per-newsletter and per-fund headlines; the prototype's registration wall, save-to-watchlist, comment, month-two pricing and Value Research Advisor triggers have no door on QA.
+
+---
+
 ## Other deviations seen earlier (manual exploration, no automated test yet)
 
 - Account panel (AP-01) still opens the old "Account Settings" page; the Revision 5 panel ("Your Value Research account", Sign-in details, Messages from us) is not on QA yet. AP-01 will fail until it is deployed.
 - OTP mail delivery to the QA inbox was slow on 2026-12-09 (up to ~3 min; sheet PF-03 expects 95% under 10 s) - may be QA mail infrastructure.
 
 - 2026-12-10 (NL-03): after Subscribe for an account that already has an e-mail the page closes, but no toast mentioning "VR Weekly" / the subscription appears (recorder saw no toast text). Expected per sheet: a confirmation toast. Same root cause pattern as B-19.
+
+## B-36 - email OTP screen has no sign-in-link line (PS-36)
+
+**Steps:** door, a new throwaway e-mail, Continue. **Expected (prototype v11):** under "The OTP is valid for 10 minutes." the line "The email also has a link that signs you in with one tap." **Actual:** QA shows "...valid for 10 minutes." and a "Sign in to my account" text only; the line is missing. Check with product whether the line should ship (the PRD lists the magic link only as a message type).
+
+## Prototype re-check against the PRD (2026-12-10, data wamiq@gamil.com, 7838197643, OTP 123456)
+Prototype matches PRD Rev5 on: door errors (empty, bad e-mail, bad mobile, outside India), typo hint "Did you mean wamiq@gmail.com?", masked mobile "+91 78••• ••643", wrong OTP "That OTP is not right. 4 attempts left." down to "Too many wrong attempts...", try another way (WhatsApp, "Get OTP by SMS", "Use email instead"), Welcome, Newsletters, "OTPs are paused" after 15 wrong. QA differences from it are B-01..B-36.

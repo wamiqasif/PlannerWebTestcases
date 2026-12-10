@@ -277,6 +277,70 @@ public class LoginSignupPage extends BasePage {
         f.sendKeys(value);
     }
 
+    // ------------------------------------------------------------------ triggers (the door opened from different places)
+
+    /** Text of the small block above the headline (newsletter name, "Free fund report", event name...); "" when hidden. */
+    public String eyebrow() {
+        return read("door eyebrow", text(By.id("lsm-eyebrow")).replace('\u00a0', ' '));
+    }
+
+    public String continueLabel() {
+        return read("Continue label", text(CONTINUE));
+    }
+
+    /** "email" when the door only takes an e-mail address, "text" for e-mail-or-mobile. */
+    public String identifierFieldType() {
+        return driver.findElement(IDENTIFIER).getAttribute("type");
+    }
+
+    /** Opens the door by clicking an element of the page (a newsletter card, a report button, a header link...). */
+    public void openDoorFrom(By trigger) {
+        step("Open the door from " + trigger);
+        WebElement el = wait.waitForClickable(trigger);
+        ((org.openqa.selenium.JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block:'center'});", el);
+        try {
+            clickRobustly(el);
+        } catch (RuntimeException e) {
+            step("Normal click failed (" + e.getClass().getSimpleName() + "), using a script click");
+        }
+        // The centre of a card can be a child link (e.g. "Preview"), so fall back to the page's own click handler on the trigger
+        if (!wait.isPresentWithin(By.cssSelector("#login-signup-modal.show"), 4)) {
+            ((org.openqa.selenium.JavascriptExecutor) driver).executeScript("arguments[0].click();", el);
+        }
+        wait.waitUntil(d -> isShown(HEADING) ? Boolean.TRUE : null, 20, "the door to open from the trigger");
+    }
+
+    public void typeSwapEmail(String value) {
+        step("Type '" + value + "' in the swap 'Email address' field");
+        WebElement f = wait.waitForVisible(SWAP_EMAIL);
+        f.clear();
+        f.sendKeys(value);
+    }
+
+    /** Taps "Continue with Apple" (a normal button in the door). */
+    public void clickApple() {
+        step("Click 'Continue with Apple'");
+        clickRobustly(wait.waitForClickable(APPLE_BUTTON));
+    }
+
+    /** Taps "Continue with Google": Google renders its own button inside an iframe, so switch in, click, switch back. */
+    public void clickGoogle() {
+        step("Click 'Continue with Google' (Google button iframe)");
+        for (WebElement frame : driver.findElements(By.cssSelector("iframe[src*='accounts.google.com/gsi/button']"))) {
+            if (!frame.isDisplayed()) {
+                continue;
+            }
+            driver.switchTo().frame(frame);
+            try {
+                driver.findElement(By.cssSelector("div[role='button']")).click();
+            } finally {
+                driver.switchTo().defaultContent();
+            }
+            return;
+        }
+        throw new AssertionError("No visible Google button iframe in the door");
+    }
+
     public void clickSwapSend() {
         step("Click swap 'Send OTP'");
         clickRobustly(wait.waitForClickable(SWAP_SEND));

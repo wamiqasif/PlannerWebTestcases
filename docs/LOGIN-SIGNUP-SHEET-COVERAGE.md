@@ -193,3 +193,40 @@ Heavy cases (many OTP sends / 24 h locks): add `-Dheavy.tests=true`; the 10-minu
 | PC-02 | 17 SEO, speed, copy, compliance | Legal sign-offs | P1 | Not automated | process sign-offs (DLT/WhatsApp registrations, legal approval) - not testable by UI automation |
 | XB-01 | 18 Device matrix | Sign-in matrix | P1 | Not automated | needs real phones, SMS/WhatsApp, the iPhone/Android apps or the browser/device matrix - not drivable from this Selenium framework |
 | XB-02 | 18 Device matrix | Pay-first matrix | P1 | Not automated | needs real phones, SMS/WhatsApp, the iPhone/Android apps or the browser/device matrix - not drivable from this Selenium framework |
+
+## Prototype screen checks (added 2026-12-10)
+
+`LoginPrototypeScreensTest` (in `rfc-login-signup-sheet.xml`) compares every reachable screen with `VRO_Sign-in_Prototype-v11.html` and lists all missing phrases per screen. Mobile cases stop at the OTP screen (the SMS/WhatsApp OTP cannot be read) and read the tester's number from `login.test.mobile` in `config.properties`.
+
+| ID | Screen | Result 2026-12-10 |
+|---|---|---|
+| PS-01 | Door | matches |
+| PS-02 | Door help (6 lines) | differs (B-16) |
+| PS-03 | Door errors | differs (B-01..B-03) |
+| PS-04 / PS-05 | Apple / Google hand-off (last screen: apple.com / accounts.google.com) | reached |
+| PS-10 | OTP screen, email | differs (timer format B-26) |
+| PS-11 | Try another way (email) and its mobile field | differs (label B-27) |
+| PS-12 | Welcome (5 cards, counter) | matches |
+| PS-13 | Newsletters | matches |
+| PS-14 | Account panel | differs (old Account Settings page) |
+| PS-15 | Sign-out toast | differs (B-28) |
+| PS-20..24 | OTP screen for a mobile number, Try another way, WhatsApp OTP, switch to email | differ (B-23, B-24, B-25) |
+| PS-30..35 | Paused, username path, Apple email step, merge, checkout, in-app banner | disabled placeholders with the reason |
+
+## Triggers and side-panel combinations (added 2026-12-10)
+
+`LoginTriggersTest` opens the door from each trigger QA has and checks the screen; `LoginCombinationsTest` recreates prototype side-panel combinations on QA (cookie `llm` for "Last time you used", user agent for "In-app browser", window size for Mobile / iPad / Desktop).
+
+| ID | Combination / trigger | Result |
+|---|---|---|
+| TR-01..TR-02 | Header; knowledge-center ("Sign in to track your portfolio") | match |
+| TR-03..TR-07 | Newsletter cards Weekly, Editor's Note, Fundline, Stock Insight (and a second open) | match |
+| TR-08 | Fund report button | match (QA copy differs from prototype "Best Funds 2026") |
+| TR-09 | Hangout reserve | skipped when the button is not visible |
+| TR-20..26 | Registration wall, watchlist, comment, Subscribe/paywall, month-two, Advisor, magic link | disabled (no door on QA, or out of scope) |
+| CB-01..04 | Last time you used Google / Apple / email / none | match |
+| CB-05, CB-06 | In-app browser (Instagram, Facebook UA) | differs (B-33) |
+| CB-07, CB-08, CB-09 | Mobile 375, iPad 768, Desktop 1366 | Mobile and iPad differ (B-34); Desktop matches |
+| CB-20..27 | Typo hint, Apple Hide My Email, One Tap, several accounts, near daily limit, not on WhatsApp, checkout switches, dark theme | disabled placeholders with the reason |
+
+| PS-36 | Email OTP screen: 'The email also has a link that signs you in with one tap.' | differs (B-36) |

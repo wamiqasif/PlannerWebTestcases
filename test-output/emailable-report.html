@@ -8,246 +8,20 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Failed suite [InvestorHangout Full Suite]</th></tr>
-<tr><td><a href="#t0">Investor Hangout - all(failed)</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num attn">6</td><td class="num">194,254</td><td></td><td></td></tr>
+<tr><th colspan="8">Default suite</th></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">77,827</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Failed suite [InvestorHangout Full Suite]</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Investor Hangout - all(failed) &#8212; failed</th></tr><tr class="failedeven"><td rowspan="6">com.vro.rfc.tests.rfc.InvestorHangoutTest</td><td><a href="#m0">tc103_credibilityMetaLinePresent</a></td><td rowspan="1">1796882489186</td><td rowspan="1">16526</td></tr><tr class="failedeven"><td><a href="#m1">tc205_emailInputPresent</a></td><td rowspan="1">1796882436600</td><td rowspan="1">17823</td></tr><tr class="failedeven"><td><a href="#m2">tc206_emailSubmissionShowsOtpModal</a></td><td rowspan="1">1796882552703</td><td rowspan="1">6051</td></tr><tr class="failedeven"><td><a href="#m3">tc207_otpModalHasDigitInputs</a></td><td rowspan="1">1796882517413</td><td rowspan="1">5983</td></tr><tr class="failedeven"><td><a href="#m4">tc211_resendOtpDeliversWorkingCode</a></td><td rowspan="1">1796882469103</td><td rowspan="1">7974</td></tr><tr class="failedeven"><td><a href="#m5">tcB03_canonicalUrlTagCorrect</a></td><td rowspan="1">1796882537333</td><td rowspan="1">2187</td></tr><tr><th colspan="4">Investor Hangout - all(failed) &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.vro.rfc.tests.rfc.InvestorHangoutTest</td><td><a href="#m6">tcC02_reserveSpotButtonPresent</a></td><td rowspan="1">1796882420554</td><td rowspan="1">3240</td></tr><tr class="passedeven"><td><a href="#m7">tcC03_googleOneTapTrackingElementPresent</a></td><td rowspan="1">1796882573662</td><td rowspan="1">1645</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.vro.rfc.tests.rfc.LoginCombinationsTest</td><td><a href="#m0">cb05_inAppInstagram</a></td><td rowspan="1">1796910444068</td><td rowspan="1">7518</td></tr><tr class="failedeven"><td><a href="#m1">cb06_inAppFacebook</a></td><td rowspan="1">1796910451602</td><td rowspan="1">7441</td></tr><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="8">com.vro.rfc.tests.rfc.LoginCombinationsTest</td><td><a href="#m2">cb01_lastUsedGoogle</a></td><td rowspan="1">1796910407971</td><td rowspan="1">9112</td></tr><tr class="passedeven"><td><a href="#m3">cb02_lastUsedApple</a></td><td rowspan="1">1796910417099</td><td rowspan="1">9024</td></tr><tr class="passedeven"><td><a href="#m4">cb03_lastUsedEmail</a></td><td rowspan="1">1796910426141</td><td rowspan="1">10403</td></tr><tr class="passedeven"><td><a href="#m5">cb04_noLastUsed</a></td><td rowspan="1">1796910436566</td><td rowspan="1">7484</td></tr><tr class="passedeven"><td><a href="#m6">cb07_mobileView</a></td><td rowspan="1">1796910459057</td><td rowspan="1">7973</td></tr><tr class="passedeven"><td><a href="#m7">cb08_ipadView</a></td><td rowspan="1">1796910467057</td><td rowspan="1">7867</td></tr><tr class="passedeven"><td><a href="#m8">cb09_desktopView</a></td><td rowspan="1">1796910475000</td><td rowspan="1">7908</td></tr><tr class="passedeven"><td><a href="#m9">setupUserAgent</a></td><td rowspan="1">1796910405774</td><td rowspan="1">2170</td></tr></tbody>
 </table>
-<h2>Investor Hangout - all(failed)</h2><h3 id="m0">com.vro.rfc.tests.rfc.InvestorHangoutTest#tc103_credibilityMetaLinePresent</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //main//span[not(*) and contains(normalize-space(),&apos;episodes&apos;)] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-48-generic&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43317}, goog:processID: 38267, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43317/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 597776c0a79d5de256b68989f702d81a
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForVisible(WaitUtils.java:37)
-	at com.vro.rfc.pages.InvestorHangoutPage.getCredibilityMetaLineText(InvestorHangoutPage.java:323)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc103_credibilityMetaLinePresent(InvestorHangoutTest.java:277)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.vro.rfc.tests.rfc.InvestorHangoutTest#tc205_emailInputPresent</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //aside//button[normalize-space()=&apos;Or register with your email&apos;] (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
-System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-48-generic&apos;, java.version: &apos;17.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.107, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43317}, goog:processID: 38267, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43317/devtoo..., se:cdpVersion: 158.0.8127.107, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 597776c0a79d5de256b68989f702d81a
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.vro.rfc.utils.WaitUtils.waitForClickable(WaitUtils.java:45)
-	at com.vro.rfc.pages.InvestorHangoutPage.revealEmailForm(InvestorHangoutPage.java:368)
-	at com.vro.rfc.pages.InvestorHangoutPage.isEmailInputPresent(InvestorHangoutPage.java:374)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc205_emailInputPresent(InvestorHangoutTest.java:457)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">com.vro.rfc.tests.rfc.InvestorHangoutTest#tc206_emailSubmissionShowsOtpModal</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.google.api.client.auth.oauth2.TokenResponseException: 400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  &quot;error&quot;: &quot;invalid_grant&quot;,
-  &quot;error_description&quot;: &quot;Token has been expired or revoked.&quot;
-}
-	at com.google.api.client.auth.oauth2.TokenResponseException.from(TokenResponseException.java:103)
-	at com.google.api.client.auth.oauth2.TokenRequest.executeUnparsed(TokenRequest.java:308)
-	at com.google.api.client.auth.oauth2.TokenRequest.execute(TokenRequest.java:324)
-	at com.google.api.client.auth.oauth2.Credential.executeRefreshToken(Credential.java:547)
-	at com.google.api.client.auth.oauth2.Credential.refreshToken(Credential.java:470)
-	at com.google.api.client.auth.oauth2.Credential.intercept(Credential.java:201)
-	at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:880)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:565)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:506)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:616)
-	at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:98)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.readAndSubmitOtp(InvestorHangoutTest.java:127)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc206_emailSubmissionShowsOtpModal(InvestorHangoutTest.java:482)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">com.vro.rfc.tests.rfc.InvestorHangoutTest#tc207_otpModalHasDigitInputs</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.google.api.client.auth.oauth2.TokenResponseException: 400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  &quot;error&quot;: &quot;invalid_grant&quot;,
-  &quot;error_description&quot;: &quot;Token has been expired or revoked.&quot;
-}
-	at com.google.api.client.auth.oauth2.TokenResponseException.from(TokenResponseException.java:103)
-	at com.google.api.client.auth.oauth2.TokenRequest.executeUnparsed(TokenRequest.java:308)
-	at com.google.api.client.auth.oauth2.TokenRequest.execute(TokenRequest.java:324)
-	at com.google.api.client.auth.oauth2.Credential.executeRefreshToken(Credential.java:547)
-	at com.google.api.client.auth.oauth2.Credential.refreshToken(Credential.java:470)
-	at com.google.api.client.auth.oauth2.Credential.intercept(Credential.java:201)
-	at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:880)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:565)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:506)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:616)
-	at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:98)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.readAndSubmitOtp(InvestorHangoutTest.java:127)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc207_otpModalHasDigitInputs(InvestorHangoutTest.java:502)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">com.vro.rfc.tests.rfc.InvestorHangoutTest#tc211_resendOtpDeliversWorkingCode</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.google.api.client.auth.oauth2.TokenResponseException: 400 Bad Request
-POST https://oauth2.googleapis.com/token
-{
-  &quot;error&quot;: &quot;invalid_grant&quot;,
-  &quot;error_description&quot;: &quot;Token has been expired or revoked.&quot;
-}
-	at com.google.api.client.auth.oauth2.TokenResponseException.from(TokenResponseException.java:103)
-	at com.google.api.client.auth.oauth2.TokenRequest.executeUnparsed(TokenRequest.java:308)
-	at com.google.api.client.auth.oauth2.TokenRequest.execute(TokenRequest.java:324)
-	at com.google.api.client.auth.oauth2.Credential.executeRefreshToken(Credential.java:547)
-	at com.google.api.client.auth.oauth2.Credential.refreshToken(Credential.java:470)
-	at com.google.api.client.auth.oauth2.Credential.intercept(Credential.java:201)
-	at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:880)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:565)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:506)
-	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:616)
-	at com.vro.rfc.utils.GmailOtpReader.waitForOtp(GmailOtpReader.java:98)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.fetchOtp(InvestorHangoutTest.java:122)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tc211_resendOtpDeliversWorkingCode(InvestorHangoutTest.java:559)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">com.vro.rfc.tests.rfc.InvestorHangoutTest#tcB03_canonicalUrlTagCorrect</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Canonical URL tag is missing or does not point to: https://qa.valueresearch.in/videos/investors-hangout/ expected [true] but found [false]
+<h2>Default test</h2><h3 id="m0">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb05_inAppInstagram</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Instagram in-app browser: [banner &apos;Google and Apple sign-in do not work inside this app&apos;s browser. Use your email or mobile number, or open this page in Chrome or Safari.&apos; is missing] | QA door shows: Sign in or create your free account Free account: watchlists, portfolio tracking, fund alerts and our newsletters. Continue with Google Continue with Apple or Email or mobile number Continue By continuing, you agree to our Terms and Conditions. Trouble signing in? How we handle your data expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertTrue(Assert.java:57)
 	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
 	at com.vro.rfc.base.Verify.run(Verify.java:41)
 	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
-	at com.vro.rfc.tests.rfc.InvestorHangoutTest.tcB03_canonicalUrlTagCorrect(InvestorHangoutTest.java:1074)
+	at com.vro.rfc.tests.rfc.LoginCombinationsTest.inApp(LoginCombinationsTest.java:132)
+	at com.vro.rfc.tests.rfc.LoginCombinationsTest.cb05_inAppInstagram(LoginCombinationsTest.java:138)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -277,7 +51,51 @@ POST https://oauth2.googleapis.com/token
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">com.vro.rfc.tests.rfc.InvestorHangoutTest#tcC02_reserveSpotButtonPresent</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">com.vro.rfc.tests.rfc.InvestorHangoutTest#tcC03_googleOneTapTrackingElementPresent</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb06_inAppFacebook</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Facebook in-app browser: [banner &apos;Google and Apple sign-in do not work inside this app&apos;s browser. Use your email or mobile number, or open this page in Chrome or Safari.&apos; is missing] | QA door shows: Sign in or create your free account Free account: watchlists, portfolio tracking, fund alerts and our newsletters. Continue with Google Continue with Apple or Email or mobile number Continue By continuing, you agree to our Terms and Conditions. Trouble signing in? How we handle your data expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.vro.rfc.base.Verify.lambda$assertTrue$1(Verify.java:27)
+	at com.vro.rfc.base.Verify.run(Verify.java:41)
+	at com.vro.rfc.base.Verify.assertTrue(Verify.java:27)
+	at com.vro.rfc.tests.rfc.LoginCombinationsTest.inApp(LoginCombinationsTest.java:132)
+	at com.vro.rfc.tests.rfc.LoginCombinationsTest.cb06_inAppFacebook(LoginCombinationsTest.java:144)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb01_lastUsedGoogle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb02_lastUsedApple</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb03_lastUsedEmail</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb04_noLastUsed</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb07_mobileView</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb08_ipadView</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.vro.rfc.tests.rfc.LoginCombinationsTest#cb09_desktopView</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.vro.rfc.tests.rfc.LoginCombinationsTest#setupUserAgent</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
