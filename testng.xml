@@ -10,7 +10,7 @@
     and one authenticated session. Running in parallel would require
     separate browser sessions per thread, which this framework does not do.
 -->
-<suite name="RFC Test Suite" parallel="false" verbose="1">
+<suite name="RFC Test Suite" parallel="false" verbose="1" configfailurepolicy="continue">
 
     <listeners>
         <listener class-name="com.vro.rfc.listeners.TestListener"/>

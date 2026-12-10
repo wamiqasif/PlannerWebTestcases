@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Login / Sign-up (Revision 5) - LoginSignupRev5Test only.
+  Own suite on purpose: the class drives a SEPARATE, logged-out browser (DriverManager.createIsolatedDriver) and
+  uses a throwaway identity, so it never touches the shared authenticated session or the account data of the other RFCs.
+  It is NOT listed in the main testng.xml.
+  Usage: mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/rfc-login-signup.xml -Dheadless=true
+-->
+<suite name="RFC Login Signup Rev5" parallel="false" verbose="2">
+    <listeners>
+        <listener class-name="com.vro.rfc.listeners.TestListener"/>
+    </listeners>
+    <test name="RFC Login Signup Rev5">
+        <classes>
+            <class name="com.vro.rfc.tests.rfc.LoginSignupRev5Test"/>
+        </classes>
+    </test>
+</suite>

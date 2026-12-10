@@ -36,6 +36,7 @@ public class BaseTest {
 
     /** A dead browser is replaced at most this many times per suite run, so a systemic problem cannot loop forever. */
     private static final int MAX_BROWSER_RESTARTS = 3;
+    private static final int BASE_URL_ATTEMPTS = 3;
     private static int browserRestarts;
 
     @BeforeSuite(alwaysRun = true)
@@ -172,13 +173,26 @@ public class BaseTest {
      * the whole class). After a login the dashboard may take 20-30 s, hence the 60 s final wait.
      */
     private void openBaseUrlAndEnsureDashboard() {
-        driver.get(ConfigReader.getBaseUrl());
+        // QA SSO (advisorqa2) sometimes answers with conn-error.html / authentication-failed for a minute or so
+        // (seen 2026-12-08 17:00, which skipped 34 tests). It is transient, so re-open the URL a few times.
         LoginPage loginPage = new LoginPage(driver);
-        String state = new WaitUtils(driver).waitUntil(d ->
-                        dashboardPage.isShellDisplayedNow() ? "DASHBOARD"
-                                : loginPage.isPasswordLoginButtonDisplayedNow() ? "LOGIN" : null,
-                30, 1, "Neither the dashboard nor the login form appeared after opening " + ConfigReader.getBaseUrl()
-                        + " (current URL: " + driver.getCurrentUrl() + ")");
+        String state = null;
+        for (int attempt = 1; state == null; attempt++) {
+            driver.get(ConfigReader.getBaseUrl());
+            try {
+                state = new WaitUtils(driver).waitUntil(d ->
+                                dashboardPage.isShellDisplayedNow() ? "DASHBOARD"
+                                        : loginPage.isPasswordLoginButtonDisplayedNow() ? "LOGIN" : null,
+                        30, 1, "Neither the dashboard nor the login form appeared after opening " + ConfigReader.getBaseUrl()
+                                + " (current URL: " + driver.getCurrentUrl() + ")");
+            } catch (org.openqa.selenium.TimeoutException e) {
+                if (attempt >= BASE_URL_ATTEMPTS) {
+                    throw e;
+                }
+                logger.warn("Attempt {}/{}: no dashboard/login form (URL: {}) - QA auth looks unavailable, retrying",
+                        attempt, BASE_URL_ATTEMPTS, driver.getCurrentUrl());
+            }
+        }
         if ("LOGIN".equals(state)) {
             logger.warn("Login form is shown - the session has really expired, re-authenticating");
             loginPage.login();

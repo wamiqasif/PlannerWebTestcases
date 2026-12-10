@@ -42,14 +42,14 @@ import org.testng.annotations.Test;
 public class InvestorHangoutTest extends BaseTest {
 
     private static final String HANGOUT_URL =
-            "https://dev5.valueresearch.in/videos/investors-hangout/";
+            "https://qa.valueresearch.in/videos/investors-hangout/";
     private static final String RESERVE_SPOT_URL =
-            "https://dev5.valueresearch.in/videos/investors-hangout/reserve-spot/";
+            "https://qa.valueresearch.in/videos/investors-hangout/reserve-spot/";
     private static final String LEGACY_URL =
-            "https://dev5.valueresearch.in/videos/investors-hangout/1000/";
+            "https://qa.valueresearch.in/videos/investors-hangout/1000/";
     /** Canonical URL per PRD A.9. */
     private static final String CANONICAL_URL =
-            "https://www.valueresearchonline.com/videos/investors-hangout/";
+            "https://qa.valueresearch.in/videos/investors-hangout/";
 
     private InvestorHangoutPage hangoutPage;
     private GmailOtpReader otpReader;

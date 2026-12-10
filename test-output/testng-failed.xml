@@ -1,29 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Default test(failed)">
+<suite name="Failed suite [Failed suite [InvestorHangout Full Suite]]" guice-stage="DEVELOPMENT" verbose="2">
+  <listeners>
+    <listener class-name="com.vro.rfc.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Investor Hangout - all(failed)(failed)" verbose="2">
     <classes>
-      <class name="com.vro.rfc.tests.rfc.REITSInvitsTest">
+      <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
         <methods>
-          <include name="attachFailureEvidence"/>
-          <include name="tc038_equityPagesKeepSingleConcentration"/>
-          <include name="tc001_assetAllocationUsesNewName" invocation-numbers="0"/>
-          <include name="tc011_thresholdRule" invocation-numbers="3"/>
-          <include name="tc034_categoryColumn"/>
-          <include name="suiteSetup"/>
-          <include name="tc035_hybridEquityConcentrationHasNoBondMetrics"/>
+          <include name="tc103_credibilityMetaLinePresent"/>
+          <include name="tc211_resendOtpDeliversWorkingCode"/>
           <include name="initPage"/>
-          <include name="tc044_equityHoldingsHeadingRenamed"/>
-          <include name="tc036_hybridEquityConcentrationSameAsEquityPages"/>
+          <include name="tc205_emailInputPresent"/>
           <include name="suiteTearDown"/>
-          <include name="tc045_commodityHoldingsHeadingRenamed"/>
-          <include name="tc039_advisorWebBothSurfaces"/>
-          <include name="tc009_motilalIndexShowsReitTable"/>
-          <include name="restoreRememberedInvestor"/>
+          <include name="tc207_otpModalHasDigitInputs"/>
+          <include name="returnToBaseUrl"/>
+          <include name="restoreViewport"/>
+          <include name="tcB03_canonicalUrlTagCorrect"/>
+          <include name="suiteSetup"/>
           <include name="recoverToDashboard"/>
-          <include name="tc037_hybridKeepsDebtConcentration"/>
+          <include name="tc206_emailSubmissionShowsOtpModal"/>
         </methods>
-      </class> <!-- com.vro.rfc.tests.rfc.REITSInvitsTest -->
+      </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->
     </classes>
-  </test> <!-- Default test(failed) -->
-</suite> <!-- Failed suite [Default suite] -->
+  </test> <!-- Investor Hangout - all(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [InvestorHangout Full Suite]] -->

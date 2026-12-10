@@ -9,13 +9,12 @@
       <class name="com.vro.rfc.tests.rfc.REITSInvitsTest">
         <methods>
           <include name="attachFailureEvidence"/>
-          <include name="tc030_seeDebtInvestmentsHasNoReit"/>
           <include name="tc044_equityHoldingsHeadingRenamed" invocation-numbers="0 1 2"/>
           <include name="suiteTearDown"/>
           <include name="tc011_thresholdRule" invocation-numbers="3"/>
           <include name="tc045_commodityHoldingsHeadingRenamed"/>
-          <include name="tc009_motilalIndexShowsReitTable"/>
           <include name="suiteSetup"/>
+          <include name="tc009_motilalIndexShowsReitTable"/>
           <include name="restoreRememberedInvestor"/>
           <include name="initPage"/>
           <include name="recoverToDashboard"/>

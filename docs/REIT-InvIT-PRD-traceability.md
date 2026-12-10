@@ -56,12 +56,12 @@ Run: `mvn test -Dsurefire.suiteXmlFiles=src/test/resources/rfc-reits-invits.xml 
 | R9 | 025, 026 | pass |
 | R10 | 027 | pass |
 | R11 | 028, 029 | pass |
-| R12 | 030, 031 | 030 FAIL: "Knowledge Realty Trust" (Real Estate Investment Trusts) listed in See Debt Investments |
+| R12 | 030, 031 | 030 + 031 PASS (2026-12-08 run): "Knowledge Realty Trust" no longer listed in See Debt Investments - fixed |
 | R13 | 029, 032 | pass |
 | R14 | 033 | pass |
 | R15 | 034 | pass |
 | R16 | 035, 037, 038 pass; 036 now tolerates "Top 10 Holdings" (PM Q4) | |
-| R4/R7 (PM Q6 rename) | 044 'Top Equity Holdings', 045 'Top Commodity Holdings' | FAIL (2026-12-04): headings still 'Top Holdings' (BUG-5) |
+| R4/R7 (PM Q6 rename) | 044 'Top Equity Holdings', 045 'Top Commodity Holdings' | FAIL (2026-12-04, 2026-12-08): headings still 'Top Holdings' (BUG-5); PM confirmed rename 2026-12-08 |
 | R17 | 039 (Advisor web); 040 VRO web, 041 VRO App, 042 Advisor App, 043 SIF disabled | |
 
 ## PM answers (2026-12-04, from the ReitsBug doc) and impact
@@ -80,4 +80,4 @@ Run: `mvn test -Dsurefire.suiteXmlFiles=src/test/resources/rfc-reits-invits.xml 
 | 11 Marketing | "should look into this" | still open |
 Open PM comments (Shruti): asks to elaborate Q8 (Category average), Q9 (hosts/builds), Q10 (seeding).
 
-Final run 2026-12-04 17:24: 140 runs, 125 pass, 7 fail (BUG-1 x2, BUG-3, BUG-5 x4), 8 disabled. Details: docs/REIT-InvIT-bugs.md.
+Final run 2026-12-04 17:24: 140 runs, 125 pass, 7 fail (BUG-1 x2, BUG-3, BUG-5 x4), 8 disabled. Latest run 2026-12-08 17:38: 132 entries, 126 pass, 6 fail (BUG-1 x2, BUG-5 x4; TC-030 passed). Details: docs/REIT-InvIT-bugs.md.

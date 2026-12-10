@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Login / Sign-up - the test sheet "VRO sign-in pre-deployment test cases".
+  Own suite on purpose: every class drives a SEPARATE logged-out browser (DriverManager.createIsolatedDriver) and uses
+  throwaway identities, so the shared authenticated session and the account data of the other RFCs are never touched.
+  NOT listed in the main testng.xml. Heavy cases need -Dheavy.tests=true, the expiry case -Dlong.tests=true.
+  Usage: mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/rfc-login-signup-sheet.xml -Dheadless=true
+-->
+<suite name="RFC Login Signup Sheet" parallel="false" verbose="2">
+    <listeners>
+        <listener class-name="com.vro.rfc.listeners.TestListener"/>
+    </listeners>
+    <test name="RFC Login Signup Sheet">
+        <classes>
+            <class name="com.vro.rfc.tests.rfc.LoginDoorSheetTest"/>
+            <class name="com.vro.rfc.tests.rfc.LoginAccountSheetTest"/>
+            <class name="com.vro.rfc.tests.rfc.LoginLimitsSheetTest"/>
+            <class name="com.vro.rfc.tests.rfc.LoginPlatformSheetTest"/>
+            <class name="com.vro.rfc.tests.rfc.LoginSheetNotAutomatedTest"/>
+        </classes>
+    </test>
+</suite>

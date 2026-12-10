@@ -9,12 +9,17 @@
       <class name="com.vro.rfc.tests.rfc.InvestorHangoutTest">
         <methods>
           <include name="tc103_credibilityMetaLinePresent"/>
+          <include name="tc211_resendOtpDeliversWorkingCode"/>
           <include name="initPage"/>
+          <include name="tc205_emailInputPresent"/>
           <include name="suiteTearDown"/>
+          <include name="tc207_otpModalHasDigitInputs"/>
           <include name="returnToBaseUrl"/>
           <include name="restoreViewport"/>
+          <include name="tcB03_canonicalUrlTagCorrect"/>
           <include name="suiteSetup"/>
           <include name="recoverToDashboard"/>
+          <include name="tc206_emailSubmissionShowsOtpModal"/>
         </methods>
       </class> <!-- com.vro.rfc.tests.rfc.InvestorHangoutTest -->
     </classes>

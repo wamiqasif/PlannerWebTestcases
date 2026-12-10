@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>RFC REITs and InvITs</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>2/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>132/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 08 11:29:21 IST 2026</td>
+<td>Started on:</td><td>Wed Dec 09 16:30:27 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>58 seconds (58317 ms)</td>
+<tr><td>Total time:</td><td>1446 seconds (1446470 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,15 +76,665 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 46152</td>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc027_mfClassifiedByPrimaryCategory()'><b>tc027_mfClassifiedByPrimaryCategory</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-027 | R10 | MF holdings are classed by the fund's primary category: equity-category REIT index funds are not in the Analysis 'Fixed Income Investments' list</td>
 <td></td>
 <td>11</td>
-<td>com.vro.rfc.tests.rfc.REITSInvitsTest@29f7cefd</td></tr>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc003_reitIsSeparateFromEquity()'><b>tc003_reitIsSeparateFromEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-003 | R1 | REITs & InvITs is its own class, not folded into Equity: allocation adds up to ~100 %</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc010_mahindraFofShowsUnderlyingFundNotReitTable()'><b>tc010_mahindraFofShowsUnderlyingFundNotReitTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-010 | R3 | PM-confirmed: Mahindra Manulife Asia Pacific REITs FoF (99 % REIT) lists its underlying fund in holdings and shows NO 'Top REITs & InvITs Holdings' table</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 27</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc016_equityPageOrder()'><b>tc016_equityPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-016 | R4 | Equity fund page order: Top (Equity) Holdings first, then Top REITs & InvITs Holdings, nothing else<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc006_noAlternativesAnywhereInTracker()'><b>tc006_noAlternativesAnywhereInTracker</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-006 | R2,R18 | No tracker tab says 'Alternatives' for REIT/InvIT holdings (change at all places)<br>Parameters: ANALYSIS</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 44122</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc006_noAlternativesAnywhereInTracker()'><b>tc006_noAlternativesAnywhereInTracker</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-006 | R2,R18 | No tracker tab says 'Alternatives' for REIT/InvIT holdings (change at all places)<br>Parameters: PERFORMANCE</td>
+<td></td>
+<td>23</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc029_reitOnlyPortfolioHasNoDebtCards()'><b>tc029_reitOnlyPortfolioHasNoDebtCards</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-029 | R11,R13 | A portfolio with only REITs/InvITs has no Debt Credit Rating card and no Asset Allocation card</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc032_noReitCardInAnalysis()'><b>tc032_noReitCardInAnalysis</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-032 | R13 | Analysis tab has no REITs & InvITs card and the Asset Allocation card does not mention them<br>Parameters: 89660280</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 16782</td>
+<td></td>
+<td>20</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc008_reitTableShownAboveThreshold()'><b>tc008_reitTableShownAboveThreshold</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-008 | R3 | >= 20 % REIT/InvIT: 'Top REITs & InvITs Holdings' table is shown, with rows<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 40105</td>
+<td></td>
+<td>12</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc031_reitOnlyPortfolioNoDebtInvestmentsLink()'><b>tc031_reitOnlyPortfolioNoDebtInvestmentsLink</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-031 | R12 | REIT-only portfolio: no 'See Debt Investments' link at all</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc044_equityHoldingsHeadingRenamed()'><b>tc044_equityHoldingsHeadingRenamed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-044 | R4 | PM Q6: equity fund page heading of the first holdings table is 'Top Equity Holdings'<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc019_hybridPageOrder()'><b>tc019_hybridPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-019 | R6 | Hybrid fund page order: Top Equity Holdings, then Top Debt Holdings; no REIT table below 20 %</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc016_equityPageOrder()'><b>tc016_equityPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-016 | R4 | Equity fund page order: Top (Equity) Holdings first, then Top REITs & InvITs Holdings, nothing else<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc004_dashboardAssetClassName()'><b>tc004_dashboardAssetClassName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-004 | R2 | Dashboard asset-class legend calls REIT/InvIT holdings 'REITs & InvITs', not 'Alternatives'<br>Parameters: 89660304</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 27</td>
+<td></td>
+<td>14</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc024_reitTableHasTrendSelectorAndDate()'><b>tc024_reitTableHasTrendSelectorAndDate</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-024 | R8 | REIT table has the same extras as the equity table: 'Holding Trend' month selector and 'As on' date<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
 <tr>
 <td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 46305</td>
 <td></td>
-<td>10</td>
-<td>com.vro.rfc.tests.rfc.REITSInvitsTest@29f7cefd</td></tr>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc032_noReitCardInAnalysis()'><b>tc032_noReitCardInAnalysis</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-032 | R13 | Analysis tab has no REITs & InvITs card and the Asset Allocation card does not mention them<br>Parameters: 89660731</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 40105</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc004_dashboardAssetClassName()'><b>tc004_dashboardAssetClassName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-004 | R2 | Dashboard asset-class legend calls REIT/InvIT holdings 'REITs & InvITs', not 'Alternatives'<br>Parameters: 89660287</td>
+<td></td>
+<td>12</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc017_debtPageUnchanged()'><b>tc017_debtPageUnchanged</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-017 | R5 | Debt fund page: only 'Top Debt Holdings', no REIT table (REIT < 20 % funds)</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc024_reitTableHasTrendSelectorAndDate()'><b>tc024_reitTableHasTrendSelectorAndDate</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-024 | R8 | REIT table has the same extras as the equity table: 'Holding Trend' month selector and 'As on' date<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 25074</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc008_reitTableShownAboveThreshold()'><b>tc008_reitTableShownAboveThreshold</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-008 | R3 | >= 20 % REIT/InvIT: 'Top REITs & InvITs Holdings' table is shown, with rows<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 19701</td>
+<td></td>
+<td>13</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 46152</td>
+<td></td>
+<td>14</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc044_equityHoldingsHeadingRenamed()'><b>tc044_equityHoldingsHeadingRenamed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-044 | R4 | PM Q6: equity fund page heading of the first holdings table is 'Top Equity Holdings'<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc012_belowThresholdNoTableNoHeading()'><b>tc012_belowThresholdNoTableNoHeading</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-012 | R3a | Below 20 %: neither the table nor an empty 'Top REITs & InvITs Holdings' heading is rendered</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc023_reitTableRowsWellFormed()'><b>tc023_reitTableRowsWellFormed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-023 | R8 | REIT table rows: named, numeric % Assets > 0, sorted high to low<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc006_noAlternativesAnywhereInTracker()'><b>tc006_noAlternativesAnywhereInTracker</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-006 | R2,R18 | No tracker tab says 'Alternatives' for REIT/InvIT holdings (change at all places)<br>Parameters: OVERVIEW</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 44122</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc023_reitTableRowsWellFormed()'><b>tc023_reitTableRowsWellFormed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-023 | R8 | REIT table rows: named, numeric % Assets > 0, sorted high to low<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc026_noReitInTopEquityHoldings()'><b>tc026_noReitInTopEquityHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-026 | R9 | REIT/InvIT securities are not listed in 'Top (Equity) Holdings'; REIT table has no equity shares</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46321</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc025_noReitInTopDebtHoldings()'><b>tc025_noReitInTopDebtHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-025 | R9 | REIT/InvIT securities are not listed in 'Top Debt Holdings' of debt and hybrid funds</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46272</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 44662</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 44122</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc024_reitTableHasTrendSelectorAndDate()'><b>tc024_reitTableHasTrendSelectorAndDate</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-024 | R8 | REIT table has the same extras as the equity table: 'Holding Trend' month selector and 'As on' date<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc022_reitTableSameColumnsAsEquity()'><b>tc022_reitTableSameColumnsAsEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-022 | R8 | REIT table has the same columns as the Top Equity Holdings table<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc009_motilalIndexShowsReitTable()'><b>tc009_motilalIndexShowsReitTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-009 | R3 | PRODUCT FINDING: Motilal Oswal Nifty REITs & Realty Index has 60 % REIT but no 'Top REITs & InvITs Holdings' table</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 16782</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc006_noAlternativesAnywhereInTracker()'><b>tc006_noAlternativesAnywhereInTracker</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-006 | R2,R18 | No tracker tab says 'Alternatives' for REIT/InvIT holdings (change at all places)<br>Parameters: TRANSACTIONS</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 395</td>
+<td></td>
+<td>14</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc038_equityPagesKeepSingleConcentration()'><b>tc038_equityPagesKeepSingleConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-038 | R16 | Equity pages show a single 'Concentration' block with the equity metrics only (unchanged)</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 16782</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc032_noReitCardInAnalysis()'><b>tc032_noReitCardInAnalysis</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-032 | R13 | Analysis tab has no REITs & InvITs card and the Asset Allocation card does not mention them<br>Parameters: 89660287</td>
+<td></td>
+<td>2</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc039_advisorWebBothSurfaces()'><b>tc039_advisorWebBothSurfaces</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-039 | R17 | Advisor web (advisorqa2): fund page and tracker both reflect the change (smoke across both surfaces)</td>
+<td></td>
+<td>5</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc021_commodityPageUnchanged()'><b>tc021_commodityPageUnchanged</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-021 | R7 | Commodity (gold) fund page: no REIT table, one holdings table, unchanged</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc022_reitTableSameColumnsAsEquity()'><b>tc022_reitTableSameColumnsAsEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-022 | R8 | REIT table has the same columns as the Top Equity Holdings table<br>Parameters: 46142</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 46142</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc023_reitTableRowsWellFormed()'><b>tc023_reitTableRowsWellFormed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-023 | R8 | REIT table rows: named, numeric % Assets > 0, sorted high to low<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 16055</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 41762</td>
+<td></td>
+<td>11</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc016_equityPageOrder()'><b>tc016_equityPageOrder</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-016 | R4 | Equity fund page order: Top (Equity) Holdings first, then Top REITs & InvITs Holdings, nothing else<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc013_zeroExposureNoTable()'><b>tc013_zeroExposureNoTable</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-013 | R3a | Zero REIT exposure (equity funds, REIT-named index with 0 %): no REIT table</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 3906</td>
+<td></td>
+<td>16</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc045_commodityHoldingsHeadingRenamed()'><b>tc045_commodityHoldingsHeadingRenamed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-045 | R7 | PM Q6: commodity fund page heading is 'Top Commodity Holdings'</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 40105</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 16782</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 15748</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc007_performanceAndTransactionsNomenclature()'><b>tc007_performanceAndTransactionsNomenclature</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-007 | R2 | Performance and Transactions tabs name the REIT/InvIT group 'REITs & InvITs'</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc022_reitTableSameColumnsAsEquity()'><b>tc022_reitTableSameColumnsAsEquity</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-022 | R8 | REIT table has the same columns as the Top Equity Holdings table<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc004_dashboardAssetClassName()'><b>tc004_dashboardAssetClassName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-004 | R2 | Dashboard asset-class legend calls REIT/InvIT holdings 'REITs & InvITs', not 'Alternatives'<br>Parameters: 89660731</td>
+<td></td>
+<td>5</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc008_reitTableShownAboveThreshold()'><b>tc008_reitTableShownAboveThreshold</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-008 | R3 | >= 20 % REIT/InvIT: 'Top REITs & InvITs Holdings' table is shown, with rows<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 46152</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc006_noAlternativesAnywhereInTracker()'><b>tc006_noAlternativesAnywhereInTracker</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-006 | R2,R18 | No tracker tab says 'Alternatives' for REIT/InvIT holdings (change at all places)<br>Parameters: DASHBOARD</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc028_debtCreditRatingBuckets()'><b>tc028_debtCreditRatingBuckets</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-028 | R11 | Debt Credit Rating only has the standard rating buckets - no REIT/InvIT bucket</td>
+<td></td>
+<td>5</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 2882</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 31784</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc030_seeDebtInvestmentsHasNoReit()'><b>tc030_seeDebtInvestmentsHasNoReit</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-030 | R12 | PRODUCT FINDING: 'See Debt Investments' list must not include REIT/InvIT instruments</td>
+<td></td>
+<td>4</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc001_assetAllocationUsesNewName()'><b>tc001_assetAllocationUsesNewName</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-001 | R1 | Fund page Asset Allocation names the class 'REITs & InvITs'<br>Parameters: 46321</td>
+<td></td>
+<td>8</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc033_topTenTopFiveMatchHoldings()'><b>tc033_topTenTopFiveMatchHoldings</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-033 | R14 | Top 10 / Top 5 Stocks equal the sum of the top 10 / 5 equity holdings (equity shares, futures and foreign equity included)<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 2668</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc035_hybridEquityConcentrationHasNoBondMetrics()'><b>tc035_hybridEquityConcentrationHasNoBondMetrics</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-035 | R16 | Hybrid page Equity Concentration has no bond metrics (Number of bonds / securities, Maturity, Duration, Yield, Credit Rating)<br>Parameters: 16453</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 27</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 395</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc036_hybridEquityConcentrationSameAsEquityPages()'><b>tc036_hybridEquityConcentrationSameAsEquityPages</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-036 | R16 | Hybrid Equity Concentration structure matches the Equity pages (PM Q4: 'Top 10 Holdings' accepted in place of 'Top 10 Stocks')<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc044_equityHoldingsHeadingRenamed()'><b>tc044_equityHoldingsHeadingRenamed</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-044 | R4 | PM Q6: equity fund page heading of the first holdings table is 'Top Equity Holdings'<br>Parameters: 46305</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc037_hybridKeepsDebtConcentration()'><b>tc037_hybridKeepsDebtConcentration</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-037 | R16 | Hybrid pages keep the bond metrics in a separate 'Debt Concentration' block (not removed)<br>Parameters: 3906</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc002_oldAssetClassNameGone()'><b>tc002_oldAssetClassNameGone</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-002 | R1 | No fund page still shows 'Real Estate' (or Alternatives) as an Asset Allocation class</td>
+<td></td>
+<td>179</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 29947</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc011_thresholdRule()'><b>tc011_thresholdRule</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-011 | R3,R3a | REIT table is present exactly when REIT >= 20 % on an equity/hybrid page<br>Parameters: 17136</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc005_overviewNomenclature()'><b>tc005_overviewNomenclature</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-005 | R2 | Overview: 'REITs & InvITs' tab and holdings section (3 holdings for the REIT-only investor)</td>
+<td></td>
+<td>3</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 17359</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
+<tr>
+<td title='com.vro.rfc.tests.rfc.REITSInvitsTest.tc034_categoryColumn()'><b>tc034_categoryColumn</b><br>Test class: com.vro.rfc.tests.rfc.REITSInvitsTest<br>Test method: TC-REIT-034 | R15 | Equity Concentration has a 'Category' column next to 'Fund', filled for the numeric metrics<br>Parameters: 686</td>
+<td></td>
+<td>0</td>
+<td>com.vro.rfc.tests.rfc.REITSInvitsTest@49b2a47d</td></tr>
 </table><p>
 </body>
 </html>
