@@ -78,6 +78,7 @@ public class LoginSignupPage extends BasePage {
     public void openDoor() {
         step("Open " + HOME_URL + " and click the header 'Sign Up' link");
         driver.get(HOME_URL);
+        resetRecorder();
         // A previous test may have left this browser signed in: the door needs a signed-out visitor.
         if (!driver.findElements(By.cssSelector("button[aria-label='Account Menu']")).isEmpty()) {
             step("A session is open - signing out first");
@@ -442,9 +443,51 @@ public class LoginSignupPage extends BasePage {
     @SuppressWarnings("unchecked")
     public List<String> dataLayerEvents() {
         Object r = ((org.openqa.selenium.JavascriptExecutor) driver).executeScript(
-                "var out=[]; (window.dataLayer||[]).forEach(function(e){ if(!e) return; if(e.event) out.push(String(e.event));"
-                        + " if(e.eventAction) out.push(String(e.eventAction)); if(e.event_name) out.push(String(e.event_name)); }); return out;");
+                "var out=[]; try{out=JSON.parse(sessionStorage.getItem('__lsDl')||'[]');}catch(x){out=[];}"
+                        + " (window.dataLayer||[]).forEach(function(e){ if(!e) return; [e.event,e.eventAction,e.event_name].forEach(function(v){"
+                        + " if(v && out.indexOf(String(v))<0) out.push(String(v)); }); }); return out;");
         return (List<String>) r;
+    }
+
+    // ------------------------------------------------------------------ persistent recorder (survives page reloads)
+
+    /** Runs on every new document: copies new dataLayer entries and every text added to the page into sessionStorage,
+     *  so events and short-lived toasts survive the reload QA does after sign-in. */
+    private static final String RECORDER_JS =
+            "(function(){try{var K1='__lsDl',K2='__lsTxt';"
+          + "function g(k){try{return JSON.parse(sessionStorage.getItem(k)||'[]');}catch(e){return [];}}"
+          + "function p(k,v){try{var a=g(k);a.push(v);if(a.length>400)a=a.slice(-400);sessionStorage.setItem(k,JSON.stringify(a));}catch(e){}}"
+          + "var seen=0;setInterval(function(){var dl=window.dataLayer;if(!dl)return;for(;seen<dl.length;seen++){var e=dl[seen];if(!e)continue;"
+          + "if(e.event)p(K1,String(e.event));if(e.eventAction)p(K1,String(e.eventAction));if(e.event_name)p(K1,String(e.event_name));}},50);"
+          + "new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){var t=(n.innerText||n.textContent||'').trim();"
+          + "if(t&&t.length<300)p(K2,t.replace(/\\u00a0/g,' '));});});}).observe(document,{childList:true,subtree:true});}catch(e){}})();";
+
+    /** Installs the recorder for every document this browser opens (Chrome only; silently skipped elsewhere). */
+    public void installRecorder() {
+        try {
+            ((org.openqa.selenium.chromium.HasCdp) driver).executeCdpCommand("Page.addScriptToEvaluateOnNewDocument",
+                    java.util.Map.of("source", RECORDER_JS));
+        } catch (RuntimeException e) {
+            step("Recorder not installed (" + e.getClass().getSimpleName() + "): events/toasts are read from the live page only");
+        }
+    }
+
+    /** Forget what was recorded so far (call when a new reader starts). */
+    public void resetRecorder() {
+        try {
+            ((org.openqa.selenium.JavascriptExecutor) driver).executeScript("sessionStorage.removeItem('__lsDl');sessionStorage.removeItem('__lsTxt');");
+        } catch (RuntimeException ignored) { }
+    }
+
+    /** Every text that appeared on the page since the last reset (toasts included), joined with " | ". */
+    public String recordedText() {
+        try {
+            Object r = ((org.openqa.selenium.JavascriptExecutor) driver).executeScript(
+                    "try{return JSON.parse(sessionStorage.getItem('__lsTxt')||'[]').join(' | ');}catch(e){return '';}");
+            return String.valueOf(r).replace('\u00a0', ' ');
+        } catch (RuntimeException e) {
+            return "";
+        }
     }
 
     /** The old-style alert toast QA shows for some OTP messages (e.g. after Resend); "" when none. */
@@ -458,6 +501,30 @@ public class LoginSignupPage extends BasePage {
     public String dataLayerJson() {
         Object r = ((org.openqa.selenium.JavascriptExecutor) driver).executeScript(
                 "try { return JSON.stringify(window.dataLayer||[]); } catch (e) { return ''; }");
+        return String.valueOf(r);
+    }
+
+    /**
+     * True when the dataLayer carries the PRD event name OR one of the QA equivalents. QA reports analytics as
+     * {event:'eventTracking', eventAction:'welcome-skip'} rather than the PRD's snake_case names, so a check passes on
+     * the PRD name, an exact QA action, or (for the alias given as "~word") any QA action containing that word.
+     */
+    public boolean eventSeen(String prdName, String... qaAliases) {
+        List<String> events = dataLayerEvents();
+        if (events.contains(prdName)) return true;
+        for (String a : qaAliases) {
+            if (a.startsWith("~")) {
+                String w = a.substring(1).toLowerCase();
+                if (events.stream().anyMatch(e -> e.toLowerCase().contains(w))) return true;
+            } else if (events.contains(a)) return true;
+        }
+        return false;
+    }
+
+    /** JSON of the newest dataLayer entry whose event OR eventAction equals the name ("" when none). */
+    public String dataLayerEntryAny(String name) {
+        Object r = ((org.openqa.selenium.JavascriptExecutor) driver).executeScript(
+                "var dl=window.dataLayer||[]; for (var i=dl.length-1;i>=0;i--){ var e=dl[i]; if (e && (e.event===arguments[0]||e.eventAction===arguments[0])) { try { return JSON.stringify(e); } catch(x) { return '{}'; } } } return '';", name);
         return String.valueOf(r);
     }
 

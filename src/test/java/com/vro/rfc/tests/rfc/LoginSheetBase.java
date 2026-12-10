@@ -44,6 +44,7 @@ public abstract class LoginSheetBase extends BaseTest {
         data = TestDataUtils.loadProperties("login-signup.properties");
         isolated = DriverManager.createIsolatedDriver();
         page = new LoginSignupPage(isolated);
+        page.installRecorder();
         String mailbox = data.getProperty("throwaway.email");
         if (ImapOtpReader.isConfigured(MAILBOX_KEY, PASSWORD_KEY, mailbox)) {
             mail = new ImapOtpReader(MAILBOX_KEY, PASSWORD_KEY, mailbox);
@@ -147,6 +148,11 @@ public abstract class LoginSheetBase extends BaseTest {
     protected void resendWhenAvailable() {
         page.waits().waitUntil(d -> page.isResendEnabled(), 60, "'Resend OTP' to become available");
         page.clickResend();
+    }
+
+    /** What is on the page now plus every text that flashed past since the door was opened (toasts, reload-safe). */
+    protected String seenText() {
+        return bodyText() + " | " + page.recordedText();
     }
 
     protected String bodyText() {

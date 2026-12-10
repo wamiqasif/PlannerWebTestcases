@@ -12,6 +12,7 @@
     <test name="RFC REITs and InvITs">
         <classes>
             <class name="com.vro.rfc.tests.rfc.REITSInvitsTest"/>
+            <class name="com.vro.rfc.tests.rfc.SifReitsInvitsTest"/>
         </classes>
     </test>
 </suite>

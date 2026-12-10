@@ -717,7 +717,7 @@ public class REITSInvitsTest extends BaseTest {
         // Manual / Appium scope.
     }
 
-    @Test(enabled = false, description = "TC-REIT-043 | R17 | SIF details pages follow the same table order and threshold rule (N/A for now per PM Q9: no SIF holds REITs/InvITs)")
+    @Test(enabled = false, description = "TC-REIT-043 | R17 | SIF details pages follow the same table order and threshold rule (N/A for now per PM Q9: no SIF holds REITs/InvITs; text checks live in SifReitsInvitsTest)")
     public void tc043_sifPages() {
         // PM Q9: no SIF currently holds REIT/InvIT securities, so nothing to verify. Re-enable when one does: add the SIF ids to the dataproviders above (same assertions apply).
     }

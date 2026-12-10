@@ -23,6 +23,7 @@
             <class name="com.vro.rfc.tests.rfc.NPSPortfolioTest"/>
             <!-- PRD: REITs & InvITs top holdings + Equity Concentration (read-only; own suite: src/test/resources/rfc-reits-invits.xml) -->
             <class name="com.vro.rfc.tests.rfc.REITSInvitsTest"/>
+            <class name="com.vro.rfc.tests.rfc.SifReitsInvitsTest"/>
             <!-- Add new RFC test classes here, e.g.: -->
             <!-- <class name="com.vro.rfc.tests.rfc.RFC002_Test"/> -->
         </classes>

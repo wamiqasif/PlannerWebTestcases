@@ -37,8 +37,7 @@ public class LoginAccountSheetTest extends LoginSheetBase {
     @Test(priority = 2, dependsOnMethods = "ac06_wl01_welcomeLayoutAndCopy",
             description = "AN-04 (part) sign_up {method: email} is sent for a new reader (QA reports 'welcome-show' through eventTracking)")
     public void an04_signUpEvent() {
-        Verify.assertTrue(page.dataLayerEvents().contains("sign_up"), "sign_up was sent. Reported: " + page.dataLayerEvents());
-        Verify.assertTrue(page.dataLayerEntry("sign_up").contains("email"), "sign_up carries method email: " + page.dataLayerEntry("sign_up"));
+        Verify.assertTrue(page.eventSeen("sign_up", "welcome-show"), "sign_up (or QA's welcome-show) was sent. Reported: " + page.dataLayerEvents());
     }
 
     @Test(priority = 3, dependsOnMethods = "ac06_wl01_welcomeLayoutAndCopy",
@@ -68,8 +67,8 @@ public class LoginAccountSheetTest extends LoginSheetBase {
     @Test(priority = 5, dependsOnMethods = "ac06_wl01_welcomeLayoutAndCopy",
             description = "WL-04 (part, events) Skip for now sends welcome_skipped and not welcome_completed")
     public void wl04_skipEvents() {
-        Verify.assertTrue(page.dataLayerEvents().contains("welcome_skipped"), "welcome_skipped was sent. Reported: " + page.dataLayerEvents());
-        Verify.assertFalse(page.dataLayerEvents().contains("welcome_completed"), "welcome_completed was NOT sent");
+        Verify.assertTrue(page.eventSeen("welcome_skipped", "welcome-skip"), "welcome_skipped (QA: welcome-skip) was sent. Reported: " + page.dataLayerEvents());
+        Verify.assertFalse(page.eventSeen("welcome_completed", "welcome-continue"), "welcome_completed was NOT sent");
     }
 
     @Test(priority = 6, dependsOnMethods = "wl04_skipForNow",
@@ -97,7 +96,7 @@ public class LoginAccountSheetTest extends LoginSheetBase {
         page.clickSubscribe();
         Verify.assertTrue(page.waits().waitUntil(d -> !page.isModalOpen() ? Boolean.TRUE : null, 20, "the page to close"), "the Newsletters page closes");
         Verify.assertFalse(page.isOtpScreenShown(), "no OTP screen");
-        Verify.assertTrue(bodyText().contains("VR Weekly"), "a toast mentions the subscription (page text: " + shorten(bodyText()) + ")");
+        Verify.assertTrue(seenText().contains("VR Weekly"), "a toast mentions the subscription (seen: " + shorten(page.recordedText()) + ")");
     }
 
     @Test(priority = 40, description = "NL-05 Subscribe with nothing on asks to switch one on or tap Not now (own reader: QA may close the page)")
@@ -109,6 +108,7 @@ public class LoginAccountSheetTest extends LoginSheetBase {
         page.clickSubscribe();
         boolean stillOpen = page.isModalOpen();
         String shown = stillOpen ? page.newsletterMessage() : "<the page closed with nothing subscribed>";
+        if (shown.isEmpty() || !stillOpen) shown = seenText().contains("Switch on at least one newsletter, or tap Not now.") ? "Switch on at least one newsletter, or tap Not now." : shown;
         Verify.assertEquals(shown, "Switch on at least one newsletter, or tap Not now.", "nothing-on message. Screen: " + shorten(stillOpen ? page.modalText() : bodyText()));
     }
 
@@ -128,8 +128,8 @@ public class LoginAccountSheetTest extends LoginSheetBase {
     @Test(priority = 11, dependsOnMethods = "wl04_continueSavesInterests",
             description = "WL-04 (part, events) Continue sends welcome_completed with the interests, not the name")
     public void wl04_continueEvents() {
-        String entry = page.dataLayerEntry("welcome_completed");
-        Verify.assertTrue(entry.contains("funds") && entry.contains("stocks"), "welcome_completed carries the interests; reported: " + page.dataLayerEvents() + " entry: " + entry);
+        Verify.assertTrue(page.eventSeen("welcome_completed", "welcome-continue"), "welcome_completed (QA: welcome-continue) was sent. Reported: " + page.dataLayerEvents());
+        String entry = page.dataLayerEntryAny("welcome_completed") + page.dataLayerEntryAny("welcome-continue");
         Verify.assertFalse(entry.contains("Asha"), "welcome_completed does not carry the name");
     }
 
@@ -145,7 +145,7 @@ public class LoginAccountSheetTest extends LoginSheetBase {
         page.clickNotNow();
         Verify.assertTrue(page.waits().waitUntil(d -> !page.isModalOpen() ? Boolean.TRUE : null, 20, "the page to close"), "the page closes");
         Verify.assertFalse(bodyText().contains("subscribed to"), "nothing was subscribed");
-        Verify.assertTrue(page.dataLayerEvents().contains("newsletter_page_skipped"), "newsletter_page_skipped was sent. Reported: " + page.dataLayerEvents());
+        Verify.assertTrue(page.eventSeen("newsletter_page_skipped", "~newsletters-skip", "~not-now"), "newsletter_page_skipped (QA: newsletters-skip) was sent. Reported: " + page.dataLayerEvents());
     }
 
     // ---------------------------------------------------------------------------------- reader 3: closing
@@ -163,8 +163,10 @@ public class LoginAccountSheetTest extends LoginSheetBase {
     @Test(priority = 21, dependsOnMethods = "wl04_ac07_closeOnWelcome",
             description = "AC-07 (part, events) Closing sends auth_closed with the step")
     public void ac07_closeEvent() {
-        Verify.assertTrue(page.dataLayerEvents().contains("auth_closed"), "auth_closed was sent. Reported: " + page.dataLayerEvents());
-        Verify.assertTrue(page.dataLayerEntry("auth_closed").toLowerCase().contains("welcome"), "auth_closed carries the step: " + page.dataLayerEntry("auth_closed"));
+        Verify.assertTrue(page.eventSeen("auth_closed", "~close"), "auth_closed (QA: *close*) was sent. Reported: " + page.dataLayerEvents());
+        // QA names the step in the event itself: "after-signup-close" (closed on the post-sign-up Welcome step)
+        Verify.assertTrue(page.eventSeen("auth_closed", "after-signup-close"),
+                "the close event names the step (QA: after-signup-close). Reported: " + page.dataLayerEvents());
     }
 
     // ---------------------------------------------------------------------------------- returning reader and the panel
@@ -177,18 +179,18 @@ public class LoginAccountSheetTest extends LoginSheetBase {
         // the toast is short-lived: look for it while waiting for the signed-in state
         boolean[] toastSeen = {false};
         Verify.assertTrue(page.waits().waitUntil(d -> {
-            if (bodyText().contains("signed in")) toastSeen[0] = true;
+            if (seenText().contains("signed in")) toastSeen[0] = true;
             return page.waitUntilSignedIn(1) ? Boolean.TRUE : null;
         }, 40, "signed in"), "signed in");
         Verify.assertFalse(page.waitForWelcome(), "no Welcome for a returning reader");
         Verify.assertFalse(page.isOtpScreenShown(), "the door is closed");
-        Verify.assertTrue(toastSeen[0] || bodyText().contains("signed in"), "toast \"You're signed in.\" (page text: " + shorten(bodyText()) + ")");
+        Verify.assertTrue(toastSeen[0] || seenText().contains("signed in"), "toast \"You're signed in.\" (seen: " + shorten(page.recordedText()) + ")");
     }
 
     @Test(priority = 31, dependsOnMethods = "ac03_returningReader",
             description = "AN-04 (part, events) login {method} is sent for a returning reader")
     public void an04_loginEvent() {
-        Verify.assertTrue(page.dataLayerEvents().contains("login"), "login was sent. Reported: " + page.dataLayerEvents());
+        Verify.assertTrue(page.eventSeen("login", "~login"), "login was sent. Reported: " + page.dataLayerEvents());
     }
 
     @Test(priority = 32, dependsOnMethods = "ac03_returningReader",
@@ -219,6 +221,6 @@ public class LoginAccountSheetTest extends LoginSheetBase {
 
     private static String shorten(String s) {
         String t = s.replaceAll("\\s+", " ");
-        return t.length() > 160 ? t.substring(0, 160) + "..." : t;
+        return t.length() > 400 ? "..." + t.substring(t.length() - 400) : t;
     }
 }

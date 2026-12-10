@@ -128,7 +128,7 @@ public class LoginDoorSheetTest extends LoginSheetBase {
         Verify.assertTrue(page.isCloseButtonShown(), "close button is present");
         page.closeModal();
         Verify.assertFalse(page.isModalOpen(), "the door is closed and the page is unchanged");
-        Verify.assertTrue(page.dataLayerEvents().contains("auth_closed"), "auth_closed was sent (QA reports through eventTracking). Reported: " + page.dataLayerEvents());
+        Verify.assertTrue(page.eventSeen("auth_closed", "~close"), "auth_closed was sent (QA reports through eventTracking). Reported: " + page.dataLayerEvents());
         // "No close button on the hard paywall" needs a subscribers-only story + checkout.
     }
 
@@ -325,7 +325,7 @@ public class LoginDoorSheetTest extends LoginSheetBase {
     public void fb19_events() {
         ensureOtpScreen();
         List<String> events = page.dataLayerEvents();
-        Verify.assertTrue(events.contains("otp_other_ways_opened"), "otp_other_ways_opened was sent (QA sends eventTracking try-another-way-*). Reported: " + events);
+        Verify.assertTrue(page.eventSeen("otp_other_ways_opened", "try-another-way-show"), "otp_other_ways_opened was sent (QA sends eventTracking try-another-way-*). Reported: " + events);
         Verify.assertTrue(events.contains("otp_identifier_switch_opened"), "otp_identifier_switch_opened was sent. Reported: " + events);
         Verify.assertFalse(page.dataLayerJson().contains(screenId), "no event carries the email address");
     }

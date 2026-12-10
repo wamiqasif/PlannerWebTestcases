@@ -45,7 +45,7 @@ Test-side problems found and fixed in the automation on 2026-12-09 (not bugs): d
 | B-16 | DR-14 | P2 | Trouble-signing-in help has 5 lines, wording differs from the sheet | Confirmed |
 | B-17 | AX-02 / AX-03 | P1 | Tab key leaves the door; focus is not in the door after a mouse open | Confirmed (Tab) / Observed (focus) |
 | B-18 | NL-05 | P2 | Subscribe with nothing switched on shows no "Switch on at least one newsletter" message | Observed |
-| B-19 | AC-03 | P2 | No "You're signed in." toast for a returning reader | Observed |
+| B-19 | AC-03 | P2 | No "You're signed in." toast for a returning reader | Confirmed (reload-safe recorder saw no toast text, 2026-12-10) |
 
 ---
 
@@ -302,7 +302,7 @@ Test-side problems found and fixed in the automation on 2026-12-09 (not bugs): d
 
 **Expected:** "Switch on at least one newsletter, or tap Not now."
 
-**Actual:** no message is shown (the message element was empty and the modal text was blank, i.e. the page seems to close). Re-check by hand which of the two happens.
+**Actual:** no message is shown and the page closes with nothing subscribed. Confirmed 2026-12-10: the reload-safe recorder saw no message text anywhere on the page.
 
 ---
 
@@ -324,3 +324,5 @@ Test-side problems found and fixed in the automation on 2026-12-09 (not bugs): d
 
 - Account panel (AP-01) still opens the old "Account Settings" page; the Revision 5 panel ("Your Value Research account", Sign-in details, Messages from us) is not on QA yet. AP-01 will fail until it is deployed.
 - OTP mail delivery to the QA inbox was slow on 2026-12-09 (up to ~3 min; sheet PF-03 expects 95% under 10 s) - may be QA mail infrastructure.
+
+- 2026-12-10 (NL-03): after Subscribe for an account that already has an e-mail the page closes, but no toast mentioning "VR Weekly" / the subscription appears (recorder saw no toast text). Expected per sheet: a confirmation toast. Same root cause pattern as B-19.

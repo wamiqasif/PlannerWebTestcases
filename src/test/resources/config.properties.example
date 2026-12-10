@@ -1,0 +1,5 @@
+
+# ---- SIF (REITs & InvITs PRD, SifReitsInvitsTest) ----
+sif.base.url=https://qa.valueresearch.in
+sif.funds=apex-hybrid-long-short-fund-direct-plan-5000124
+sif.reit.funds=
